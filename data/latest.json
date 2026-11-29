@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-11-28T11:59:44.178097+09:00",
-  "generated_at_display": "2026-11-28 11:59 KST",
+  "generated_at": "2026-11-29T10:45:34.592642+09:00",
+  "generated_at_display": "2026-11-29 10:45 KST",
   "exchange_rate": {
-    "current_rate": 1343.530029296875,
-    "change_pct": 0.04,
+    "current_rate": 1333.9000244140625,
+    "change_pct": -0.72,
     "history_labels": [
       "12월",
       "1월",
@@ -30,7 +30,7 @@
       1377.11,
       1350.5,
       1324.52,
-      1333.0
+      1333.9
     ],
     "source": "Yahoo Finance"
   },
@@ -38,34 +38,34 @@
     {
       "category": "TOP NEWS",
       "label_class": "text-rose-600",
-      "source": "BBC",
-      "title": "Hundreds of thousands still without power a day after US slammed with Thanksgiving storms",
-      "summary": "Hundreds of thousands still without power a day after US slammed with…",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBuV1NzUW1LVDRtNXhBd1h1VTVHMVRPdlR1bm4xM1VOZzh4Nk9zOU9wT2pEMjFxU3U0NHBPd0tKZ1BZdWNmelg2c1ZmUFFJRVF0cEVMT2NtTVVMS0U?oc=5"
+      "source": "NPR",
+      "title": "After historic Macy's Parade postponement, marching bands fundraise to stay in New York",
+      "summary": "After historic Macy's Parade postponement, marching bands fundraise to…",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNT1Q4RXlOT0lPZGFJZDBxeVg2dURvb3NaMmxyakRSd2JQbXVyemVLVUFJRjJUQlVxUV85dkM5SWZhRWZ2aHI5bFhTclEyN2dmcVdSQUNYZExJX0xheHBjTG9CbDdCdzBhRzgyVEJyaC04cnJMOHF1cExRNGRid0tmbTJtalQzSmVJbjZ4dThXMnRMRVhxTGc?oc=5"
     },
     {
       "category": "BUSINESS",
       "label_class": "text-emerald-600",
-      "source": "NBC News",
-      "title": "Looking for affordable finds this Black Friday? These deals are all under $50",
-      "summary": "Looking for affordable finds this Black Friday? These deals are all un…",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQUJseGdhY09CbHQ3bW5LZG5OYlo1bDktdUk3X1gxVms3b0J3bGVJSy1lQnJLd3RwV1d4NXNyOW5uOURfYV9WcHhEYVFiQTJFM2EyTUhzUlNXRm9pelhrV211eDZqLUlfaTRGaE1ycndONTZiT2VyRGlILUJNQXo2Uzk4M0NGM2JSMDN3?oc=5"
+      "source": "Fortune",
+      "title": "Jensen Huang faces Congress after Trump 'made the deal' to restore him. Nvidia gave $25 million to his ballroom",
+      "summary": "Jensen Huang faces Congress after Trump 'made the deal' to restore him…",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNTkR1dnRpNGRiclh6WTBwclVsa1BvX1VyTk42UW5odE54dEk3RzVoeDZrT2dRZXBEZUFEOGNrMG9MU2dlRy1TN2lTekdhVTBjT0JKOE1IcWE3OHJQRjlzMUlZNXg1Z2plWHpIUEcxTXVFZmU5WHNsaHFfWjZRbDZXdjJsT2pUUQ?oc=5"
     },
     {
       "category": "WORLD",
       "label_class": "text-blue-700",
-      "source": "AP News",
-      "title": "Canada’s Supreme Court largely upholds a Quebec ban on religious symbols for public servants",
-      "summary": "Canada’s Supreme Court largely upholds a Quebec ban on religious symbo…",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOOE9BOWJaNlNZVUhPNE90VDU0SDNmbUxQNjZITWlkbEowX3E3d3RaRW1SVXVnbFlhVUh4RmNiUGJmckltOFpvb25PQkV6R05IVnRLNFpCbE1DYTRVenM4Z2I1eWdOeVVJcEdsMlJMYWlIYk4zeFJxYmZYWEI4RTUxNDk5YWxzQVZkdWExcFFkR0xpcUV1b0lMV08tNFlnWG1MZXV1RTZnWGg?oc=5"
+      "source": "The Washington Post",
+      "title": "Israel’s Netanyahu offers to let Eisenkot lead first in power-sharing government",
+      "summary": "Israel’s Netanyahu offers to let Eisenkot lead first in power-sharing…",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQY2hwbjZiSXVVR0lVbHVoQV9wODREYlE5eFRhN0czMV9QSFMwMkh3UjZ2ZnhpLXFNMXZNcm9HTFQwX3F4RU40czF4dFBtdFVweG9faHJqeXdwcnNsUS1fTmJTbTJCOWFoVmRZck9hbHpCQzJReGYyNFozRFlJem95YmdWYkl2bVhrYWtjSUJPSW1lNjVTNmNSTlVfUGpLUjlIa3p5eVhSN3dwSF94b0xFRWxuVlpRcVZQOFg1MQ?oc=5"
     },
     {
       "category": "SOCIETY",
       "label_class": "text-purple-600",
-      "source": "ABC News - Breaking News, Latest News and Videos",
-      "title": "'Let Data Reign': Trump goes all in on controversial data centers",
-      "summary": "'Let Data Reign': Trump goes all in on controversial data centers&nbsp…",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOb1VtazEtTTZBendJOWNnaTQ5b2E5Z003aHQ4eC1QYS1hSWNBYndPX2lPcklQZ0NleW9mSzY0U2tKWnNUQTZlS0ZLbVV6bDUtd2ZiZG5KQ0dJOHpWYzI2dnBQM0RfNGpRVmtzLXJBTGVWX3M2N0xwSlBNNTFuWUhCX2JhbDF2R3RGUGY2eS03U25Gd1pYTExUdFV4LVROcm1UWlA5ME9wc3jSAa4BQVVfeXFMTkw1dmlnQjdGa0hPUDVoeEJjWTNrWEQtSVlrbWYxOFNES3ZnVGxDYTdhR1VqNUVXZ080dzhsX1NfMFpjSnQxaFItdUtINjBjM2Fjc0NSazlubE9zYmppbTZHOUpnb0dENlRieVlQQVRpXzdrS3F5TmhiMmNBSkdOYXpCQl9IZXhYZW9GcVhDNTBmZS12YnJNZjdLWjNGMGZBRHduZXYwTXhvWHVIQ2RB?oc=5"
+      "source": "PBS",
+      "title": "ACLU seeks court order blocking Trump administration's efforts to unmask ICE critics on social media",
+      "summary": "ACLU seeks court order blocking Trump administration's efforts to unma…",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZWFHX2lMQVpwbW5VekMxLUtlbjNUX3BaNVFib1VqWWNaN210RVcySGxKNEJNelEyYXdEaGlUaXhBRTFoUzVjX1B4YUUtTWRCb2FRMVZEWW1jQ04zR1lnVDZfbkJZLXk1ZGI0MFgwSnNqSngxLXp3eEVOd0xmWTJUZDVxMklsZGxSd3h3VFNnQnhhS1p2MUkxeEk1c1JmRVFLN0tDY1B4aXBva0Y5U3pybGhYVkpHV3d4RTVZbXkxdEVXdHdBY1FuRXJjMXJRN2pH?oc=5"
     }
   ],
   "hr_trends": [
@@ -77,6 +77,15 @@
       "desc": "Electric Vehicle Aftermarket Market Forecast 2026-2034 by Replacement…",
       "source": "Supply Chain Digital",
       "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAtYkx1clRoUUxoc1RxTmJHSVRVN0lNcTJNYUJRY1FfYmRDaFZ6cmNZX1dQcGNYNVBRTUw4dXNLcXNuclRTSS12d3B2OGtTRE5LRTRRMWRvX3dvb1dQcXdVZEF3?oc=5"
+    },
+    {
+      "category": "HR & LABOR",
+      "tag": "노동법·인력",
+      "tag_class": "bg-indigo-100 text-indigo-700",
+      "title": "State Noncompete Law Tracker",
+      "desc": "State Noncompete Law Tracker&nbsp;&nbsp;Economic Innovation Group",
+      "source": "Economic Innovation Group",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1xb3RVMDBVRDNoWkdFSTVhWHNrYjFlZkZvbnJ2cXVxdlI0MkQ5ZU1xMjZicEJ3dnZWWGl2SndsYzNzQjBiekp6V0lLckVpQQ?oc=5"
     },
     {
       "category": "ECONOMY",
@@ -91,10 +100,10 @@
       "category": "MANAGEMENT",
       "tag": "관세·공급망",
       "tag_class": "bg-amber-100 text-amber-700",
-      "title": "The cost of tariffs goes beyond the tariff its…",
-      "desc": "The cost of tariffs goes beyond the tariff itself&nbsp;&nbsp;Supply Ch…",
-      "source": "Supply Chain Management Review",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPd2FSXzN5S0V5VUtCeHJvYXNRVllaWHdVUUtoYnhSbWFBSEdxZ21tbWQ4azMwTXQ4X1hBeVFhNXZFWjZaeDBESTJpUmtOOU00a3VFcm8yMW5NdWFlVVEta1FjRDJrbXI0dks2ZzBYVFJqaTBBV2Nlcy1PcGpqSjNPTk5B?oc=5"
+      "title": "The costs of the Trump administration’s tariff…",
+      "desc": "The costs of the Trump administration’s tariffs diverge for countries…",
+      "source": "Equitable Growth",
+      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQbmFCeXJVcndRNTN2dXo2NTU1Y0dHU25FVnIzRnBiUE02b3VKX2t5VklucjdVNzg3SC14OEhVdjNnU0o5NjljMDRVV1BvOFNIVDA0UEdwb2RndEQ4Qk5LeU9BdUZ1OEd3SjR6UEJFQ3dhSGtIQ0kwSGdyWi1NN1lFMktBdDNCOVF0X2hONDNJODZualpRMzdIdldNUGlsU1hJY3dKMUVYTDFqS3lpVkw3NHFWbkxWTmtFbmZTLVBoOUQ2a1pqWmI1TWx6WnhibzJabVFGZUdFMVBGZ3AzS1dyVnQ1Z1Y?oc=5"
     }
   ],
   "country_profile": {
