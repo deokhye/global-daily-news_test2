@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-11-29T10:45:34.592642+09:00",
-  "generated_at_display": "2026-11-29 10:45 KST",
+  "generated_at": "2026-11-30T11:19:51.878867+09:00",
+  "generated_at_display": "2026-11-30 11:19 KST",
   "exchange_rate": {
-    "current_rate": 1333.9000244140625,
-    "change_pct": -0.72,
+    "current_rate": 1337.0999755859375,
+    "change_pct": -0.48,
     "history_labels": [
       "12월",
       "1월",
@@ -30,7 +30,7 @@
       1377.11,
       1350.5,
       1324.52,
-      1333.9
+      1337.1
     ],
     "source": "Yahoo Finance"
   },
@@ -38,34 +38,34 @@
     {
       "category": "TOP NEWS",
       "label_class": "text-rose-600",
-      "source": "NPR",
-      "title": "After historic Macy's Parade postponement, marching bands fundraise to stay in New York",
-      "summary": "After historic Macy's Parade postponement, marching bands fundraise to…",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNT1Q4RXlOT0lPZGFJZDBxeVg2dURvb3NaMmxyakRSd2JQbXVyemVLVUFJRjJUQlVxUV85dkM5SWZhRWZ2aHI5bFhTclEyN2dmcVdSQUNYZExJX0xheHBjTG9CbDdCdzBhRzgyVEJyaC04cnJMOHF1cExRNGRid0tmbTJtalQzSmVJbjZ4dThXMnRMRVhxTGc?oc=5"
+      "source": "The New York Times",
+      "title": "After Delay, Macy’s 100th Parade Finally Floats Down Sixth Avenue",
+      "summary": "After Delay, Macy’s 100th Parade Finally Floats Down Sixth Avenue&nbsp…",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWWRUc040Q1Nka2N2aVBwOWltRXEyUTdDNHYxd0FQZXhsM1hMRUNEZ19hVnhEaWhpZ2hKTUg1YUM0MDROSmJSQjJIZnZ2ckdyZ1QxaExTS1FTYmZaWm1CdWxRUVY0ZHk4SnlTWlN6M21NSWRXRFQtRDgyNkFZUnNOa20yRUc?oc=5"
     },
     {
       "category": "BUSINESS",
       "label_class": "text-emerald-600",
-      "source": "Fortune",
-      "title": "Jensen Huang faces Congress after Trump 'made the deal' to restore him. Nvidia gave $25 million to his ballroom",
-      "summary": "Jensen Huang faces Congress after Trump 'made the deal' to restore him…",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNTkR1dnRpNGRiclh6WTBwclVsa1BvX1VyTk42UW5odE54dEk3RzVoeDZrT2dRZXBEZUFEOGNrMG9MU2dlRy1TN2lTekdhVTBjT0JKOE1IcWE3OHJQRjlzMUlZNXg1Z2plWHpIUEcxTXVFZmU5WHNsaHFfWjZRbDZXdjJsT2pUUQ?oc=5"
+      "source": "The Washington Post",
+      "title": "Jensen Huang goes before Congress this week. Here’s what lawmakers want to know.",
+      "summary": "Jensen Huang goes before Congress this week. Here’s what lawmakers wan…",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNazJKNDY1X3cxMEtWeExxUi1qSVI5QUZIZUZjeFF2WVpYZG5lYnItdVBrdnBwenNiRkdkWjV6WmtmZUlqV09GQURpSHl1T2FkTnR6VHhFY2V1b0Z6VDNPZGF5aTlTS3pyM0lQem1fNVVFdmVsc19IM19QWUdOeUQ4a2Zkdm9HWEN5MXV2NC1XdndGaFpyTG1yNkFFQ1VnSXVZR2ZjOEZOZVNPSllXekRIZzJUNWdwdTdPZEUtcWUwY3B2V054?oc=5"
     },
     {
       "category": "WORLD",
       "label_class": "text-blue-700",
-      "source": "The Washington Post",
-      "title": "Israel’s Netanyahu offers to let Eisenkot lead first in power-sharing government",
-      "summary": "Israel’s Netanyahu offers to let Eisenkot lead first in power-sharing…",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQY2hwbjZiSXVVR0lVbHVoQV9wODREYlE5eFRhN0czMV9QSFMwMkh3UjZ2ZnhpLXFNMXZNcm9HTFQwX3F4RU40czF4dFBtdFVweG9faHJqeXdwcnNsUS1fTmJTbTJCOWFoVmRZck9hbHpCQzJReGYyNFozRFlJem95YmdWYkl2bVhrYWtjSUJPSW1lNjVTNmNSTlVfUGpLUjlIa3p5eVhSN3dwSF94b0xFRWxuVlpRcVZQOFg1MQ?oc=5"
+      "source": "The New York Times",
+      "title": "Right-Wing Bloc Wins Spanish Election, Defeating Sánchez",
+      "summary": "Right-Wing Bloc Wins Spanish Election, Defeating Sánchez&nbsp;&nbsp;Th…",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1obm5idE84MnZhcEo2ZjhPWkZLMDNWSDMtSVRQVmZwQ2lFbTRueTZCT3VQdm9EaExaaXNKTDV1WWJuLTcwWFJaQWJXZHExT0JHX2JrN1Ryem42bG5ZcmhZMWppVDVQbjIteXRRVlVJS3BaZ1c0NWtF?oc=5"
     },
     {
       "category": "SOCIETY",
       "label_class": "text-purple-600",
-      "source": "PBS",
-      "title": "ACLU seeks court order blocking Trump administration's efforts to unmask ICE critics on social media",
-      "summary": "ACLU seeks court order blocking Trump administration's efforts to unma…",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZWFHX2lMQVpwbW5VekMxLUtlbjNUX3BaNVFib1VqWWNaN210RVcySGxKNEJNelEyYXdEaGlUaXhBRTFoUzVjX1B4YUUtTWRCb2FRMVZEWW1jQ04zR1lnVDZfbkJZLXk1ZGI0MFgwSnNqSngxLXp3eEVOd0xmWTJUZDVxMklsZGxSd3h3VFNnQnhhS1p2MUkxeEk1c1JmRVFLN0tDY1B4aXBva0Y5U3pybGhYVkpHV3d4RTVZbXkxdEVXdHdBY1FuRXJjMXJRN2pH?oc=5"
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "title": "Trump blasts MAGA influencers who have split with him over Iran",
+      "summary": "Trump blasts MAGA influencers who have split with him over Iran&nbsp;&…",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQWhVU3VuU01YSXZEaWt2YXVkT3BmZ05vU2p1SGdwb1JOSzU2bS1oU1Y4SjBfUTE4RkdVQ0Vzb2hHRmdMbXpiQms3UzJ5VXdIa3BCaXIzbU0zR0JheG5DZUxvLWpKVlI2R3diR21xZmlHRzM3dldhaTkwN1VXRV8yOXdWRmhJNjM4Y0RVaXhPM3JMd9IBlwFBVV95cUxQWlFkY1lrcnpvVk5MM2FXY21Wa0hLRFplcjktQU1jTW1Td2E3SjRCS3NGZ2dCLXgxeVhYQmVmcURrZFBuekhySmxqM2V1eVl4bm9GemJOQm9fYzhSUDlYMFNKdXBWZU1VbWplQ05xNGlNal82YmV5UXJGRUIwTFAwUUJXRllTRERMdDNNVHJVNnNlWFYxUEE0?oc=5"
     }
   ],
   "hr_trends": [
@@ -73,10 +73,10 @@
       "category": "AUTO MARKET",
       "tag": "완성차·타이어 시장",
       "tag_class": "bg-rose-100 text-rose-700",
-      "title": "Electric Vehicle Aftermarket Market Forecast 2…",
-      "desc": "Electric Vehicle Aftermarket Market Forecast 2026-2034 by Replacement…",
-      "source": "Supply Chain Digital",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAtYkx1clRoUUxoc1RxTmJHSVRVN0lNcTJNYUJRY1FfYmRDaFZ6cmNZX1dQcGNYNVBRTUw4dXNLcXNuclRTSS12d3B2OGtTRE5LRTRRMWRvX3dvb1dQcXdVZEF3?oc=5"
+      "title": "Advanced Automotive Materials Market in South…",
+      "desc": "Advanced Automotive Materials Market in South Korea: Size, Trends and…",
+      "source": "IndexBox",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPX1ZuNHk5ZDNhX184SFRha2ZFNG9McVRkRGJKazFDUjNJLVZMb1lGV3RVd3FSWjRSVldjeWZlUFdsY1dTS0stREwwYTlYcWFHVzBnZGp2Z190UXFkZmltVWtDZlJsZGUxdVJaVjZoRjhDMnNFdkZ4M1dDdV9CQXRFdUdpZTk2SnJ3NkxVNEZNdUZWRnRZeFg2dzhPRWJYVFpnd3lpRlc1aDJFWElUdEdDcjNWSGhENk55dHVBT1RORQ?oc=5"
     },
     {
       "category": "HR & LABOR",
@@ -100,10 +100,10 @@
       "category": "MANAGEMENT",
       "tag": "관세·공급망",
       "tag_class": "bg-amber-100 text-amber-700",
-      "title": "The costs of the Trump administration’s tariff…",
-      "desc": "The costs of the Trump administration’s tariffs diverge for countries…",
-      "source": "Equitable Growth",
-      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQbmFCeXJVcndRNTN2dXo2NTU1Y0dHU25FVnIzRnBiUE02b3VKX2t5VklucjdVNzg3SC14OEhVdjNnU0o5NjljMDRVV1BvOFNIVDA0UEdwb2RndEQ4Qk5LeU9BdUZ1OEd3SjR6UEJFQ3dhSGtIQ0kwSGdyWi1NN1lFMktBdDNCOVF0X2hONDNJODZualpRMzdIdldNUGlsU1hJY3dKMUVYTDFqS3lpVkw3NHFWbkxWTmtFbmZTLVBoOUQ2a1pqWmI1TWx6WnhibzJabVFGZUdFMVBGZ3AzS1dyVnQ1Z1Y?oc=5"
+      "title": "The cost of tariffs goes beyond the tariff its…",
+      "desc": "The cost of tariffs goes beyond the tariff itself&nbsp;&nbsp;Supply Ch…",
+      "source": "Supply Chain Management Review",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPd2FSXzN5S0V5VUtCeHJvYXNRVllaWHdVUUtoYnhSbWFBSEdxZ21tbWQ4azMwTXQ4X1hBeVFhNXZFWjZaeDBESTJpUmtOOU00a3VFcm8yMW5NdWFlVVEta1FjRDJrbXI0dks2ZzBYVFJqaTBBV2Nlcy1PcGpqSjNPTk5B?oc=5"
     }
   ],
   "country_profile": {
