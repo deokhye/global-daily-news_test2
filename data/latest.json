@@ -1,11 +1,10 @@
 {
-  "generated_at": "2026-11-30T11:19:51.878867+09:00",
-  "generated_at_display": "2026-11-30 11:19 KST",
+  "generated_at": "2026-12-01T18:39:06.558138+09:00",
+  "generated_at_display": "2026-12-01 18:39 KST",
   "exchange_rate": {
-    "current_rate": 1337.0999755859375,
+    "current_rate": 1325.1300048828125,
     "change_pct": -0.48,
     "history_labels": [
-      "12월",
       "1월",
       "2월",
       "3월",
@@ -16,10 +15,10 @@
       "8월",
       "9월",
       "10월",
-      "11월"
+      "11월",
+      "12월"
     ],
     "history_values": [
-      1437.91,
       1449.7,
       1432.32,
       1516.13,
@@ -30,7 +29,8 @@
       1377.11,
       1350.5,
       1324.52,
-      1337.1
+      1332.11,
+      1325.13
     ],
     "source": "Yahoo Finance"
   },
@@ -38,34 +38,34 @@
     {
       "category": "TOP NEWS",
       "label_class": "text-rose-600",
-      "source": "The New York Times",
-      "title": "After Delay, Macy’s 100th Parade Finally Floats Down Sixth Avenue",
-      "summary": "After Delay, Macy’s 100th Parade Finally Floats Down Sixth Avenue&nbsp…",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWWRUc040Q1Nka2N2aVBwOWltRXEyUTdDNHYxd0FQZXhsM1hMRUNEZ19hVnhEaWhpZ2hKTUg1YUM0MDROSmJSQjJIZnZ2ckdyZ1QxaExTS1FTYmZaWm1CdWxRUVY0ZHk4SnlTWlN6M21NSWRXRFQtRDgyNkFZUnNOa20yRUc?oc=5"
+      "source": "BBC",
+      "title": "US judge pauses planned firing squad execution of Fort Hood attacker",
+      "summary": "US judge pauses planned firing squad execution of Fort Hood attacker&n…",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8xY1ZDV2FWWG93VHR4U3VfSEZHQ2w2djRXUlJjc2REY1hUMDAwQ1diLU02bkF6dFliLXhhWUh6UGF5SlI0OF9MTFYxRHJUT0VZREVvdUNJSlBpRVk?oc=5"
     },
     {
       "category": "BUSINESS",
       "label_class": "text-emerald-600",
-      "source": "The Washington Post",
-      "title": "Jensen Huang goes before Congress this week. Here’s what lawmakers want to know.",
-      "summary": "Jensen Huang goes before Congress this week. Here’s what lawmakers wan…",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNazJKNDY1X3cxMEtWeExxUi1qSVI5QUZIZUZjeFF2WVpYZG5lYnItdVBrdnBwenNiRkdkWjV6WmtmZUlqV09GQURpSHl1T2FkTnR6VHhFY2V1b0Z6VDNPZGF5aTlTS3pyM0lQem1fNVVFdmVsc19IM19QWUdOeUQ4a2Zkdm9HWEN5MXV2NC1XdndGaFpyTG1yNkFFQ1VnSXVZR2ZjOEZOZVNPSllXekRIZzJUNWdwdTdPZEUtcWUwY3B2V054?oc=5"
+      "source": "PBS",
+      "title": "Nvidia CEO testimony and shutdown fight highlight busy week for Congress",
+      "summary": "Nvidia CEO testimony and shutdown fight highlight busy week for Congre…",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNLXJFanRqaHJCbjV1T1ZnMUNUNHNvOWJaQTRVc09zd3k3MzdNRE1OSERWR0RORHd4Vm5FdWd6dU04R0JEY0RXZUIwanptYU1MYV9xdlkwa3o2Y3I3Q0VkOWUtdGVPWUNBeGRKcjJBMS11V05YTGNodlB6eFUwUUlMM2V4SW44WDBrSHcyak5ucElITnFjRzFvZXZ2Nm9tclpjbUsxc2hJcFZidw?oc=5"
     },
     {
       "category": "WORLD",
       "label_class": "text-blue-700",
-      "source": "The New York Times",
-      "title": "Right-Wing Bloc Wins Spanish Election, Defeating Sánchez",
-      "summary": "Right-Wing Bloc Wins Spanish Election, Defeating Sánchez&nbsp;&nbsp;Th…",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1obm5idE84MnZhcEo2ZjhPWkZLMDNWSDMtSVRQVmZwQ2lFbTRueTZCT3VQdm9EaExaaXNKTDV1WWJuLTcwWFJaQWJXZHExT0JHX2JrN1Ryem42bG5ZcmhZMWppVDVQbjIteXRRVlVJS3BaZ1c0NWtF?oc=5"
+      "source": "AP News",
+      "title": "Why the end of Pedro Sánchez’s tenure in Spain has thrilled Trump and Europe’s far right",
+      "summary": "Why the end of Pedro Sánchez’s tenure in Spain has thrilled Trump and…",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOSXRoWXoyeUxodnhaOWprZVJFYjI2aVAwS3BSWjRPUHQxbzFraUFKU2x3MGE3T2dxVDdYc0dRZlQtZXZWeU1ES21XNVpxTDJMUDBsLUc4US1WXzNSV3lhU1g5aGhwTmx2NmZoc1ZldjFzXzE4dXR0TmoxaGMzZEk1czdHWXhGRU9BLXJvbkZkdDUwc3l6R0V1UjMyOS1ZY2VNeHBoQXVpNzUtSmg0N25IMThjV2xLZGM?oc=5"
     },
     {
       "category": "SOCIETY",
       "label_class": "text-purple-600",
-      "source": "ABC News - Breaking News, Latest News and Videos",
-      "title": "Trump blasts MAGA influencers who have split with him over Iran",
-      "summary": "Trump blasts MAGA influencers who have split with him over Iran&nbsp;&…",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQWhVU3VuU01YSXZEaWt2YXVkT3BmZ05vU2p1SGdwb1JOSzU2bS1oU1Y4SjBfUTE4RkdVQ0Vzb2hHRmdMbXpiQms3UzJ5VXdIa3BCaXIzbU0zR0JheG5DZUxvLWpKVlI2R3diR21xZmlHRzM3dldhaTkwN1VXRV8yOXdWRmhJNjM4Y0RVaXhPM3JMd9IBlwFBVV95cUxQWlFkY1lrcnpvVk5MM2FXY21Wa0hLRFplcjktQU1jTW1Td2E3SjRCS3NGZ2dCLXgxeVhYQmVmcURrZFBuekhySmxqM2V1eVl4bm9GemJOQm9fYzhSUDlYMFNKdXBWZU1VbWplQ05xNGlNal82YmV5UXJGRUIwTFAwUUJXRllTRERMdDNNVHJVNnNlWFYxUEE0?oc=5"
+      "source": "UMass Dartmouth",
+      "title": "UMass Dartmouth expands access to historic Portuguese-American newspapers",
+      "summary": "UMass Dartmouth expands access to historic Portuguese-American newspap…",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVGdMZVoxS0FUcEhqZTN5S21IU0dQLWZBMlcxWTgwWkJsM2NZRnd3VjlyeWMxWDZMWFlaY2ZXUHNjdU92R011OUU0MVBuVXcxQV9HQUlVM3RJdVBTZ2FOT1N2Rmw0WEozNDlUSkJkVUJMS3lzTUVkb3p1WGNxMnFkaTE1ZU9jTHNlVUNzZzljbFNKQVFka21N?oc=5"
     }
   ],
   "hr_trends": [
@@ -73,10 +73,10 @@
       "category": "AUTO MARKET",
       "tag": "완성차·타이어 시장",
       "tag_class": "bg-rose-100 text-rose-700",
-      "title": "Advanced Automotive Materials Market in South…",
-      "desc": "Advanced Automotive Materials Market in South Korea: Size, Trends and…",
+      "title": "Functional Silanes Market To 2035: EV and Comp…",
+      "desc": "Functional Silanes Market To 2035: EV and Composite Demand Drive Forwa…",
       "source": "IndexBox",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPX1ZuNHk5ZDNhX184SFRha2ZFNG9McVRkRGJKazFDUjNJLVZMb1lGV3RVd3FSWjRSVldjeWZlUFdsY1dTS0stREwwYTlYcWFHVzBnZGp2Z190UXFkZmltVWtDZlJsZGUxdVJaVjZoRjhDMnNFdkZ4M1dDdV9CQXRFdUdpZTk2SnJ3NkxVNEZNdUZWRnRZeFg2dzhPRWJYVFpnd3lpRlc1aDJFWElUdEdDcjNWSGhENk55dHVBT1RORQ?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxORHpJcGFuckRnWkNKLWtlR0xJQnNlQWo4Z0l3X1dBV3lmYWZkLXU1QW1LRk4tX3hKd2JBbnMwcm1uVi1lMTFkOVBsUzVaSXc5bHpCbVQwQzlxcEVuc2lWZ0JXbUtHbFJ0cjNyc2YzNXNfNnc2dW1fckxROVd2cFlxWGtfbW1XbE9mRG5xbzZTcUFYbzkxYTM4dEh2NjRrTVhwb1dxOXFHTkxjVDZVaS03UURkSmd1SVljSHdza01n?oc=5"
     },
     {
       "category": "HR & LABOR",
@@ -91,19 +91,19 @@
       "category": "ECONOMY",
       "tag": "경기·금리",
       "tag_class": "bg-emerald-100 text-emerald-700",
-      "title": "US S&P Global PMI expected to ease in November",
-      "desc": "US S&amp;P Global PMI expected to ease in November&nbsp;&nbsp;www.tmgm…",
-      "source": "www.tmgm.com",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPLWYxMGxPM3ItdE5RaTV4bkFXdS1SN3J0ai1qQmRFVGgtOWJwSks2ejIxanRqcktsa0VQdnNwY3ZDZG1VYVpsQUZrUDZ2ckxEQnZuVFVQM25RS3g2OEhDYVlwaGZHd2gxcjZOQnkzNkhSWXZlRnFhcVlETWxvQVVLMWY0NGQ2ZElSM0JnbWtsbFJfRnRjNWFuTXNNcEM2Y1V4TmhGNHg1aXYyVGxGN28yNw?oc=5"
+      "title": "Texas factory output growth slows sharply amid…",
+      "desc": "Texas factory output growth slows sharply amid rising uncertainty&nbsp…",
+      "source": "Federal Reserve Bank of Dallas",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9oSkt3Xy1ZZ2x2WlY1eTNydGRoNTNyWVItTDhKeUVpZUhTSHZSY1ZuUzQ5SzBHRGQ5RWVaQW5TYTlNLUpueHJnWGMzSVdYYTBiUUZSd2JGMnRxRmdiVGlsa3ZUczRFb01U?oc=5"
     },
     {
       "category": "MANAGEMENT",
       "tag": "관세·공급망",
       "tag_class": "bg-amber-100 text-amber-700",
-      "title": "The cost of tariffs goes beyond the tariff its…",
-      "desc": "The cost of tariffs goes beyond the tariff itself&nbsp;&nbsp;Supply Ch…",
-      "source": "Supply Chain Management Review",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPd2FSXzN5S0V5VUtCeHJvYXNRVllaWHdVUUtoYnhSbWFBSEdxZ21tbWQ4azMwTXQ4X1hBeVFhNXZFWjZaeDBESTJpUmtOOU00a3VFcm8yMW5NdWFlVVEta1FjRDJrbXI0dks2ZzBYVFJqaTBBV2Nlcy1PcGpqSjNPTk5B?oc=5"
+      "title": "US tariff proposals threaten further disruptio…",
+      "desc": "US tariff proposals threaten further disruption to automotive supply c…",
+      "source": "Automotive Logistics",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNeUdWVUVwMWpSaDZMZ1ZjUTAycVVobGdIeURJZnBGWVBGX1hlOXgwTF9neXNmWDFKMk1fWkhkRTV5TGRuc2J4VlR5OGZBVERKTWVrMlM0cThjd0xFMVBYTzNxMUZDSlpiNUs0eDJOalZNU1UzX2huRTRXVHh4djNRZHJCTWp4dHRabkUwVVJyS09US3l0MEt4c2tlZUtwano5SFMtRDZRc2JoUnphUWVGVXNUWEpGLWNxMG5nZ3owOGxkVWpU?oc=5"
     }
   ],
   "country_profile": {
