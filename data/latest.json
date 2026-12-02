@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-01T18:39:06.558138+09:00",
-  "generated_at_display": "2026-12-01 18:39 KST",
+  "generated_at": "2026-12-03T01:29:56.514855+09:00",
+  "generated_at_display": "2026-12-03 01:29 KST",
   "exchange_rate": {
-    "current_rate": 1325.1300048828125,
-    "change_pct": -0.48,
+    "current_rate": 1326.02001953125,
+    "change_pct": 0.15,
     "history_labels": [
       "1월",
       "2월",
@@ -29,8 +29,8 @@
       1377.11,
       1350.5,
       1324.52,
-      1332.11,
-      1325.13
+      1331.47,
+      1326.02
     ],
     "source": "Yahoo Finance"
   },
@@ -38,34 +38,34 @@
     {
       "category": "TOP NEWS",
       "label_class": "text-rose-600",
-      "source": "BBC",
-      "title": "US judge pauses planned firing squad execution of Fort Hood attacker",
-      "summary": "US judge pauses planned firing squad execution of Fort Hood attacker&n…",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8xY1ZDV2FWWG93VHR4U3VfSEZHQ2w2djRXUlJjc2REY1hUMDAwQ1diLU02bkF6dFliLXhhWUh6UGF5SlI0OF9MTFYxRHJUT0VZREVvdUNJSlBpRVk?oc=5"
+      "source": "Yahoo Finance",
+      "title": "Nvidia CEO Jensen Huang faces a troubling new development",
+      "summary": "Nvidia CEO Jensen Huang faces a troubling new development&nbsp;&nbsp;Y…",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQQTE1ZzNxVXpjVzEyVVFWOUo0U21BaUdrN1QwckZmaGFWNmgwam1DT1VxczhPLTZGTUhsMnFCYTVFVWk3cVdGS0pPOG9aeU1seUwwZUNRQjk0RkZQMk1qSHBpQlZlRTRIZ0FaRHgwNmxCRHc5NDZuTFJNR0FMT3ZWLUVGeUx6bnZWUWtmNnVHZlRTQ0V5X2lnOGtB?oc=5"
     },
     {
       "category": "BUSINESS",
       "label_class": "text-emerald-600",
-      "source": "PBS",
-      "title": "Nvidia CEO testimony and shutdown fight highlight busy week for Congress",
-      "summary": "Nvidia CEO testimony and shutdown fight highlight busy week for Congre…",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNLXJFanRqaHJCbjV1T1ZnMUNUNHNvOWJaQTRVc09zd3k3MzdNRE1OSERWR0RORHd4Vm5FdWd6dU04R0JEY0RXZUIwanptYU1MYV9xdlkwa3o2Y3I3Q0VkOWUtdGVPWUNBeGRKcjJBMS11V05YTGNodlB6eFUwUUlMM2V4SW44WDBrSHcyak5ucElITnFjRzFvZXZ2Nm9tclpjbUsxc2hJcFZidw?oc=5"
+      "source": "Yahoo Finance",
+      "title": "Warren Buffett dies: Tributes mourning the 'Oracle of Omaha' pour in from Greg Abel, Tim Cook, and others",
+      "summary": "Warren Buffett dies: Tributes mourning the 'Oracle of Omaha' pour in f…",
+      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOV2NodjBlWDkxWlFhZmNZR1JJaUhMbFBuMUVVRngwUmR3cC1NUmxvR3JwSGZlNmE2aG5mZ3lNYjE1c1oyd1BKSzE3VzJSY1VXYlNXUkw1RzBqVkdWb2dFWHByb0xJdVNjeDJSVks3dURxVGtURWxGaDFSTTZPVXAyOTVISTRkQ0xVLVZpZldsaG14UzloaTkzZEFSeEY0X2J1NHl2eGpCSnZNaGlnRDZfM0x3OGtjMjdpZE55WkNNbzV4MXFPZGtvVi1Qc2hqcU1ZX2s5Q3ptU2I0emRYUVVUaUxzeTRYdDVpTXc?oc=5"
     },
     {
       "category": "WORLD",
       "label_class": "text-blue-700",
-      "source": "AP News",
-      "title": "Why the end of Pedro Sánchez’s tenure in Spain has thrilled Trump and Europe’s far right",
-      "summary": "Why the end of Pedro Sánchez’s tenure in Spain has thrilled Trump and…",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOSXRoWXoyeUxodnhaOWprZVJFYjI2aVAwS3BSWjRPUHQxbzFraUFKU2x3MGE3T2dxVDdYc0dRZlQtZXZWeU1ES21XNVpxTDJMUDBsLUc4US1WXzNSV3lhU1g5aGhwTmx2NmZoc1ZldjFzXzE4dXR0TmoxaGMzZEk1czdHWXhGRU9BLXJvbkZkdDUwc3l6R0V1UjMyOS1ZY2VNeHBoQXVpNzUtSmg0N25IMThjV2xLZGM?oc=5"
+      "source": "WSJ",
+      "title": "NATO Split on Countering Russian Hybrid Attacks as War Creeps Toward Its Borders",
+      "summary": "NATO Split on Countering Russian Hybrid Attacks as War Creeps Toward I…",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOaHRYd0hWc3FwdkQyRzBUX0xJUTdpaDNfSHRaWGc4MERWVS1fXzJoTzFuc0tQSGpjaUExcF82Mk1jRHdVcW1tQlAtZjFqNHN6Y3FWZnZKclNMNlhvUE5NbU5GRDJDZlFuSGZNY0JieUVpNEM0bUNDUGZzVFduYlMxbUk1cXlaWllhX0NQb2pwQXIzTEZaRzhWS0Nob21VZVJCYXpJakg0YklRSnRaOGhNckF4SWRTaV9CTnBDaDVUSQ?oc=5"
     },
     {
       "category": "SOCIETY",
       "label_class": "text-purple-600",
-      "source": "UMass Dartmouth",
-      "title": "UMass Dartmouth expands access to historic Portuguese-American newspapers",
-      "summary": "UMass Dartmouth expands access to historic Portuguese-American newspap…",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVGdMZVoxS0FUcEhqZTN5S21IU0dQLWZBMlcxWTgwWkJsM2NZRnd3VjlyeWMxWDZMWFlaY2ZXUHNjdU92R011OUU0MVBuVXcxQV9HQUlVM3RJdVBTZ2FOT1N2Rmw0WEozNDlUSkJkVUJMS3lzTUVkb3p1WGNxMnFkaTE1ZU9jTHNlVUNzZzljbFNKQVFka21N?oc=5"
+      "source": "American Nuclear Society -- ANS",
+      "title": "Westinghouse, Nordion, and PSEG team up to produce Co‑60 in the United States",
+      "summary": "Westinghouse, Nordion, and PSEG team up to produce Co‑60 in the United…",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNX3J6MnlIV2tQWGhQSHJQaWh4UzY5OHdsMGJNcE1JZWZyYWxkd3hua3VFVy1GdzdJV1RMaTJNNDVlRlQ2Vlp6SnF5TUQyZERFZjhIa2gwNVZydHpvc1dOOGR4VjF5SldBbHM4U291Yko3LUo5LVVjM25CM2lUNm9ZU09oSS13VWZUTTIxRFNnMVdsRVRaMjEyZ2NBVk1TVGxoWkFGZFhiSG5xaloxVm1EWjA1cw?oc=5"
     }
   ],
   "hr_trends": [
@@ -73,28 +73,28 @@
       "category": "AUTO MARKET",
       "tag": "완성차·타이어 시장",
       "tag_class": "bg-rose-100 text-rose-700",
-      "title": "Functional Silanes Market To 2035: EV and Comp…",
-      "desc": "Functional Silanes Market To 2035: EV and Composite Demand Drive Forwa…",
-      "source": "IndexBox",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxORHpJcGFuckRnWkNKLWtlR0xJQnNlQWo4Z0l3X1dBV3lmYWZkLXU1QW1LRk4tX3hKd2JBbnMwcm1uVi1lMTFkOVBsUzVaSXc5bHpCbVQwQzlxcEVuc2lWZ0JXbUtHbFJ0cjNyc2YzNXNfNnc2dW1fckxROVd2cFlxWGtfbW1XbE9mRG5xbzZTcUFYbzkxYTM4dEh2NjRrTVhwb1dxOXFHTkxjVDZVaS03UURkSmd1SVljSHdza01n?oc=5"
+      "title": "Automotive Pressure Sensor Market Size, Foreca…",
+      "desc": "Automotive Pressure Sensor Market Size, Forecasts Report 2026-2035&nbs…",
+      "source": "Global Market Insights Inc.",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNYmdzaS1EbnBYM3o2U1YxYmRrRFVuTFc2QWwtSFQxSm1BWmxkbU16NlRhVTg3NFhLM09sSkY1UGxHbW9UYkhaSDYyVjdNQXFxUXp2WHZ1UXdHSUQwRGJMcERUblNVQjhCTy1wVjJUdHVGYnFlaXoxLXlZRFJCcVd2dlM1T3o?oc=5"
     },
     {
       "category": "HR & LABOR",
       "tag": "노동법·인력",
       "tag_class": "bg-indigo-100 text-indigo-700",
-      "title": "State Noncompete Law Tracker",
-      "desc": "State Noncompete Law Tracker&nbsp;&nbsp;Economic Innovation Group",
-      "source": "Economic Innovation Group",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1xb3RVMDBVRDNoWkdFSTVhWHNrYjFlZkZvbnJ2cXVxdlI0MkQ5ZU1xMjZicEJ3dnZWWGl2SndsYzNzQjBiekp6V0lLckVpQQ?oc=5"
+      "title": "Battery Manufacturing in the Southeast: Opport…",
+      "desc": "Battery Manufacturing in the Southeast: Opportunities and Risks&nbsp;&…",
+      "source": "The National Law Review",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNeUNYVWI5OGdQVGgwS2h1LUdpemdPeTEwREp1YWJwUU9FOHFUUU9QYVpUV0YwdHVldllnZ1dnaDJPOV9VR2VVcFVxQWN5bU1EcGx6N2xpYWU0cWJXNklkbWZ5MFFlN29FLUdpWTY2WldBcV95QlQ5ZC1aNFRfYnBMakU1MHhQV2pJZGpIa2ZXOVdRUdIBlwFBVV95cUxNeGNiMlkyVFNhS29mcFRnREx5WGdBdUFiLV8xNzZqWGZrVVBsYmEyUHYwZUF5Rk5WWXJNdFAwc2ZiVXUta2QxTXBQcVBfaDExQWVZdWV5ZTRYZ2xTVllzdTNtNkhVQktDa3c4MEQ0MWxNMDlvWkc5RWxfdlFVOWRRaWdBX1VQdktCTVFiUnhKYVhTMU5ESm9N?oc=5"
     },
     {
       "category": "ECONOMY",
       "tag": "경기·금리",
       "tag_class": "bg-emerald-100 text-emerald-700",
-      "title": "Texas factory output growth slows sharply amid…",
-      "desc": "Texas factory output growth slows sharply amid rising uncertainty&nbsp…",
-      "source": "Federal Reserve Bank of Dallas",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9oSkt3Xy1ZZ2x2WlY1eTNydGRoNTNyWVItTDhKeUVpZUhTSHZSY1ZuUzQ5SzBHRGQ5RWVaQW5TYTlNLUpueHJnWGMzSVdYYTBiUUZSd2JGMnRxRmdiVGlsa3ZUczRFb01U?oc=5"
+      "title": "Strong demand keeps US manufacturing PMI near…",
+      "desc": "Strong demand keeps US manufacturing PMI near four-year high in Novemb…",
+      "source": "Reuters",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPa0RhbFhMYTl1Y2l1RjdaeXFoZmNPX3dVb2NDS3gwRU5vbGIyNlcyYjJNVEJVcDEtbEYzNW9ZQ3F5WjhVeEtiQ2Z5UlpaemhqWTNVWktiaGowZVBHeDdvTGdDeFAwQjdiX2p5WXhSelZRVlpfdUZ4S2JJYVNjc3lVNUNCdl9TeFRCa1BuR1Z6M2xMREdtRmYzUkJjY0xRZzNJaWl6SUFCT013RkRGQ3UyTXNwcFM?oc=5"
     },
     {
       "category": "MANAGEMENT",
