@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-03T01:29:56.514855+09:00",
-  "generated_at_display": "2026-12-03 01:29 KST",
+  "generated_at": "2026-12-04T05:47:38.183031+09:00",
+  "generated_at_display": "2026-12-04 05:47 KST",
   "exchange_rate": {
-    "current_rate": 1326.02001953125,
-    "change_pct": 0.15,
+    "current_rate": 1319.3399658203125,
+    "change_pct": -0.61,
     "history_labels": [
       "1월",
       "2월",
@@ -30,7 +30,7 @@
       1350.5,
       1324.52,
       1331.47,
-      1326.02
+      1319.34
     ],
     "source": "Yahoo Finance"
   },
@@ -38,34 +38,34 @@
     {
       "category": "TOP NEWS",
       "label_class": "text-rose-600",
-      "source": "Yahoo Finance",
-      "title": "Nvidia CEO Jensen Huang faces a troubling new development",
-      "summary": "Nvidia CEO Jensen Huang faces a troubling new development&nbsp;&nbsp;Y…",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQQTE1ZzNxVXpjVzEyVVFWOUo0U21BaUdrN1QwckZmaGFWNmgwam1DT1VxczhPLTZGTUhsMnFCYTVFVWk3cVdGS0pPOG9aeU1seUwwZUNRQjk0RkZQMk1qSHBpQlZlRTRIZ0FaRHgwNmxCRHc5NDZuTFJNR0FMT3ZWLUVGeUx6bnZWUWtmNnVHZlRTQ0V5X2lnOGtB?oc=5"
+      "source": "The New York Times",
+      "title": "‘We Feel Betrayed’: Native Americans See Permitting Bill as an Affront",
+      "summary": "‘We Feel Betrayed’: Native Americans See Permitting Bill as an Affront…",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTkZ0c0xEdklUc3pyeXJYanJPYVZidERVYWRKVmE5WFdFRExzeklNVWx6UG5hUG9ZWXU2cklmSExaMXdsVjZ5MDltWFhlRjIxeUdaVGVsNXhfbGlsMGVXMzBhZVVFbC0zeUE2UE13R0hmVUswUzRkMWNCUnZyUDh6WDBOV2k5SkNyMWhwaUo2MlRYdWFt?oc=5"
     },
     {
       "category": "BUSINESS",
       "label_class": "text-emerald-600",
-      "source": "Yahoo Finance",
-      "title": "Warren Buffett dies: Tributes mourning the 'Oracle of Omaha' pour in from Greg Abel, Tim Cook, and others",
-      "summary": "Warren Buffett dies: Tributes mourning the 'Oracle of Omaha' pour in f…",
-      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOV2NodjBlWDkxWlFhZmNZR1JJaUhMbFBuMUVVRngwUmR3cC1NUmxvR3JwSGZlNmE2aG5mZ3lNYjE1c1oyd1BKSzE3VzJSY1VXYlNXUkw1RzBqVkdWb2dFWHByb0xJdVNjeDJSVks3dURxVGtURWxGaDFSTTZPVXAyOTVISTRkQ0xVLVZpZldsaG14UzloaTkzZEFSeEY0X2J1NHl2eGpCSnZNaGlnRDZfM0x3OGtjMjdpZE55WkNNbzV4MXFPZGtvVi1Qc2hqcU1ZX2s5Q3ptU2I0emRYUVVUaUxzeTRYdDVpTXc?oc=5"
+      "source": "The New York Times",
+      "title": "Live Updates: Nvidia CEO Jensen Huang Grilled in Senate Testimony",
+      "summary": "Live Updates: Nvidia CEO Jensen Huang Grilled in Senate Testimony&nbsp…",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNalZ6VWpwUm9vdWFOTjhYYTRzTFlFWEpubWczWmhJWnRIcXBsRUJKTDFacWpROHhxOGFIdkRzampST1N3QzFZTUJlQ3ZSblFLeU9MdU5DUzlhMjgxT2ZGQ05WSXZUWWNXdmx5OTBoLW1oYkNoTWJvTkxjblJjY3ByN2ZHcw?oc=5"
     },
     {
       "category": "WORLD",
       "label_class": "text-blue-700",
       "source": "WSJ",
-      "title": "NATO Split on Countering Russian Hybrid Attacks as War Creeps Toward Its Borders",
-      "summary": "NATO Split on Countering Russian Hybrid Attacks as War Creeps Toward I…",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOaHRYd0hWc3FwdkQyRzBUX0xJUTdpaDNfSHRaWGc4MERWVS1fXzJoTzFuc0tQSGpjaUExcF82Mk1jRHdVcW1tQlAtZjFqNHN6Y3FWZnZKclNMNlhvUE5NbU5GRDJDZlFuSGZNY0JieUVpNEM0bUNDUGZzVFduYlMxbUk1cXlaWllhX0NQb2pwQXIzTEZaRzhWS0Nob21VZVJCYXpJakg0YklRSnRaOGhNckF4SWRTaV9CTnBDaDVUSQ?oc=5"
+      "title": "Exclusive | Rubio Told NATO Officials Russia Isn’t Serious About Peace in Ukraine",
+      "summary": "Exclusive | Rubio Told NATO Officials Russia Isn’t Serious About Peace…",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWWRpY3RxQ0l6SXV6V1NkaWhhVjBKTEZvUjlzeGZ6dE5MZkFOOEFxck92R0xza0h5dnRxUDFNaDh2M3BXLWFWOHRuTXl5Mld1MVgyMHhJVjVwdjdhQUd6ZC1mVElZMHRCS0N5SWluVjBGai14d25penpjenRURXFUaGlVUkRQanlEUGpRd0EweUxyZUZHbW5veUVFYXo4bGNGX3FkT0tB?oc=5"
     },
     {
       "category": "SOCIETY",
       "label_class": "text-purple-600",
       "source": "American Nuclear Society -- ANS",
-      "title": "Westinghouse, Nordion, and PSEG team up to produce Co‑60 in the United States",
-      "summary": "Westinghouse, Nordion, and PSEG team up to produce Co‑60 in the United…",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNX3J6MnlIV2tQWGhQSHJQaWh4UzY5OHdsMGJNcE1JZWZyYWxkd3hua3VFVy1GdzdJV1RMaTJNNDVlRlQ2Vlp6SnF5TUQyZERFZjhIa2gwNVZydHpvc1dOOGR4VjF5SldBbHM4U291Yko3LUo5LVVjM25CM2lUNm9ZU09oSS13VWZUTTIxRFNnMVdsRVRaMjEyZ2NBVk1TVGxoWkFGZFhiSG5xaloxVm1EWjA1cw?oc=5"
+      "title": "Aalo Atomics achieves criticality on July 4",
+      "summary": "Aalo Atomics achieves criticality on July 4&nbsp;&nbsp;American Nuclea…",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZEdxQm85dW0yM3Z4UVF3US1WTVRIU2ZlSldXNzkzYmVKWlNTdV9CMkZob3dTeG40bXQwcFB5dmh1VkI4SE9SWHZMRWhRak1rd1U3TEgtRWNoWXlndGhkUEZUOHlodHRyaF9jSHdHaFhjYjFuekMzSk4xbzV4UExlNENfdk1IOTRnNGc?oc=5"
     }
   ],
   "hr_trends": [
@@ -73,10 +73,10 @@
       "category": "AUTO MARKET",
       "tag": "완성차·타이어 시장",
       "tag_class": "bg-rose-100 text-rose-700",
-      "title": "Automotive Pressure Sensor Market Size, Foreca…",
-      "desc": "Automotive Pressure Sensor Market Size, Forecasts Report 2026-2035&nbs…",
+      "title": "Automotive Logistics Market Size, Forecasts Re…",
+      "desc": "Automotive Logistics Market Size, Forecasts Report 2026-2035&nbsp;&nbs…",
       "source": "Global Market Insights Inc.",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNYmdzaS1EbnBYM3o2U1YxYmRrRFVuTFc2QWwtSFQxSm1BWmxkbU16NlRhVTg3NFhLM09sSkY1UGxHbW9UYkhaSDYyVjdNQXFxUXp2WHZ1UXdHSUQwRGJMcERUblNVQjhCTy1wVjJUdHVGYnFlaXoxLXlZRFJCcVd2dlM1T3o?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5wSXBSeVhUNXdZWDgtdXd3a3h1US1WWEkxYWR6YzBOY19TaDhYV3duS0oxR0w1NG5iOUNreUduenJWaHRob1ZfQTEzbXJRZlRyeVNUM2xaekZIUE51ekVUQzcxVmNoNHNaSS13eHV6QXR0TWREdjZWbG1xQkU?oc=5"
     },
     {
       "category": "HR & LABOR",
@@ -100,10 +100,10 @@
       "category": "MANAGEMENT",
       "tag": "관세·공급망",
       "tag_class": "bg-amber-100 text-amber-700",
-      "title": "US tariff proposals threaten further disruptio…",
-      "desc": "US tariff proposals threaten further disruption to automotive supply c…",
-      "source": "Automotive Logistics",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNeUdWVUVwMWpSaDZMZ1ZjUTAycVVobGdIeURJZnBGWVBGX1hlOXgwTF9neXNmWDFKMk1fWkhkRTV5TGRuc2J4VlR5OGZBVERKTWVrMlM0cThjd0xFMVBYTzNxMUZDSlpiNUs0eDJOalZNU1UzX2huRTRXVHh4djNRZHJCTWp4dHRabkUwVVJyS09US3l0MEt4c2tlZUtwano5SFMtRDZRc2JoUnphUWVGVXNUWEpGLWNxMG5nZ3owOGxkVWpU?oc=5"
+      "title": "First Shift: Shipping risk and new rules resha…",
+      "desc": "First Shift: Shipping risk and new rules reshape 2027 planning&nbsp;&n…",
+      "source": "Supply Chain Management Review",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPMU1lQ2JQZ1ZFZGw2QVRPX3dzd2Z1Uy1ybjhNblYyM0ZMNS1HYTEyUEd5aE9nUVBEa2hfakx1SVRzd1FOSzdEUWk1RVRYay1MYXRpV1dJNnZJLTNtRHpvMzZxcC1LZzFRZF9nSlh1ZTh1SmwtSEZyZkFqVXlwcUJkdnRjLWtoTnBncnRYREpVWkV5REVq?oc=5"
     }
   ],
   "country_profile": {
