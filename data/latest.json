@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-04T19:28:32.962914+09:00",
-  "generated_at_display": "2026-12-04 19:28 KST",
+  "generated_at": "2026-12-05T11:43:33.976263+09:00",
+  "generated_at_display": "2026-12-05 11:43 KST",
   "exchange_rate": {
-    "current_rate": 1322.0799560546875,
-    "change_pct": -0.26,
+    "current_rate": 1316.3900146484375,
+    "change_pct": -0.69,
     "history_labels": [
       "1월",
       "2월",
@@ -30,7 +30,7 @@
       1350.5,
       1324.52,
       1331.47,
-      1322.08
+      1318.08
     ],
     "source": "Yahoo Finance"
   },
@@ -38,34 +38,34 @@
     {
       "category": "TOP NEWS",
       "label_class": "text-rose-600",
-      "source": "NBC News",
-      "title": "Judge orders ICE to release Princeton Ph.D. student with pending asylum claim",
-      "summary": "Judge orders ICE to release Princeton Ph.D. student with pending asylu…",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTktyRmtmV21zRllNWEk2c3dpWVNJSlZ5YWpuTFZjaDBjNTE2VHRFcGZNT0lmbVE1NWxBeE85eVAyY21QWWlKXzRRZ0VhT0hJTUxoc0M5YUhJRVNRMUtMVmhsczhJcHEwQ0NTX084bEVaSFo1RmlrRjgwZFhYU1gzbHlMeWZadVZNMTJyZGV2TVBzS3ZqVTllcVpDUjBDWWtVS20tYnVJOXNwSTVKY1JCVm44enhodw?oc=5"
+      "source": "The New York Times",
+      "title": "Air Force Pilot Rescued After F-16 Jet Crashes Into Strait of Hormuz",
+      "summary": "Air Force Pilot Rescued After F-16 Jet Crashes Into Strait of Hormuz&n…",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQa284QVBZYnR5NDFCWXRfblJ5a3dRLTJVeHRPLVZTZE1XeHEtZWJCRURXMUhzODQyUTJEU21wZkFmWWs4blE1VXFtRUZMdjduSTJJdjNLdmh4NjJHTEtDOUJNTTl0ckJYek1VdEsyQ25VcUNkRWFDaTB3eXQ0dmw0cFBKQWFpczlQMFRSUFBLcmNwV0Q2T2hOTHFOTG5sTTA?oc=5"
     },
     {
       "category": "BUSINESS",
       "label_class": "text-emerald-600",
-      "source": "TechCrunch",
-      "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
-      "summary": "Jensen Huang lied to Congress and should be prosecuted, Warren says&nb…",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOc2lMck42STdZaWhYUEZnUl83VklHMFZGUEZWRl84ODktbF8xaEJjQ21laVhEU1lBNkYtM2YyNURiZnJ2YW94cURBZ3VlQ3Y4X2hFZ0pxcVBoZlI2T1JPUFRHbWl2OEhET2Rwclh2SzFtcnlpdmU5MkZTUW4tUVB0VGcxMHBkeVN5STRUMHZuSi1Vakd5cWtTZzl3ZFFxallVUno0?oc=5"
+      "source": "NBC News",
+      "title": "Meeting Alice, deleted messages, a call from Vance: Highlights from Jensen Huang’s House testimony",
+      "summary": "Meeting Alice, deleted messages, a call from Vance: Highlights from Je…",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNb1VTcFZ2OFhRMk9UVDhpUUpnRzc4RlFycWNSc3JldEprVHZYSUVTN2JsejJkRGJvU0VyOU1EUEJlR0ljNW9Id0tNcmJVZ0Y1WmdzNDJ3emctREx5cFdWT0xLRmFKdDJ0U195RGNLbUdfNG05NWs1UGRFd1BkU3dCQUlPejI0U1ZodXFhU0dVSWxsS3JNS0dJbi1RVXphaUwwMTl2LWdBQ3pmelpwTUhhWkt6eXcwSlZKV3VMTHJwbDVYTnc?oc=5"
     },
     {
       "category": "WORLD",
       "label_class": "text-blue-700",
-      "source": "Reuters",
-      "title": "Russia summons UK and French ambassadors over alleged Burnham-Macron call",
-      "summary": "Russia summons UK and French ambassadors over alleged Burnham-Macron c…",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcnptQ1BxTUVlVGxzaUxNa0NhY0pnVk5wT2t0UUY1VndxakdWZkh3bTdGN0Z5clQzN2hMRlJEZ0VKNjVfZTVveG50bF9XVF9HQnc0dWo0NE5za3dCcV9CNXgwZ0lRX25iOXBvTERnSFUyOXNFZUxXT3NqNUs3bzZlU0llMHlnS1h4c1lPSmFtQ1BnMU0tNGYtaW15djNJWTFSZ1ktMGEyeEtYOE52cHBKZQ?oc=5"
+      "source": "POLITICO.eu",
+      "title": "Kremlin says everything is ‘under control’ after 5 die at major Russian nuclear facility",
+      "summary": "Kremlin says everything is ‘under control’ after 5 die at major Russia…",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPQlNaLWlPQzk5UEdjOE9COG0xTl9EZDlYLXNDY1N0dTI1U2FSVGlGT1o5VkJIQnJtQUROUXpOaXUwaWNlTmFHUlFzYzdjSEg1eC1rWXM5ZW1pc25iMjZNWTJRVllKbWJDXzBURjhfbmVKc0lja2pUWE96UUhhVFdlYTJScG9OQVdDZ1hETy1Ldw?oc=5"
     },
     {
       "category": "SOCIETY",
       "label_class": "text-purple-600",
-      "source": "ABC News - Breaking News, Latest News and Videos",
-      "title": "'Let Data Reign': Trump goes all in on controversial data centers",
-      "summary": "'Let Data Reign': Trump goes all in on controversial data centers&nbsp…",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOb1VtazEtTTZBendJOWNnaTQ5b2E5Z003aHQ4eC1QYS1hSWNBYndPX2lPcklQZ0NleW9mSzY0U2tKWnNUQTZlS0ZLbVV6bDUtd2ZiZG5KQ0dJOHpWYzI2dnBQM0RfNGpRVmtzLXJBTGVWX3M2N0xwSlBNNTFuWUhCX2JhbDF2R3RGUGY2eS03U25Gd1pYTExUdFV4LVROcm1UWlA5ME9wc3jSAa4BQVVfeXFMTkw1dmlnQjdGa0hPUDVoeEJjWTNrWEQtSVlrbWYxOFNES3ZnVGxDYTdhR1VqNUVXZ080dzhsX1NfMFpjSnQxaFItdUtINjBjM2Fjc0NSazlubE9zYmppbTZHOUpnb0dENlRieVlQQVRpXzdrS3F5TmhiMmNBSkdOYXpCQl9IZXhYZW9GcVhDNTBmZS12YnJNZjdLWjNGMGZBRHduZXYwTXhvWHVIQ2RB?oc=5"
+      "source": "American Nuclear Society -- ANS",
+      "title": "Aalo Atomics achieves criticality on July 4",
+      "summary": "Aalo Atomics achieves criticality on July 4&nbsp;&nbsp;American Nuclea…",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZEdxQm85dW0yM3Z4UVF3US1WTVRIU2ZlSldXNzkzYmVKWlNTdV9CMkZob3dTeG40bXQwcFB5dmh1VkI4SE9SWHZMRWhRak1rd1U3TEgtRWNoWXlndGhkUEZUOHlodHRyaF9jSHdHaFhjYjFuekMzSk4xbzV4UExlNENfdk1IOTRnNGc?oc=5"
     }
   ],
   "hr_trends": [
@@ -73,10 +73,10 @@
       "category": "AUTO MARKET",
       "tag": "완성차·타이어 시장",
       "tag_class": "bg-rose-100 text-rose-700",
-      "title": "Automotive Logistics Market Size, Forecasts Re…",
-      "desc": "Automotive Logistics Market Size, Forecasts Report 2026-2035&nbsp;&nbs…",
+      "title": "Automotive Pressure Sensor Market Size, Foreca…",
+      "desc": "Automotive Pressure Sensor Market Size, Forecasts Report 2026-2035&nbs…",
       "source": "Global Market Insights Inc.",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5wSXBSeVhUNXdZWDgtdXd3a3h1US1WWEkxYWR6YzBOY19TaDhYV3duS0oxR0w1NG5iOUNreUduenJWaHRob1ZfQTEzbXJRZlRyeVNUM2xaekZIUE51ekVUQzcxVmNoNHNaSS13eHV6QXR0TWREdjZWbG1xQkU?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNYmdzaS1EbnBYM3o2U1YxYmRrRFVuTFc2QWwtSFQxSm1BWmxkbU16NlRhVTg3NFhLM09sSkY1UGxHbW9UYkhaSDYyVjdNQXFxUXp2WHZ1UXdHSUQwRGJMcERUblNVQjhCTy1wVjJUdHVGYnFlaXoxLXlZRFJCcVd2dlM1T3o?oc=5"
     },
     {
       "category": "HR & LABOR",
@@ -100,10 +100,10 @@
       "category": "MANAGEMENT",
       "tag": "관세·공급망",
       "tag_class": "bg-amber-100 text-amber-700",
-      "title": "First Shift: Shipping risk and new rules resha…",
-      "desc": "First Shift: Shipping risk and new rules reshape 2027 planning&nbsp;&n…",
+      "title": "First Shift: Tariff proposals and freight cost…",
+      "desc": "First Shift: Tariff proposals and freight costs reshape 2027 planning&…",
       "source": "Supply Chain Management Review",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPMU1lQ2JQZ1ZFZGw2QVRPX3dzd2Z1Uy1ybjhNblYyM0ZMNS1HYTEyUEd5aE9nUVBEa2hfakx1SVRzd1FOSzdEUWk1RVRYay1MYXRpV1dJNnZJLTNtRHpvMzZxcC1LZzFRZF9nSlh1ZTh1SmwtSEZyZkFqVXlwcUJkdnRjLWtoTnBncnRYREpVWkV5REVq?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNazB2cWd6cFdVZ2hFQ1BCd1d2ZEsxdEdidy1jQXBHckozMUNIUUtpLTZSSjU4TWRZZzRGenVVLWMxOU9GVGtIR2VBT3ZMNnVJR3JfSHo0bzIzTVpEUzN3ZndkQndMcndwSjBCQm1ibGNoUzJkRVdUcUxCZHQybXd2Q1RoZWNWUHJGRndCb3hPMGVjd2psOHgxenRiWTdlUQ?oc=5"
     }
   ],
   "country_profile": {
