@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-05T11:43:33.976263+09:00",
-  "generated_at_display": "2026-12-05 11:43 KST",
+  "generated_at": "2026-12-06T10:58:15.050415+09:00",
+  "generated_at_display": "2026-12-06 10:58 KST",
   "exchange_rate": {
-    "current_rate": 1316.3900146484375,
-    "change_pct": -0.69,
+    "current_rate": 1322.699951171875,
+    "change_pct": 0.48,
     "history_labels": [
       "1월",
       "2월",
@@ -30,7 +30,7 @@
       1350.5,
       1324.52,
       1331.47,
-      1318.08
+      1322.7
     ],
     "source": "Yahoo Finance"
   },
@@ -38,26 +38,26 @@
     {
       "category": "TOP NEWS",
       "label_class": "text-rose-600",
-      "source": "The New York Times",
-      "title": "Air Force Pilot Rescued After F-16 Jet Crashes Into Strait of Hormuz",
-      "summary": "Air Force Pilot Rescued After F-16 Jet Crashes Into Strait of Hormuz&n…",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQa284QVBZYnR5NDFCWXRfblJ5a3dRLTJVeHRPLVZTZE1XeHEtZWJCRURXMUhzODQyUTJEU21wZkFmWWs4blE1VXFtRUZMdjduSTJJdjNLdmh4NjJHTEtDOUJNTTl0ckJYek1VdEsyQ25VcUNkRWFDaTB3eXQ0dmw0cFBKQWFpczlQMFRSUFBLcmNwV0Q2T2hOTHFOTG5sTTA?oc=5"
+      "source": "CBS News",
+      "title": "Fort Hood gunman Nidal Hasan executed by firing squad",
+      "summary": "Fort Hood gunman Nidal Hasan executed by firing squad&nbsp;&nbsp;CBS N…",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPVW03MnBYenRicHBPdVRrTFVCOEY1WDdDYV9nVTJjekdGTEVFdkhpYVZmSlVDV3FuRldVclpBSTRlUHllQ3FRcUVfdENHTDFhSW1IcUZMWXNDNU5meWp3UEdieVlReUZhM0xOaFNqeTZxTlJoRk9WbU5La2ZLSHAxRw?oc=5"
     },
     {
       "category": "BUSINESS",
       "label_class": "text-emerald-600",
-      "source": "NBC News",
-      "title": "Meeting Alice, deleted messages, a call from Vance: Highlights from Jensen Huang’s House testimony",
-      "summary": "Meeting Alice, deleted messages, a call from Vance: Highlights from Je…",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNb1VTcFZ2OFhRMk9UVDhpUUpnRzc4RlFycWNSc3JldEprVHZYSUVTN2JsejJkRGJvU0VyOU1EUEJlR0ljNW9Id0tNcmJVZ0Y1WmdzNDJ3emctREx5cFdWT0xLRmFKdDJ0U195RGNLbUdfNG05NWs1UGRFd1BkU3dCQUlPejI0U1ZodXFhU0dVSWxsS3JNS0dJbi1RVXphaUwwMTl2LWdBQ3pmelpwTUhhWkt6eXcwSlZKV3VMTHJwbDVYTnc?oc=5"
+      "source": "TechCrunch",
+      "title": "Jensen Huang does not recall",
+      "summary": "Jensen Huang does not recall&nbsp;&nbsp;TechCrunch'Do you have a memor…",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE83dTloLXN3b0JMeDhaY2pxZGlHeWg5UG5JbE1BMk4weVR3dGRpSU8wVXpnX1Exb0loVV9xNVJqNUd1Zm1fS2JDZGNxYjZ0LXU2SGdrYkVMWWg4MW1kMW9aQTNTTFMxcVdzUF85RzIzeTk?oc=5"
     },
     {
       "category": "WORLD",
       "label_class": "text-blue-700",
-      "source": "POLITICO.eu",
-      "title": "Kremlin says everything is ‘under control’ after 5 die at major Russian nuclear facility",
-      "summary": "Kremlin says everything is ‘under control’ after 5 die at major Russia…",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPQlNaLWlPQzk5UEdjOE9COG0xTl9EZDlYLXNDY1N0dTI1U2FSVGlGT1o5VkJIQnJtQUROUXpOaXUwaWNlTmFHUlFzYzdjSEg1eC1rWXM5ZW1pc25iMjZNWTJRVllKbWJDXzBURjhfbmVKc0lja2pUWE96UUhhVFdlYTJScG9OQVdDZ1hETy1Ldw?oc=5"
+      "source": "NBC News",
+      "title": "Blast at Russian nuclear site raises an old question: When can you trust the Kremlin?",
+      "summary": "Blast at Russian nuclear site raises an old question: When can you tru…",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRTkyRkJXUU5kUm5tMVBSV000M1BMdXV5WEdfSlJmcTA2UVVjZGp6V3hLYWNCMWlOZm1odmhUbWV2aVFmbXI4Ny04Z2l6VGFiUnBWSERRaFE4eFoxMHp0Ty1PcGV4bnhaVWJxSU1SMXNyU2txTEh4QUVNdGFXOTEtbV9HNURuMzFJS205T2JCUURFRHZxekNFVVR1NUhrWnFQZllPSjBIdkVUcDQ?oc=5"
     },
     {
       "category": "SOCIETY",
@@ -73,10 +73,10 @@
       "category": "AUTO MARKET",
       "tag": "완성차·타이어 시장",
       "tag_class": "bg-rose-100 text-rose-700",
-      "title": "Automotive Pressure Sensor Market Size, Foreca…",
-      "desc": "Automotive Pressure Sensor Market Size, Forecasts Report 2026-2035&nbs…",
+      "title": "Automotive Logistics Market Size, Forecasts Re…",
+      "desc": "Automotive Logistics Market Size, Forecasts Report 2026-2035&nbsp;&nbs…",
       "source": "Global Market Insights Inc.",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNYmdzaS1EbnBYM3o2U1YxYmRrRFVuTFc2QWwtSFQxSm1BWmxkbU16NlRhVTg3NFhLM09sSkY1UGxHbW9UYkhaSDYyVjdNQXFxUXp2WHZ1UXdHSUQwRGJMcERUblNVQjhCTy1wVjJUdHVGYnFlaXoxLXlZRFJCcVd2dlM1T3o?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5wSXBSeVhUNXdZWDgtdXd3a3h1US1WWEkxYWR6YzBOY19TaDhYV3duS0oxR0w1NG5iOUNreUduenJWaHRob1ZfQTEzbXJRZlRyeVNUM2xaekZIUE51ekVUQzcxVmNoNHNaSS13eHV6QXR0TWREdjZWbG1xQkU?oc=5"
     },
     {
       "category": "HR & LABOR",
