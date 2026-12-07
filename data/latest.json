@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-06T10:58:15.050415+09:00",
-  "generated_at_display": "2026-12-06 10:58 KST",
+  "generated_at": "2026-12-07T11:11:50.875686+09:00",
+  "generated_at_display": "2026-12-07 11:11 KST",
   "exchange_rate": {
-    "current_rate": 1322.699951171875,
-    "change_pct": 0.48,
+    "current_rate": 1315.199951171875,
+    "change_pct": -0.09,
     "history_labels": [
       "1월",
       "2월",
@@ -30,7 +30,7 @@
       1350.5,
       1324.52,
       1331.47,
-      1322.7
+      1315.2
     ],
     "source": "Yahoo Finance"
   },
@@ -38,34 +38,34 @@
     {
       "category": "TOP NEWS",
       "label_class": "text-rose-600",
-      "source": "CBS News",
-      "title": "Fort Hood gunman Nidal Hasan executed by firing squad",
-      "summary": "Fort Hood gunman Nidal Hasan executed by firing squad&nbsp;&nbsp;CBS N…",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPVW03MnBYenRicHBPdVRrTFVCOEY1WDdDYV9nVTJjekdGTEVFdkhpYVZmSlVDV3FuRldVclpBSTRlUHllQ3FRcUVfdENHTDFhSW1IcUZMWXNDNU5meWp3UEdieVlReUZhM0xOaFNqeTZxTlJoRk9WbU5La2ZLSHAxRw?oc=5"
+      "source": "The Intercept",
+      "title": "Witnesses React to Nidal Hasan’s “Surreal” Firing Squad Execution",
+      "summary": "Witnesses React to Nidal Hasan’s “Surreal” Firing Squad Execution&nbsp…",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE50d2VvNGJOX1luTjJ5MXdGVFlRenJsR05nSmtvOHY1OHhyNGhVcjNNZTY5ZTV2MUpFTHQ5aUFhTUNUeXZuVGgxY2FNYUlLWnNBZmpwVXppUXpYRDk2bURGUGxBbFpxdF9lX1RzUDNsN1RPU0Nwa3BENEVMSQ?oc=5"
     },
     {
       "category": "BUSINESS",
       "label_class": "text-emerald-600",
-      "source": "TechCrunch",
-      "title": "Jensen Huang does not recall",
-      "summary": "Jensen Huang does not recall&nbsp;&nbsp;TechCrunch'Do you have a memor…",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE83dTloLXN3b0JMeDhaY2pxZGlHeWg5UG5JbE1BMk4weVR3dGRpSU8wVXpnX1Exb0loVV9xNVJqNUd1Zm1fS2JDZGNxYjZ0LXU2SGdrYkVMWWg4MW1kMW9aQTNTTFMxcVdzUF85RzIzeTk?oc=5"
+      "source": "Barron's",
+      "title": "Stock Futures Edge Higher Ahead of Historic 23-Hour Trading Launch and Fed Week",
+      "summary": "Stock Futures Edge Higher Ahead of Historic 23-Hour Trading Launch and…",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOc2FoNzZob2otakc0d2hNS2ZwdW9FZEMzMGZVS0NhdUl3TEtORkJxYlVIdElDenlwMk4wV0V2eHFUOW1UV1Ywa2R4cnRvMlJmR1QtZlR0eGlrcUtXSFFLOUNfUFQzODE4NXFreGJVUVlLVHl6QTZ0SzhVSkw5MHAyT0tIMlpFb2xFdjZPZFA0eHkyRDV6QXQ1TQ?oc=5"
     },
     {
       "category": "WORLD",
       "label_class": "text-blue-700",
-      "source": "NBC News",
-      "title": "Blast at Russian nuclear site raises an old question: When can you trust the Kremlin?",
-      "summary": "Blast at Russian nuclear site raises an old question: When can you tru…",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRTkyRkJXUU5kUm5tMVBSV000M1BMdXV5WEdfSlJmcTA2UVVjZGp6V3hLYWNCMWlOZm1odmhUbWV2aVFmbXI4Ny04Z2l6VGFiUnBWSERRaFE4eFoxMHp0Ty1PcGV4bnhaVWJxSU1SMXNyU2txTEh4QUVNdGFXOTEtbV9HNURuMzFJS205T2JCUURFRHZxekNFVVR1NUhrWnFQZllPSjBIdkVUcDQ?oc=5"
+      "source": "The New York Times",
+      "title": "Gadi Eisenkot Says He Is Ready to Form New Government in Israel",
+      "summary": "Gadi Eisenkot Says He Is Ready to Form New Government in Israel&nbsp;&…",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWlNFaG9jcmVPSnBPUXFXNlJ0aDVBajN2QnA4VUNGc1FxelNlZ0JYYlFJTXlXVW5yT0dMSlFFa3ZERUFhRWRpcXVkWnd0RjJ2TENuVUNDWVZ3cmF5OWR1ckVXZDQ3WjJRaTdZeFlXNkRQRTJ0UGtBaXBTN3NJMjFyYll3cjhOMnE0UXp3MFpDVWh1dGtxUndsTUFhVVc2V3JzbWpKX0xXYXZkZ3ZvRXFMMWFaZw?oc=5"
     },
     {
       "category": "SOCIETY",
       "label_class": "text-purple-600",
-      "source": "American Nuclear Society -- ANS",
-      "title": "Aalo Atomics achieves criticality on July 4",
-      "summary": "Aalo Atomics achieves criticality on July 4&nbsp;&nbsp;American Nuclea…",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZEdxQm85dW0yM3Z4UVF3US1WTVRIU2ZlSldXNzkzYmVKWlNTdV9CMkZob3dTeG40bXQwcFB5dmh1VkI4SE9SWHZMRWhRak1rd1U3TEgtRWNoWXlndGhkUEZUOHlodHRyaF9jSHdHaFhjYjFuekMzSk4xbzV4UExlNENfdk1IOTRnNGc?oc=5"
+      "source": "WSLS",
+      "title": "US military kills 2 in strike on alleged drug boat in Caribbean",
+      "summary": "US military kills 2 in strike on alleged drug boat in Caribbean&nbsp;&…",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVHFWbXZSN3V1cVB4NjFvRUo5aHpBa0tSb2RhRDJCRTZwdHB3SGd6a085TDh6YVVwclpwMTE3Znk1SXpMOVlEV1FwRGRjanJmTnVjNDhqTE1pMmNNWU8zY3hhN0NDM1gtb2g4NVlsS0Z0VDZRZjNfd3NxeTBVLWhpeGFDVTZJXzM5QUUxYXM2Z1FpUk1IdkNwTmw4RlY2MWJqZFF2ZWV5R3ljckE?oc=5"
     }
   ],
   "hr_trends": [
@@ -73,10 +73,10 @@
       "category": "AUTO MARKET",
       "tag": "완성차·타이어 시장",
       "tag_class": "bg-rose-100 text-rose-700",
-      "title": "Automotive Logistics Market Size, Forecasts Re…",
-      "desc": "Automotive Logistics Market Size, Forecasts Report 2026-2035&nbsp;&nbs…",
-      "source": "Global Market Insights Inc.",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5wSXBSeVhUNXdZWDgtdXd3a3h1US1WWEkxYWR6YzBOY19TaDhYV3duS0oxR0w1NG5iOUNreUduenJWaHRob1ZfQTEzbXJRZlRyeVNUM2xaekZIUE51ekVUQzcxVmNoNHNaSS13eHV6QXR0TWREdjZWbG1xQkU?oc=5"
+      "title": "US Insoluble Sulphur Prices Rise 1.61% in Late…",
+      "desc": "US Insoluble Sulphur Prices Rise 1.61% in Late November as OEM Tire De…",
+      "source": "ChemAnalyst",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNDdrUS1JaHBCSnBmU25pdDN6cVpTa0M2eVpqMklxbm5HMWlDNFZrWGQzQi0xN1Nyb0oydEpHbTM5VUlzVEJ3SmZYTzBjdHhkSzNoaHNSUWwxMHBDV0dlS0VkcW1UUFpyU0t3c1dnMlJGajZzVnNQZkVSLTBjNy1LWmxJTzVpRWVtcDBqUjZBRHJiUWdqdkVHSElnNnMyWjZBQlVRZ0tJOThsSWREMjhWTnhsaw?oc=5"
     },
     {
       "category": "HR & LABOR",
