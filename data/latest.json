@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-07T11:11:50.875686+09:00",
-  "generated_at_display": "2026-12-07 11:11 KST",
+  "generated_at": "2026-12-08T15:56:35.642157+09:00",
+  "generated_at_display": "2026-12-08 15:56 KST",
   "exchange_rate": {
-    "current_rate": 1315.199951171875,
-    "change_pct": -0.09,
+    "current_rate": 1321.3800048828125,
+    "change_pct": 0.42,
     "history_labels": [
       "1월",
       "2월",
@@ -30,7 +30,7 @@
       1350.5,
       1324.52,
       1331.47,
-      1315.2
+      1321.38
     ],
     "source": "Yahoo Finance"
   },
@@ -38,34 +38,34 @@
     {
       "category": "TOP NEWS",
       "label_class": "text-rose-600",
-      "source": "The Intercept",
-      "title": "Witnesses React to Nidal Hasan’s “Surreal” Firing Squad Execution",
-      "summary": "Witnesses React to Nidal Hasan’s “Surreal” Firing Squad Execution&nbsp…",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE50d2VvNGJOX1luTjJ5MXdGVFlRenJsR05nSmtvOHY1OHhyNGhVcjNNZTY5ZTV2MUpFTHQ5aUFhTUNUeXZuVGgxY2FNYUlLWnNBZmpwVXppUXpYRDk2bURGUGxBbFpxdF9lX1RzUDNsN1RPU0Nwa3BENEVMSQ?oc=5"
+      "source": "AP News",
+      "title": "A 17-year-old is indicted on murder charges in the Chinese chef's NYC subway beating death",
+      "summary": "A 17-year-old is indicted on murder charges in the Chinese chef's NYC…",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRWhZaDB6NTd6SGY3cy00Z2UtUVhJWjVBSEZIeUtkaUF6RTdSR0xFVTBhZllEMDhOeV9oX1djMTRHSDRoa3NKQjdTUml6bXU3WkNMZG13UmpORzRrd2g0SGxySlBpWFlqemRuVkpqdHpuOFVxNTdTVnlES2tMT0JFdG1zVDh5a25PVGZIejZTZGgya1JqVWR2MXBHSFZNTjFmbEE?oc=5"
     },
     {
       "category": "BUSINESS",
       "label_class": "text-emerald-600",
-      "source": "Barron's",
-      "title": "Stock Futures Edge Higher Ahead of Historic 23-Hour Trading Launch and Fed Week",
-      "summary": "Stock Futures Edge Higher Ahead of Historic 23-Hour Trading Launch and…",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOc2FoNzZob2otakc0d2hNS2ZwdW9FZEMzMGZVS0NhdUl3TEtORkJxYlVIdElDenlwMk4wV0V2eHFUOW1UV1Ywa2R4cnRvMlJmR1QtZlR0eGlrcUtXSFFLOUNfUFQzODE4NXFreGJVUVlLVHl6QTZ0SzhVSkw5MHAyT0tIMlpFb2xFdjZPZFA0eHkyRDV6QXQ1TQ?oc=5"
+      "source": "The New York Times",
+      "title": "Nvidia’s Top Lawyer Says He Wonders if Affair Colored Jensen Huang’s Decisions",
+      "summary": "Nvidia’s Top Lawyer Says He Wonders if Affair Colored Jensen Huang’s D…",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNV0xYZ053S2NaWlJwcUJDS2pOaHh2bnlRSHZFZWt1TThOZXRIZDkzQVVTSHM0ME1nMGVRaFpZaFhUMlY0dElmOFJFT002dm1BbEZjdWprWjJscFplVnBaZnJZck9fWGZocXEtb3J2T0M0OTB3V1k3TGNteDFZdWxtRzRyM0pBNUVFZ2MxLQ?oc=5"
     },
     {
       "category": "WORLD",
       "label_class": "text-blue-700",
-      "source": "The New York Times",
-      "title": "Gadi Eisenkot Says He Is Ready to Form New Government in Israel",
-      "summary": "Gadi Eisenkot Says He Is Ready to Form New Government in Israel&nbsp;&…",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWlNFaG9jcmVPSnBPUXFXNlJ0aDVBajN2QnA4VUNGc1FxelNlZ0JYYlFJTXlXVW5yT0dMSlFFa3ZERUFhRWRpcXVkWnd0RjJ2TENuVUNDWVZ3cmF5OWR1ckVXZDQ3WjJRaTdZeFlXNkRQRTJ0UGtBaXBTN3NJMjFyYll3cjhOMnE0UXp3MFpDVWh1dGtxUndsTUFhVVc2V3JzbWpKX0xXYXZkZ3ZvRXFMMWFaZw?oc=5"
+      "source": "Reuters",
+      "title": "Israel's Eisenkot seeks to expand support after announcing new government",
+      "summary": "Israel's Eisenkot seeks to expand support after announcing new governm…",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMkk3c3YxR2tDb3pfcmc1T214MjRETzVXa3pSbVZnckRuSVBpM3FmLUdVYmdlUDJxT0RUYWNqejQxampORU1hRE5DTVQ2dnBzT1R2RTJUdFRQcTFOUGNpSmxVNGFmdExEcU83aEU5ZDVPeUhRUUlXbTd5cXFCb2R2Uy1YZmFmbk1TQXQ3UnBtZHBlZElRRkxkN05McjJNUmhzWmxRWV9XdUVLTWVJZTlmUUEwREZpWU9QXzZ1OUJkTmo?oc=5"
     },
     {
       "category": "SOCIETY",
       "label_class": "text-purple-600",
-      "source": "WSLS",
-      "title": "US military kills 2 in strike on alleged drug boat in Caribbean",
-      "summary": "US military kills 2 in strike on alleged drug boat in Caribbean&nbsp;&…",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVHFWbXZSN3V1cVB4NjFvRUo5aHpBa0tSb2RhRDJCRTZwdHB3SGd6a085TDh6YVVwclpwMTE3Znk1SXpMOVlEV1FwRGRjanJmTnVjNDhqTE1pMmNNWU8zY3hhN0NDM1gtb2g4NVlsS0Z0VDZRZjNfd3NxeTBVLWhpeGFDVTZJXzM5QUUxYXM2Z1FpUk1IdkNwTmw4RlY2MWJqZFF2ZWV5R3ljckE?oc=5"
+      "source": "The ASCO Post",
+      "title": "Oncologist Accessibility and Its Impact on Cancer Mortality Rates in the U.S.",
+      "summary": "Oncologist Accessibility and Its Impact on Cancer Mortality Rates in t…",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOcmI2Q25YWlJCVGdqMVZWWDFhQ0RMTTM5WWR5VFVZSWZLOWZnSGtQNVpReHNzSWZyWkZGUVJVVVVxay0xdzVkYjZWb1RKbXdBTHZ4eDVsZDlfOHN5VWF2RXVvNUJuVjdGd1pDeEdCTDhYR3FYQllvbUlyOVIxaVJmeFRBamdaSWlWLXM5a1BVMEFPektHX0ZkRlJFRnhWWHRVbVRVN29RZWQzLWlGS3E2TmZBZkhxdHVSRzY5dG9kSko?oc=5"
     }
   ],
   "hr_trends": [
@@ -73,10 +73,10 @@
       "category": "AUTO MARKET",
       "tag": "완성차·타이어 시장",
       "tag_class": "bg-rose-100 text-rose-700",
-      "title": "US Insoluble Sulphur Prices Rise 1.61% in Late…",
-      "desc": "US Insoluble Sulphur Prices Rise 1.61% in Late November as OEM Tire De…",
-      "source": "ChemAnalyst",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNDdrUS1JaHBCSnBmU25pdDN6cVpTa0M2eVpqMklxbm5HMWlDNFZrWGQzQi0xN1Nyb0oydEpHbTM5VUlzVEJ3SmZYTzBjdHhkSzNoaHNSUWwxMHBDV0dlS0VkcW1UUFpyU0t3c1dnMlJGajZzVnNQZkVSLTBjNy1LWmxJTzVpRWVtcDBqUjZBRHJiUWdqdkVHSElnNnMyWjZBQlVRZ0tJOThsSWREMjhWTnhsaw?oc=5"
+      "title": "Automotive Nonwovens: Driving New Opportunitie…",
+      "desc": "Automotive Nonwovens: Driving New Opportunities&nbsp;&nbsp;Nonwovens I…",
+      "source": "Nonwovens Industry",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOaWExZWZIMzlzSW5aNXlMZXZyMzBCSDdHSnptNVNqbHNER1RkZGN3cExjdWVtcUZSWWg4V1VwM3psYUpIQ0xPQllvRi02Tk13a1BUQlV1NlIxa3lYam1SY3lLdFhFTUF1aXJxSmt3OWh3WTFuS1ktRnU1akRwS3FQQmZsSW53cURqU2c?oc=5"
     },
     {
       "category": "HR & LABOR",
