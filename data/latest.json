@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-08T15:56:35.642157+09:00",
-  "generated_at_display": "2026-12-08 15:56 KST",
+  "generated_at": "2026-12-09T14:13:10.782996+09:00",
+  "generated_at_display": "2026-12-09 14:13 KST",
   "exchange_rate": {
-    "current_rate": 1321.3800048828125,
-    "change_pct": 0.42,
+    "current_rate": 1318.0799560546875,
+    "change_pct": 0.49,
     "history_labels": [
       "1월",
       "2월",
@@ -30,7 +30,7 @@
       1350.5,
       1324.52,
       1331.47,
-      1321.38
+      1311.71
     ],
     "source": "Yahoo Finance"
   },
@@ -46,26 +46,26 @@
     {
       "category": "BUSINESS",
       "label_class": "text-emerald-600",
-      "source": "The New York Times",
-      "title": "Nvidia’s Top Lawyer Says He Wonders if Affair Colored Jensen Huang’s Decisions",
-      "summary": "Nvidia’s Top Lawyer Says He Wonders if Affair Colored Jensen Huang’s D…",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNV0xYZ053S2NaWlJwcUJDS2pOaHh2bnlRSHZFZWt1TThOZXRIZDkzQVVTSHM0ME1nMGVRaFpZaFhUMlY0dElmOFJFT002dm1BbEZjdWprWjJscFplVnBaZnJZck9fWGZocXEtb3J2T0M0OTB3V1k3TGNteDFZdWxtRzRyM0pBNUVFZ2MxLQ?oc=5"
+      "source": "Reuters",
+      "title": "US alleges Chinese CEO worked with Megaspeed to divert Nvidia technology to China",
+      "summary": "US alleges Chinese CEO worked with Megaspeed to divert Nvidia technolo…",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTzhqakNycFR5ZUptM08yMXhSS001andsNzZfeDJ4ZmhFcllVQ0ljUlJFTzNqdU5kVk9HelZ1enVPdHVfLXc3UU9MdW9GY1ZqX3diTngzd2kxZmRMR2RicTU1ajltMmlBLUx2VVByWXZDV0JWUUxwS2pVdUs4WkFRYUdTVURjQWIyZHZETW12SFNSbHRNaUVrVEswak9JMTVUV0lvalNXMV9xZXpvRFlwcmlZSlpnQmFVSThjX3hFdw?oc=5"
     },
     {
       "category": "WORLD",
       "label_class": "text-blue-700",
       "source": "Reuters",
-      "title": "Israel's Eisenkot seeks to expand support after announcing new government",
-      "summary": "Israel's Eisenkot seeks to expand support after announcing new governm…",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMkk3c3YxR2tDb3pfcmc1T214MjRETzVXa3pSbVZnckRuSVBpM3FmLUdVYmdlUDJxT0RUYWNqejQxampORU1hRE5DTVQ2dnBzT1R2RTJUdFRQcTFOUGNpSmxVNGFmdExEcU83aEU5ZDVPeUhRUUlXbTd5cXFCb2R2Uy1YZmFmbk1TQXQ3UnBtZHBlZElRRkxkN05McjJNUmhzWmxRWV9XdUVLTWVJZTlmUUEwREZpWU9QXzZ1OUJkTmo?oc=5"
+      "title": "Saudi Kingdom Tower damaged, 13 injured in latest Houthi attack on a Riyadh landmark",
+      "summary": "Saudi Kingdom Tower damaged, 13 injured in latest Houthi attack on a R…",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQWEV1aXA3TU5DQUFzbmVsbXQtejd2ejZESEwzalVwN24ycWR2Qmx5YldPQ0hPYzJHbm01MkdsWFhKcHBPVllqUEhVT1VNcFpnQW9ZNmFoX3RwT0J1VllhVl9MdWMyTTU4cjhWbHpJZnBKQ1AxV0t5NFNhQlNUanV1M2hHOVEwTnFBYnp5eXpEc0ZCdmYwY3RhOWJYU1NCZkZSU2ZkWEhCSzZsV3ZzckJKdjN5cFB6SFgzNVVLbmZDbkxZb3NfSW5SU0h2VnB6UQ?oc=5"
     },
     {
       "category": "SOCIETY",
       "label_class": "text-purple-600",
-      "source": "The ASCO Post",
-      "title": "Oncologist Accessibility and Its Impact on Cancer Mortality Rates in the U.S.",
-      "summary": "Oncologist Accessibility and Its Impact on Cancer Mortality Rates in t…",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOcmI2Q25YWlJCVGdqMVZWWDFhQ0RMTTM5WWR5VFVZSWZLOWZnSGtQNVpReHNzSWZyWkZGUVJVVVVxay0xdzVkYjZWb1RKbXdBTHZ4eDVsZDlfOHN5VWF2RXVvNUJuVjdGd1pDeEdCTDhYR3FYQllvbUlyOVIxaVJmeFRBamdaSWlWLXM5a1BVMEFPektHX0ZkRlJFRnhWWHRVbVRVN29RZWQzLWlGS3E2TmZBZkhxdHVSRzY5dG9kSko?oc=5"
+      "source": "NPR",
+      "title": "Economists say U.S. population loss threatens prosperity. Why is the White House celebrating?",
+      "summary": "Economists say U.S. population loss threatens prosperity. Why is the W…",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPcHdjeE81RzRWckVBYjFpWHZQSU5UUXdDbWF2dG1ERzJJUlF2LW9uT0RQYTA1ZzBhalRjRl93TkY5M1hnemRYY2ZBODRqMGRFSXdtNWRIMVJDQnVBXzBZYUFoX21lYy1OcGI1dVJOQ051UktidTkxdG1mOWlGY2dBdnV6TEc0NXpwc1prcmViZ21vQ1lBRmlrdWlVQ21naHc?oc=5"
     }
   ],
   "hr_trends": [
@@ -91,10 +91,10 @@
       "category": "ECONOMY",
       "tag": "경기·금리",
       "tag_class": "bg-emerald-100 text-emerald-700",
-      "title": "Strong demand keeps US manufacturing PMI near…",
-      "desc": "Strong demand keeps US manufacturing PMI near four-year high in Novemb…",
-      "source": "Reuters",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPa0RhbFhMYTl1Y2l1RjdaeXFoZmNPX3dVb2NDS3gwRU5vbGIyNlcyYjJNVEJVcDEtbEYzNW9ZQ3F5WjhVeEtiQ2Z5UlpaemhqWTNVWktiaGowZVBHeDdvTGdDeFAwQjdiX2p5WXhSelZRVlpfdUZ4S2JJYVNjc3lVNUNCdl9TeFRCa1BuR1Z6M2xMREdtRmYzUkJjY0xRZzNJaWl6SUFCT013RkRGQ3UyTXNwcFM?oc=5"
+      "title": "How will Fed rate hikes impact markets?",
+      "desc": "How will Fed rate hikes impact markets?&nbsp;&nbsp;UBS",
+      "source": "UBS",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUWxOTXBhS2JuUlVwX2hOa3l2eXVkbGx5SVVnc1JGUWZCVzB0bW1yR21aMU1ISGRiOGhjNmx4V21sVVBFaUg2ZnY1RVgyNWtIN2U4TkZ0eTJ4TklFMTlVSnllN0c5ck5XNUd1QXduRl9adDJ5YXh5SkZDNzVNc2RYeHJxdUVBTXNVRzNpejBB?oc=5"
     },
     {
       "category": "MANAGEMENT",
