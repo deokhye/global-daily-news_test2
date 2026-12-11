@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-10T18:06:41.087730+09:00",
-  "generated_at_display": "2026-12-10 18:06 KST",
+  "generated_at": "2026-12-11T19:42:36.286110+09:00",
+  "generated_at_display": "2026-12-11 19:42 KST",
   "exchange_rate": {
-    "current_rate": 1321.010009765625,
-    "change_pct": 0.28,
+    "current_rate": 1324.0699462890625,
+    "change_pct": 0.53,
     "history_labels": [
       "1월",
       "2월",
@@ -30,7 +30,7 @@
       1350.5,
       1324.52,
       1331.47,
-      1321.01
+      1324.07
     ],
     "source": "Yahoo Finance"
   },
@@ -39,33 +39,33 @@
       "category": "TOP NEWS",
       "label_class": "text-rose-600",
       "source": "The Washington Post",
-      "title": "Shutdown looms as Senate plan stalls, even as House passes funding package",
-      "summary": "Shutdown looms as Senate plan stalls, even as House passes funding pac…",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWlZRYUhHOEM4T0RUaC1ORmVXTFgxTjNBRkNSTjI5bDAzVXFlc3EwTnJ2UGlzYmhCNGtwUFJiMExTSC12RmVLaHlHT2QtVmpSZnlDSWFMWWVqMVExWW9yRld0Qnd1bU5kRm15Um1MTlVFemJOV1NHUWpQamF4YjZYWm9TdjJHUDZaQ0VXNW9MVS1NM2g4RFdpREc2dzRDUkJOZGw5QUFoNlhBWlhZZ1RrV3B6a3A?oc=5"
+      "title": "Iranian attack that killed U.S. soldiers wounded more than previously known",
+      "summary": "Iranian attack that killed U.S. soldiers wounded more than previously…",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPbmU4eUpKZEdCRE1XVFdkNFNUanVfS0pyLS1PYm5sNW5KNThPQnV6Z3NQMjNNZ2xtOFN4RjhVSTJLWVFSMnpCc2Q4cUR1c3hsLWtBZEFNTk9ibXlWMnYtNlNUbkd4WkQxSzRLQnFKZjJIckxGcUlHQTVjRVFwbFBxc3pQRXBtelJJNkZUTk90NVhYSFVIZTI1YzZza21sQmZzSXBoRFhwOWMzeDVaRXNMSFlaM0stdFhUYl9scnlYaFhpODg3MGdDSGVUa2FXdWxYZWFn?oc=5"
     },
     {
       "category": "BUSINESS",
       "label_class": "text-emerald-600",
-      "source": "The New York Times",
-      "title": "Fed Raises Rates as Officials Signal More Increases Ahead",
-      "summary": "Fed Raises Rates as Officials Signal More Increases Ahead&nbsp;&nbsp;T…",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1XSnNJM2F1NXczSzhLeHJiZHZsVXhsREFhZzZza3RNUzFZdjF0ZEtvMVpBblFFaEZpc2FEdE5LMGxid1gybllqLVJxQkZZNWY5THZjS2pjV2xWemp4YVBXbVJxQm1QaDVKQ0ZfQ01lSjhKMnhSRkFmVWpTbUh1Zw?oc=5"
+      "source": "CNBC",
+      "title": "Stock futures fall as AI funding fears ripple through global markets: Live updates",
+      "summary": "Stock futures fall as AI funding fears ripple through global markets:…",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9rcVV3aUZkT2lTMkxpU3p6Qzh3VFlKOURYeWpXOUR2aHFfNFdtWGZ3cWE4MlBVd2JOYkJrdGpMajJfNDhXbGZhSDJ6QUdSVU8tenBDWElSZFQzV1NocnZ0eXFtb0NUd2VwZDhJamd3cjdrcEpaYTBJ0gF8QVVfeXFMTnJYOWhaRlkwR0xuY0MxTWNKTGI5VnFQM1NiTjlJSWhtTHNwaVdMa2NQR0pNdDhOZFhxZC02b2wzOUFCOHlJR1VSNFppcllMZ1hsRHVld1AtNDdMMlQwelZlaGFhQ3NpVmxnRm1rZnlzM1lPTXVFVU53cEV2UQ?oc=5"
     },
     {
       "category": "WORLD",
       "label_class": "text-blue-700",
-      "source": "Reuters",
-      "title": "China flexes military muscle at Zhuhai air show as US rivalry intensifies",
-      "summary": "China flexes military muscle at Zhuhai air show as US rivalry intensif…",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOblp4ZDB0R0F2QTdtVklJVHg1U200cXNWUS1fbFVhbHQxQUhiMHR6cWRhTUdOQjdEMU54WXFrVUt6a011eER0SUFRZ3dNVjNLczZnakpyb1RYc1Y5WUpWSW03UHk4TVBqZTlad3o4TEc0X1NIWEQ5UzB0MnZSdWxkLW1KcndrOEtraTdvOUo3bElTMXYzalJjNkRfSUhtNkExMFJQRFZvZEtOR1ZQMXZfSDRpb0w5MG1ic1BWVWx2RFRXcHN6cEdGbmJ3?oc=5"
+      "source": "Axios",
+      "title": "Eisenkot unseats Netanyahu to become Israeli prime minister",
+      "summary": "Eisenkot unseats Netanyahu to become Israeli prime minister&nbsp;&nbsp…",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5Cem0wdlFIbmFLWEtCNlNHemEzeGtNejRJaU5qanlvM0JCcVRNZm41RzFlcHN6YmtkcEhFeFVBOVR1eU9rVmtIV1kzWTNxWUxsWjhaUUZPZHhDRXlITy1sQXBpUGlSam1scmZqMEJiZU16N2hIaWYxZkc4MW8?oc=5"
     },
     {
       "category": "SOCIETY",
       "label_class": "text-purple-600",
-      "source": "NPR",
-      "title": "'We are outside of society,' says deportee as U.S. Supreme Court weighs Trump policy",
-      "summary": "'We are outside of society,' says deportee as U.S. Supreme Court weigh…",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQMktwVEg5UzJZMHptY1hsQWVlZVVZOGJxX0x4VXg4ZTlYVjVybGl4VU1veVdnaEVhd2hRSy1tSl9mODZkc250WEVQTFBoNzFSOU9VbXg0a0F3dkcxaWl1YXVzTFRadTdkZWhxWk9POXU0TkxyWVo0MkgzczU5NDdHS21fVnV1U2dZd2FPNg?oc=5"
+      "source": "WHYY",
+      "title": "Former Sens. Casey, Toomey to be honored at this year’s Pennsylvania Society soiree in New York City",
+      "summary": "Former Sens. Casey, Toomey to be honored at this year’s Pennsylvania S…",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTG12V0d4Q0hmMXhDWm5pMHgteEc1QmctMDM1clRrZlFJa2dLOHRqSEo1V2RSUVhQSldtLXFGMFh0WXAyY0R3bVdlaDh5Ri1ZTEE2cUIwSnlVX01WM1ZUYnllMlRTa2tGblNwek14Z01Sd2tqa3h2cVVoVl9EaWVqdks4dVF0NWxQOG1aSURKaHNEYzFic1ZvZ1FTREdWcDdTY1NLMERLSlJ0NXVJLTNmSkFuS3FYR2hoQUx4cjFPQ2FPQQ?oc=5"
     }
   ],
   "hr_trends": [
@@ -73,10 +73,10 @@
       "category": "AUTO MARKET",
       "tag": "완성차·타이어 시장",
       "tag_class": "bg-rose-100 text-rose-700",
-      "title": "Automotive Nonwovens: Driving New Opportunitie…",
-      "desc": "Automotive Nonwovens: Driving New Opportunities&nbsp;&nbsp;Nonwovens I…",
-      "source": "Nonwovens Industry",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOaWExZWZIMzlzSW5aNXlMZXZyMzBCSDdHSnptNVNqbHNER1RkZGN3cExjdWVtcUZSWWg4V1VwM3psYUpIQ0xPQllvRi02Tk13a1BUQlV1NlIxa3lYam1SY3lLdFhFTUF1aXJxSmt3OWh3WTFuS1ktRnU1akRwS3FQQmZsSW53cURqU2c?oc=5"
+      "title": "Honda appoints new CEO as manufacturing strate…",
+      "desc": "Honda appoints new CEO as manufacturing strategy shifts&nbsp;&nbsp;Aut…",
+      "source": "Automotive Manufacturing Solutions",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWkNaZU9NUzZGUG5LZnM4RjkycWEtNm41MDV3SG9DVTdfaE9zVHRCQm5zU1NzZmdyVGZwT0RKZ0IwZl9TdE5zbVE5b0VSc283VnZlSjd6QlRaWjZfdlJHME05TjNXZFJLWmdCTWc3Ykt0bjgySEpXaHJPMTlTb3JGMXJ5cFl3d2RIU2xEckZiTHYzTmVYRy1idEExZ1o4U0RpZm9rRHQxMDcyTnRodnI0bVVOZFpXRXJa?oc=5"
     },
     {
       "category": "HR & LABOR",
@@ -110,10 +110,10 @@
     "capital": "Washington, D.C.",
     "population": "약 3.42억 명",
     "gdp": "약 30.8조 USD",
-    "inflation": "2.9%",
-    "unemployment": "4.2%",
-    "stats_source": "World Bank",
-    "stats_asof": "2024",
+    "inflation": "3.7%",
+    "unemployment": "4.0%",
+    "stats_source": "BLS",
+    "stats_asof": "2026-11",
     "min_wage_federal": "$7.25 / h (연방, 2009-07-24 발효)",
     "min_wage_tn": "주 별도 기준 없음 → 연방 기준 $7.25/h 적용"
   }
