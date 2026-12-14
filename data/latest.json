@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-13T17:56:09.413691+09:00",
-  "generated_at_display": "2026-12-13 17:56 KST",
+  "generated_at": "2026-12-14T18:15:12.339569+09:00",
+  "generated_at_display": "2026-12-14 18:15 KST",
   "exchange_rate": {
-    "current_rate": 1323.699951171875,
-    "change_pct": -0.17,
+    "current_rate": 1326.1300048828125,
+    "change_pct": 0.02,
     "history_labels": [
       "1월",
       "2월",
@@ -30,7 +30,7 @@
       1350.5,
       1324.52,
       1331.47,
-      1323.7
+      1326.13
     ],
     "source": "Yahoo Finance"
   },
@@ -38,34 +38,34 @@
     {
       "category": "TOP NEWS",
       "label_class": "text-rose-600",
-      "source": "The Washington Post",
-      "title": "Mosque shooting victim was working his first day as a volunteer security guard",
-      "summary": "Mosque shooting victim was working his first day as a volunteer securi…",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxObzRmck4yR3hGTHlTaldpRVhxbVRyQmNPNVlPNGd1QXcwWFQyRGh3eUxDdmduMUpJbTlMQllZa3pnUlZUcmUxdXNJMUZpTUI2S0JvWUVIbGUyb2RESG5NUkdRdEprNkRvWXhMUVJudUhiR2VvN2RSNkYxVnBZei0yM3I2UWhkSWNtUkJ1UW5nYTkyT0NKSUg5bWliN2pFMnIzWmpkVWstSHA3djlIeDNjc0dTaTVEdw?oc=5"
+      "source": "Reuters",
+      "title": "Trump gathers world leaders in south Florida for G20 summit",
+      "summary": "Trump gathers world leaders in south Florida for G20 summit&nbsp;&nbsp…",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNX2pLRHgxbTJoN2h4STdIMDJwWmdwcC1yXzN3OWU2cjliVzNXMG8tSWtsaEZSRU9aNDJDRzN4eUtFeDF2NW4zMlVWd05jWnRkREVtYlVxeG1pQnFXMUdsM1FTUXB3YVFBcFJwTHpjTUd6YjBMODJ5TEhmQXo0WnRzNUtCaTJMWGZuNkEwSU5wRDFabGh1M3FZQjhaT3RQUQ?oc=5"
     },
     {
       "category": "BUSINESS",
       "label_class": "text-emerald-600",
-      "source": "The Motley Fool",
-      "title": "Prediction: A $10,000 Investment in Nvidia Made Now Will Be Worth This Much by the End of 2027",
-      "summary": "Prediction: A $10,000 Investment in Nvidia Made Now Will Be Worth This…",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNY2FId2VDMjltXzk4RlJPQnd2ZGdmYVRIalc3YjVLZ3dueEVkTUllS1pKZE5RR1p6Y1U3LUd1WWVBQnhHcmF0MEt4emN5dFQ4eTdOZHZVbzctMlNXUVBpQ3B3aEN3cXRNTVMyazJGN0l2eFJhMU44WmZYUnNNczBiS3Z6MXRFTF92UXNqanAzdDZHc3VycEpZS19MMjZvUWhsZk9fUVBnSFlBUzIwTTNIamdpRUJDelAzaWFJVVJCZGJ0eFFnSlVlYjNOdGFTV3RZYXd6aQ?oc=5"
+      "source": "Reuters",
+      "title": "Asia stocks rally into rate decisions, Nvidia test",
+      "summary": "Asia stocks rally into rate decisions, Nvidia test&nbsp;&nbsp;ReutersA…",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOclhuUzRMVU9qQk41RV9OOFFBb3kzbGhtQnZ5UlA5RVR3ZUZrc2FGRmNRUkVLTVZheDAxSWczU19rUEdnYUtjQ1RjbmozZkhoM1BPY1QtX0lUTGgtT0xsaTJuY29mZUJUYWV6dEFBdF85VDRtVWlZQTdLZnJoUUlNT1lpRQ?oc=5"
     },
     {
       "category": "WORLD",
       "label_class": "text-blue-700",
       "source": "Reuters",
-      "title": "Canada, India clinch trade deal with farm tariff concessions, investment pledges",
-      "summary": "Canada, India clinch trade deal with farm tariff concessions, investme…",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdVhaWl9oQkpiVzB5VUJlUGtkRzktaV9DdXFYNm5jNXVhX3MtQk5JdXc2Z2ZsblBNaC1nbS0yVFM2Wm5RQUdsLTZXTnFxWktLbWNwRzBDaWxSMEdLZGJ6TlRzek16ald3Q3R1X1lMSjNuVDF1V0VTUGpILVBkcEVrdVZRWmlyT0MzcFY5Q2pOODd6cDN4YThYRHRQQjdsR0gxNTNtbjNCeUlwSTg?oc=5"
+      "title": "Earthquake in northwest China kills at least 61, damages thousands of houses",
+      "summary": "Earthquake in northwest China kills at least 61, damages thousands of…",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNX2c5MFV1QzhIektpejJhSUhwNEdXUjdfcDJqaDNLcHZvbkNKczR1Q3hzbWRyUGI3SFM3THpsczZiamt4QXdVUGJPbXBEeUVkclBZaHFLdUJjMFR0d3BSRlItdkdHNFVjUEtUZVdCajFCbm5IMnAzV3htRVEzLVVIVGRqTVFueF9xSksyc3BJeXJIWHFYcVNDYkRNeGg5MWdiSU9jMnNrSlNjWlZSdVdWZ2F3?oc=5"
     },
     {
       "category": "SOCIETY",
       "label_class": "text-purple-600",
-      "source": "University of Miami",
-      "title": "Short-Course Immunotherapy Shows Durable Response in Multiple Myeloma",
-      "summary": "Short-Course Immunotherapy Shows Durable Response in Multiple Myeloma&…",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPWm55a2duNEJCZjNVR2gtN3l1b0x5elktVy1vZkJDcEN1UzhtaDE5M3lkZS15cUFIU3EwVWRkOWQwWDJXZFVmOHNtWVVVZ3U4a0xRUEExdEs0bE9jY3diZTY1a2NVVjI0UnNVb1Nscm9lSUdRYnpzdXNPemczZnBndHNB?oc=5"
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "title": "Rubio's plans for early 2027 leave door open for presidential run: Sources",
+      "summary": "Rubio's plans for early 2027 leave door open for presidential run: Sou…",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPa1JfMG1zczdEREc3dVJidTZXSl9aOXlieFQtYldXbWRoSTlZQ05zbm9QdVJOekZlWll4VUY4TXhqUG9xSk5mZE9HN0ItZVFJYUhiWFZldUlVVlR3N2JpdDhMSU1VRHRpem1POF9pcXFPLU9GalQ2TmZTM1hqeEFNcHJ1bG1mTENvV2t3ZzVSVHpMV0tBZmQtRHJvQlFFRkMyRFHSAacBQVVfeXFMTWdoalNoczFING1MRzZ0aDIxSkVsNkVFS2szdmstTUNLVHExUkY1YnhxLTUxQkpIcTZELUYzd19kZE5iYmdvdUd6Z0luYUFaTk5CVmh0NzJoLTZYbHNXdUpQQ2p3TC1vVlBpSzMxSHloRlU2Qm03Rm42MFAzWnpXWFhwZ3hPekQzeXpndzVneFAxLWRoUDdCcjRtZzRNQlpaYnFaUEN1dUk?oc=5"
     }
   ],
   "hr_trends": [
@@ -91,10 +91,10 @@
       "category": "ECONOMY",
       "tag": "경기·금리",
       "tag_class": "bg-emerald-100 text-emerald-700",
-      "title": "What’s happening this week in economics?",
-      "desc": "What’s happening this week in economics?&nbsp;&nbsp;Deloitte",
-      "source": "Deloitte",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcV9VYnV0R0RPcWN0d2g1SHJIVlNmaVA1TV9nXzRKdVlFcWtSMjQ1T1B0djE4dDNRanZvSVFGX0ZBNUd6cnZkVnAtenFuMnFzdU9zYzg5cFdkTVRxU1F5YVVXVFhVWGdhd2RsTDBkNS1Xcm9ub1FnMFp5NnB3WVBYa3JJa1FVbG5IT0ZRRHphTUhtNThkenVJS1ZrdWNDdw?oc=5"
+      "title": "Treasury Bond Market’s Revived Connection With…",
+      "desc": "Treasury Bond Market’s Revived Connection With Stocks Puts AI in Focus…",
+      "source": "Bloomberg.com",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZktxUE5LZTBicHI3SHZ4WjBSQmZ3RlNBeDVMNHlPZVVyb3VvTGVXLWdTcU4zRlRpSExmLWFEOUxvWnhWSTdBVzJZNFFHWHdOOFpVS3VaTWxGOW81TnM1c015cnZFTzUxNmgtN3A1dU81c0NkRmtDWVJQMmltVE1TbGkxMXUwM0lfcEt0WnF6ZTVFRlNsLVJ5cV9iMExUd0FnN2ZCcTZrWGo5c3VIU0NkcGoyVGN1WXNnWkFja2JB?oc=5"
     },
     {
       "category": "MANAGEMENT",
