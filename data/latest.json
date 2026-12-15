@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-14T18:15:12.339569+09:00",
-  "generated_at_display": "2026-12-14 18:15 KST",
+  "generated_at": "2026-12-16T00:10:27.419963+09:00",
+  "generated_at_display": "2026-12-16 00:10 KST",
   "exchange_rate": {
-    "current_rate": 1326.1300048828125,
-    "change_pct": 0.02,
+    "current_rate": 1340.1800537109375,
+    "change_pct": 1.27,
     "history_labels": [
       "1월",
       "2월",
@@ -30,7 +30,7 @@
       1350.5,
       1324.52,
       1331.47,
-      1326.13
+      1340.18
     ],
     "source": "Yahoo Finance"
   },
@@ -38,34 +38,34 @@
     {
       "category": "TOP NEWS",
       "label_class": "text-rose-600",
-      "source": "Reuters",
-      "title": "Trump gathers world leaders in south Florida for G20 summit",
-      "summary": "Trump gathers world leaders in south Florida for G20 summit&nbsp;&nbsp…",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNX2pLRHgxbTJoN2h4STdIMDJwWmdwcC1yXzN3OWU2cjliVzNXMG8tSWtsaEZSRU9aNDJDRzN4eUtFeDF2NW4zMlVWd05jWnRkREVtYlVxeG1pQnFXMUdsM1FTUXB3YVFBcFJwTHpjTUd6YjBMODJ5TEhmQXo0WnRzNUtCaTJMWGZuNkEwSU5wRDFabGh1M3FZQjhaT3RQUQ?oc=5"
+      "source": "NBC News",
+      "title": "Trump chides world leaders at G20 dinner as U.S. officials enjoy warm drink with Putin’s top diplomat",
+      "summary": "Trump chides world leaders at G20 dinner as U.S. officials enjoy warm…",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZ09USUpZQVRmTF9vSlBBYXJKWkt1bE1xZ2VfNlNYUGFQeDVaZHNiWl9pQlJjOEE2bEpoMS1PVk42SGlheXhHUUZQZTJPVzJVd1J5RGgyUTZjdG5uNmdsbmc5ZERZM3NyN0pBaldZcmV5NFdnYW9fcnFONUhBTVowOXBNMTdrWndFbkxhMy1TY0o3TURjWHVXTHlaMmdzRE9QRTduRG1iRlFUOGFnZWNqbE9HaUs1LUVUdDBvUnE1bXN5ZDJO?oc=5"
     },
     {
       "category": "BUSINESS",
       "label_class": "text-emerald-600",
-      "source": "Reuters",
-      "title": "Asia stocks rally into rate decisions, Nvidia test",
-      "summary": "Asia stocks rally into rate decisions, Nvidia test&nbsp;&nbsp;ReutersA…",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOclhuUzRMVU9qQk41RV9OOFFBb3kzbGhtQnZ5UlA5RVR3ZUZrc2FGRmNRUkVLTVZheDAxSWczU19rUEdnYUtjQ1RjbmozZkhoM1BPY1QtX0lUTGgtT0xsaTJuY29mZUJUYWV6dEFBdF85VDRtVWlZQTdLZnJoUUlNT1lpRQ?oc=5"
+      "source": "CNBC",
+      "title": "Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%",
+      "summary": "Wholesale prices fell 0.1% in November, but core excluding food and en…",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNSnVPTkZzWmdrenluR0I2WkpfUUFPczlUTmRET0FOTU1mVk1BLUpFQ1NaazJaZWJBeWF4Z1UwNExjUkNVMGZGYXQ3ZUZXTjQ0bnRsWWNxN0ZraHN6VHAyX1NaX19QcHQ5Y2hDTXVIZlVfU1pGcGM2ckZ0VERqd0F3bXdHQjhkWnF2U0tQZWktU3FKVGNjaGdtTzllOC1vUlJZbEdRX2pPczNVUURROVdlODluMnpEWHAtSnRNU2EyUVJTWFN4UVFwcVUxbEpzOTE1M3YtNy12TdIB3AFBVV95cUxOcWd6V1BDN3RWS21kMW9CNDN0ZHlaVkZaTC11MzBJMVU0YzhXZEpvUHRQVS1hZmZLbTdlOTJBeWhVS0pRN1FITTliODlLamIzaWRZM09jQnhwd3paWnIwcS1VZjVRNTBvUWp5LTBDTHFEUnk0TUQ0MzRuZGNVOEJYZ0VxalNUaFM0R0NMQ3BOSXgza2VOVUw3dkFWa0FoSzVGUkZqZ2lTZUsza04weXZiRlFVOEdoWTB2c1Bud2xiN3dxdmtSc0w1NXFnazNuYnNnUlQ4ZHlCcmV1QkRN?oc=5"
     },
     {
       "category": "WORLD",
       "label_class": "text-blue-700",
-      "source": "Reuters",
-      "title": "Earthquake in northwest China kills at least 61, damages thousands of houses",
-      "summary": "Earthquake in northwest China kills at least 61, damages thousands of…",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNX2c5MFV1QzhIektpejJhSUhwNEdXUjdfcDJqaDNLcHZvbkNKczR1Q3hzbWRyUGI3SFM3THpsczZiamt4QXdVUGJPbXBEeUVkclBZaHFLdUJjMFR0d3BSRlItdkdHNFVjUEtUZVdCajFCbm5IMnAzV3htRVEzLVVIVGRqTVFueF9xSksyc3BJeXJIWHFYcVNDYkRNeGg5MWdiSU9jMnNrSlNjWlZSdVdWZ2F3?oc=5"
+      "source": "NPR",
+      "title": "Putin tells the G20 in a video address that Russia is open to peace with Ukraine",
+      "summary": "Putin tells the G20 in a video address that Russia is open to peace wi…",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5LUUd2dEY5Y2VTR3lLN0FZMW84LUl0SzVDY1VYVE1kZF9YZEFoQUdkVHdabWhEUmtIR2JCYzVPZGwzaFNDaUFiVC1ub0RCejZwZ1dKR3JCcjVmNVZBUGZqTkYyNVRjSHlHbVBjYmxEMA?oc=5"
     },
     {
       "category": "SOCIETY",
       "label_class": "text-purple-600",
-      "source": "ABC News - Breaking News, Latest News and Videos",
-      "title": "Rubio's plans for early 2027 leave door open for presidential run: Sources",
-      "summary": "Rubio's plans for early 2027 leave door open for presidential run: Sou…",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPa1JfMG1zczdEREc3dVJidTZXSl9aOXlieFQtYldXbWRoSTlZQ05zbm9QdVJOekZlWll4VUY4TXhqUG9xSk5mZE9HN0ItZVFJYUhiWFZldUlVVlR3N2JpdDhMSU1VRHRpem1POF9pcXFPLU9GalQ2TmZTM1hqeEFNcHJ1bG1mTENvV2t3ZzVSVHpMV0tBZmQtRHJvQlFFRkMyRFHSAacBQVVfeXFMTWdoalNoczFING1MRzZ0aDIxSkVsNkVFS2szdmstTUNLVHExUkY1YnhxLTUxQkpIcTZELUYzd19kZE5iYmdvdUd6Z0luYUFaTk5CVmh0NzJoLTZYbHNXdUpQQ2p3TC1vVlBpSzMxSHloRlU2Qm03Rm42MFAzWnpXWFhwZ3hPekQzeXpndzVneFAxLWRoUDdCcjRtZzRNQlpaYnFaUEN1dUk?oc=5"
+      "source": "Wildlife Conservation Society",
+      "title": "Wildlife Conservation Society Mourns the Passing of Former U.S. Congressman José E. Serrano",
+      "summary": "Wildlife Conservation Society Mourns the Passing of Former U.S. Congre…",
+      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPUzlkRzFYc1J2bUtjbFhzWnJWMW9RdzhRRWpWY0VXTzZrMnlDRnd4X3QyRmh6TVFnOXN0alU5X0lrdE4xUWNIbUJxRjFrREtLdWdGemdRMVBxTlZKbFF3Z3E0YTNfMmFzZDRyQmxiN0hKay1TUEhxcXZjOThYSTh2LXRCeXpfLTJCSkhyWThFelRZWjBQQVhnYUVVb3A1b2QtT0FjaUE0OUlnMGRtQ2sxZ1JDN3Vpa21PX2ZFd3FpWVI3NGF0VENHWWJiTlpTdGlZWU5UNnVkcC14eHZXZEJia1BmWDJrTzlSUjE5NVhQNTBubVQtclp0RHdWLTV4VDZ3d2c?oc=5"
     }
   ],
   "hr_trends": [
@@ -91,10 +91,10 @@
       "category": "ECONOMY",
       "tag": "경기·금리",
       "tag_class": "bg-emerald-100 text-emerald-700",
-      "title": "Treasury Bond Market’s Revived Connection With…",
-      "desc": "Treasury Bond Market’s Revived Connection With Stocks Puts AI in Focus…",
-      "source": "Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZktxUE5LZTBicHI3SHZ4WjBSQmZ3RlNBeDVMNHlPZVVyb3VvTGVXLWdTcU4zRlRpSExmLWFEOUxvWnhWSTdBVzJZNFFHWHdOOFpVS3VaTWxGOW81TnM1c015cnZFTzUxNmgtN3A1dU81c0NkRmtDWVJQMmltVE1TbGkxMXUwM0lfcEt0WnF6ZTVFRlNsLVJ5cV9iMExUd0FnN2ZCcTZrWGo5c3VIU0NkcGoyVGN1WXNnWkFja2JB?oc=5"
+      "title": "Weekly market commentary",
+      "desc": "Weekly market commentary&nbsp;&nbsp;BlackRock",
+      "source": "BlackRock",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQLWJDTjBBalYwVHVpc0VxV1BwRE1xeUt1RWlLQ1VJdnJQRXNnb3p6MnFNbjRBV0s0TnlldW4wSVIycFRQeVNISWJ3VV9wMWdjX1ZndE1Tc24tNzc0anNYWjl0SVBsRDhSa0dVTWlyVVYxX0w5b2JhTFB0Tm9Vb2FwYVZubTU1SVJlcy0zMEpXOEM4ZlhiSU1QazdVQVlldw?oc=5"
     },
     {
       "category": "MANAGEMENT",
