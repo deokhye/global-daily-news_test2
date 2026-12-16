@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-16T00:10:27.419963+09:00",
-  "generated_at_display": "2026-12-16 00:10 KST",
+  "generated_at": "2026-12-16T18:22:39.407823+09:00",
+  "generated_at_display": "2026-12-16 18:22 KST",
   "exchange_rate": {
-    "current_rate": 1340.1800537109375,
-    "change_pct": 1.27,
+    "current_rate": 1357.6099853515625,
+    "change_pct": 2.6,
     "history_labels": [
       "1월",
       "2월",
@@ -30,7 +30,7 @@
       1350.5,
       1324.52,
       1331.47,
-      1340.18
+      1357.61
     ],
     "source": "Yahoo Finance"
   },
@@ -38,34 +38,34 @@
     {
       "category": "TOP NEWS",
       "label_class": "text-rose-600",
-      "source": "NBC News",
-      "title": "Trump chides world leaders at G20 dinner as U.S. officials enjoy warm drink with Putin’s top diplomat",
-      "summary": "Trump chides world leaders at G20 dinner as U.S. officials enjoy warm…",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZ09USUpZQVRmTF9vSlBBYXJKWkt1bE1xZ2VfNlNYUGFQeDVaZHNiWl9pQlJjOEE2bEpoMS1PVk42SGlheXhHUUZQZTJPVzJVd1J5RGgyUTZjdG5uNmdsbmc5ZERZM3NyN0pBaldZcmV5NFdnYW9fcnFONUhBTVowOXBNMTdrWndFbkxhMy1TY0o3TURjWHVXTHlaMmdzRE9QRTduRG1iRlFUOGFnZWNqbE9HaUs1LUVUdDBvUnE1bXN5ZDJO?oc=5"
+      "source": "AP News",
+      "title": "Trump says he’s open to AI guardrail talks but rejects establishing broad global regulation",
+      "summary": "Trump says he’s open to AI guardrail talks but rejects establishing br…",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPa2ttQ1Q5RUNQOWI0cXRXcXh6RURzY19zSTlNLVpBVmdRUV9wSmZleW5Sc1BsR1ZMQUphZmVYMVd6RWFpOEFRRHMzNnBGczZhTlFxWHdaVFZuaWctZUpEMjJKaWpXYjRjeFFwbm9Jejl5Rm44OFhQOUl0LUh2ZERKMS1pMTg1c2RJSk1pM2ZyaHNvNFl4?oc=5"
     },
     {
       "category": "BUSINESS",
       "label_class": "text-emerald-600",
-      "source": "CNBC",
-      "title": "Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%",
-      "summary": "Wholesale prices fell 0.1% in November, but core excluding food and en…",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNSnVPTkZzWmdrenluR0I2WkpfUUFPczlUTmRET0FOTU1mVk1BLUpFQ1NaazJaZWJBeWF4Z1UwNExjUkNVMGZGYXQ3ZUZXTjQ0bnRsWWNxN0ZraHN6VHAyX1NaX19QcHQ5Y2hDTXVIZlVfU1pGcGM2ckZ0VERqd0F3bXdHQjhkWnF2U0tQZWktU3FKVGNjaGdtTzllOC1vUlJZbEdRX2pPczNVUURROVdlODluMnpEWHAtSnRNU2EyUVJTWFN4UVFwcVUxbEpzOTE1M3YtNy12TdIB3AFBVV95cUxOcWd6V1BDN3RWS21kMW9CNDN0ZHlaVkZaTC11MzBJMVU0YzhXZEpvUHRQVS1hZmZLbTdlOTJBeWhVS0pRN1FITTliODlLamIzaWRZM09jQnhwd3paWnIwcS1VZjVRNTBvUWp5LTBDTHFEUnk0TUQ0MzRuZGNVOEJYZ0VxalNUaFM0R0NMQ3BOSXgza2VOVUw3dkFWa0FoSzVGUkZqZ2lTZUsza04weXZiRlFVOEdoWTB2c1Bud2xiN3dxdmtSc0w1NXFnazNuYnNnUlQ4ZHlCcmV1QkRN?oc=5"
+      "source": "Barron's",
+      "title": "Nvidia Stock: Hold Your Breath and Sell. The Stock Could Drop to $100.",
+      "summary": "Nvidia Stock: Hold Your Breath and Sell. The Stock Could Drop to $100.…",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPMy1oaUFfZUxRYVN5VWxSNWtwY3l4bnltc2RsRWY4MWRZV1NRX016eEZ5V0NCWFVpdlAwVkpMcm54S21zbHM0YUdkUHJEdzVlaVBCdDYybDNrSklBc3pmMU4tb29IU2xqWUt3T2ZsRC1Fb1JRYTZIZzNmZDhHc2o1am00eHBEYVJtc3ZYSg?oc=5"
     },
     {
       "category": "WORLD",
       "label_class": "text-blue-700",
-      "source": "NPR",
-      "title": "Putin tells the G20 in a video address that Russia is open to peace with Ukraine",
-      "summary": "Putin tells the G20 in a video address that Russia is open to peace wi…",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5LUUd2dEY5Y2VTR3lLN0FZMW84LUl0SzVDY1VYVE1kZF9YZEFoQUdkVHdabWhEUmtIR2JCYzVPZGwzaFNDaUFiVC1ub0RCejZwZ1dKR3JCcjVmNVZBUGZqTkYyNVRjSHlHbVBjYmxEMA?oc=5"
+      "source": "DW.com",
+      "title": "Russia and Ukraine exchange more than 3,400 prisoners of war",
+      "summary": "Russia and Ukraine exchange more than 3,400 prisoners of war&nbsp;&nbs…",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNSzlzOVdrcmcyMExzNllpLWludlpvUXh5MUo3Szlkby1ncExFNmhaQUQ3VElpMFpqYk1ZY01GbnplVEVtSWJnY3QyUEhtSkhCZ3VDNjZ1ak01YW1lODMyVHFyZW1pYVhvdlJWYnpZdDkzM24zMkVYLVdpbFdiVHRRMjRUblJobEhwV1JYNW8zaw?oc=5"
     },
     {
       "category": "SOCIETY",
       "label_class": "text-purple-600",
-      "source": "Wildlife Conservation Society",
-      "title": "Wildlife Conservation Society Mourns the Passing of Former U.S. Congressman José E. Serrano",
-      "summary": "Wildlife Conservation Society Mourns the Passing of Former U.S. Congre…",
-      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPUzlkRzFYc1J2bUtjbFhzWnJWMW9RdzhRRWpWY0VXTzZrMnlDRnd4X3QyRmh6TVFnOXN0alU5X0lrdE4xUWNIbUJxRjFrREtLdWdGemdRMVBxTlZKbFF3Z3E0YTNfMmFzZDRyQmxiN0hKay1TUEhxcXZjOThYSTh2LXRCeXpfLTJCSkhyWThFelRZWjBQQVhnYUVVb3A1b2QtT0FjaUE0OUlnMGRtQ2sxZ1JDN3Vpa21PX2ZFd3FpWVI3NGF0VENHWWJiTlpTdGlZWU5UNnVkcC14eHZXZEJia1BmWDJrTzlSUjE5NVhQNTBubVQtclp0RHdWLTV4VDZ3d2c?oc=5"
+      "source": "Jacksonville Jaguars",
+      "title": "Jaguars Engage U.S. Service Member Community Throughout 2026 Salute to Service Month",
+      "summary": "Jaguars Engage U.S. Service Member Community Throughout 2026 Salute to…",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPd3JUNjRlMzlZMVlqLUpUYnhkZTlob3FLN0k0Qm9MLXZta0V6OHU3QUNpeGM2MUMwY0hSOFY0YTR5MC1WNThfdzdRT3JxUUp4TVJqUTBzblB4aEc0azFTSjFDcldjdnEtd0VCVkk4NW1QeS0yN3k2bjN0U2dTM0tCSnRLeFhJdmdJMTBDUEV1dVcybTFSQ1NpcmI0WGhYcEdmVncxeEp0T0NQRnRuQllUOHNn?oc=5"
     }
   ],
   "hr_trends": [
@@ -91,19 +91,19 @@
       "category": "ECONOMY",
       "tag": "경기·금리",
       "tag_class": "bg-emerald-100 text-emerald-700",
-      "title": "Weekly market commentary",
-      "desc": "Weekly market commentary&nbsp;&nbsp;BlackRock",
-      "source": "BlackRock",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQLWJDTjBBalYwVHVpc0VxV1BwRE1xeUt1RWlLQ1VJdnJQRXNnb3p6MnFNbjRBV0s0TnlldW4wSVIycFRQeVNISWJ3VV9wMWdjX1ZndE1Tc24tNzc0anNYWjl0SVBsRDhSa0dVTWlyVVYxX0w5b2JhTFB0Tm9Vb2FwYVZubTU1SVJlcy0zMEpXOEM4ZlhiSU1QazdVQVlldw?oc=5"
+      "title": "AUD/USD Outlook: Bears Face a Potential Fed Cu…",
+      "desc": "AUD/USD Outlook: Bears Face a Potential Fed Curveball&nbsp;&nbsp;FOREX…",
+      "source": "FOREX.com",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZ3JjRHBnbTBEVXcyX3RHMl9pdEhoYU5Xd3ZydW14a3ZVWXp5NU9BYWZWcEp5c2NoMHlyMlMwV194QTV1T085VWxOSlhPTXZteWxRNUpfQndkd0FDT1hZS3Z3aUhTSTF0MUF3ZEVsM2owUjhld2d3T1I1UVh0bWEwRUVxNDhWbG5BZVpwOTZ2YWxLMDRncHlLTS1RU093eUdD?oc=5"
     },
     {
       "category": "MANAGEMENT",
       "tag": "관세·공급망",
       "tag_class": "bg-amber-100 text-amber-700",
-      "title": "Tariffs",
-      "desc": "Tariffs&nbsp;&nbsp;National Retail Federation | NRF",
-      "source": "National Retail Federation | NRF",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE43NW54cUFhTmhyejR2czdMRVcwc3ZjOU9rOFItZFRYalJpakQ0bkpyUDF1OENiVnplYXdUUnZqcmRra3FERjJZaldsYS04TzlNU29rRTRuWGxyQQ?oc=5"
+      "title": "Commentary: The Tariff Rate Will Change Before…",
+      "desc": "Commentary: The Tariff Rate Will Change Before You Graduate. Is Your M…",
+      "source": "Poets&Quants",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOaFJER2JKQ0h2NTRSSUFka2JGUy1GMmlzYWZJVUdjZHdnU2ZIT2p3R0ZLY1docGMxMWNmaWlBTXJCSDJ1MUE3MlZ5Sk5EV3d6OTRvUFlFcF83SHg0VDRYdXNmNmVYV19OVGk2NTdkbkIyODNfTzNsaGtyaFZJMXpjRVprUmE3aVU0Q1hvTmU5dmVJcDdzd0RTVDlVTXFYUnl1UFB2bklaajVrVFVINlpYVXQtNVIwZw?oc=5"
     }
   ],
   "country_profile": {
