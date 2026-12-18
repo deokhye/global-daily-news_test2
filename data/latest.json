@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-18T09:00:20.773814+09:00",
-  "generated_at_display": "2026-12-18 09:00 KST",
+  "generated_at": "2026-12-19T08:59:35.601444+09:00",
+  "generated_at_display": "2026-12-19 08:59 KST",
   "exchange_rate": {
-    "current_rate": 1338.6800537109375,
-    "change_pct": -0.16,
+    "current_rate": 1344.02001953125,
+    "change_pct": -0.68,
     "history_labels": [
       "1월",
       "2월",
@@ -30,7 +30,7 @@
       1350.5,
       1324.52,
       1331.47,
-      1338.68
+      1344.02
     ],
     "source": "Yahoo Finance"
   },
@@ -38,34 +38,34 @@
     {
       "category": "TOP NEWS",
       "label_class": "text-rose-600",
-      "source": "BBC",
-      "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
-      "summary": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggl…",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1nTVpKRUJybjFvbXZGQS1hbWlQRTZuYVVTajFyMDluajd2OGRQc1pRcUxnalViZ3Bkck0xMWVERWUybE5kS011b2hXY2dMMFNQZzdtN2ttN1dDaVU?oc=5"
+      "source": "CNN",
+      "title": "Live updates: Luigi Mangione sentenced to just over 35 years in prison",
+      "summary": "Live updates: Luigi Mangione sentenced to just over 35 years in prison…",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNRXZ1UDN6X0Q5THZ5b2ViYmtfUHYyeU1nRlFLZzBvMl9uRkxyc1dQQ3Q4c1BLWDJKUllCeHFzRnVkdlNTcWFsc3JaWTNydUtjVjdVZUxXVTRUdWRsNFRRQkVXeG1TZXBWQWZHMU9sRXNKQmwzbGZzY1JLeTE3cTdDUFhPdw?oc=5"
     },
     {
       "category": "BUSINESS",
       "label_class": "text-emerald-600",
-      "source": "WSJ",
-      "title": "Micron Revenue Growth Soars, Buyback Authorization Boosted by $36 Billion",
-      "summary": "Micron Revenue Growth Soars, Buyback Authorization Boosted by $36 Bill…",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxORlhBV1J2bUxsOE91QlNNNXZfWGU1Yi13WV9XOU4yTmV1anpQeUNFVjlLU2NCckhwY3BRTTR2a3B6WU1JcnZCNk91bWVDZGtqSDQta2o1MXMwTnBnZXdqTlQ0QUlNVnJ1X25iSDl1UG0xcG5uZ3pPeUVlNUlvSzZLVF92QUlsNUlrVmFmWF9QNFBhYVNWaFF4R3c0b3NzcjNEbEcxYTQxS1FKNzZyQU1iSlB5andaQQ?oc=5"
+      "source": "AP News",
+      "title": "What to know about Elizabeth Holmes and her fight to get her fraud conviction thrown out",
+      "summary": "What to know about Elizabeth Holmes and her fight to get her fraud con…",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOM2hmT3dlNW5yUkhvd1dIY1NCUWh5S1d6dVJ3TlNDRVQwTGhTV1Qxdi1OYU5uQ1ZaOGI1WEJMOVh4V2FoSlN5ckFBeDJrQ1d3Wkkzc1plSlBCdk5LTkpjUWpBSjdoNzhuZTBwWlZ1SDRtMTdNUkdfOVVaa3dEc20tLVpxdGw3NjZkdy1FbGpzaWM3aHFtLWowZVk0ZHVOa1E1VWxTeUZqMkNUTW5i?oc=5"
     },
     {
       "category": "WORLD",
       "label_class": "text-blue-700",
-      "source": "Reuters",
-      "title": "UK PM Burnham sets out plan to replace House of Lords with an elected Senate",
-      "summary": "UK PM Burnham sets out plan to replace House of Lords with an elected…",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUUM4RTY0R2dUc0xKYU9iM1N5LVVkOFNKalBPbHoyRno2bFE3RUlQb1hvX2VWanZqTUp5YnFpeWU1cTNGaGFzM1J4VkxaOXF3NHBIZm1wclY3VFVsc1hJTFVuTERueFBGQUltNU9uajBPeGRXMjBCVG1YMlpNQmdVdXJpRmJOZV90aXZNM3lJSmJqQTNYakVjS3RxSUlJelVEZnJUMS1ORGs?oc=5"
+      "source": "International Business Times",
+      "title": "A NATO Country's Defense Minister Says Moscow Has 'Begun Preparations For a Possible Attack Against NATO'",
+      "summary": "A NATO Country's Defense Minister Says Moscow Has 'Begun Preparations…",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZ3ZKSHhEY1NqU3JXOHVjUVJuVHFNel92Ymk2SHl4bDY0ZFZ5OE95ak9KRF9GVjlGV2xsRlBIX3B0SjFFZXZaR091V0RzMXBaU2wzOWd3Ny1CWEdpS3NuWG50a1Rmc0tLWkZFZy0xc2NJeGc2SXdsOXFBZkpxVUFMM3cyYmRJRkFXemhaUDVn?oc=5"
     },
     {
       "category": "SOCIETY",
       "label_class": "text-purple-600",
-      "source": "The Guardian",
-      "title": "Republican lawyer group is behind push to install Trump-aligned judges",
-      "summary": "Republican lawyer group is behind push to install Trump-aligned judges…",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUFRNRmtwT1YzNXp3MGtrMzU3TmVFMm9LZWZmUVB4R0dGYXZkZjVZUHlkUXRZOURfN2ItaVBpcEJabE9JRk5YMnRzWEduT1U0Z1Z3cmxUXzhZWW1UN2JVNDJScEV6dnRiQmlyVXd2VVBuUl9SU0JwVG9NZy16UVA5UkNqRjQ3NDhOdS1VTw?oc=5"
+      "source": "Fox News",
+      "title": "Thousands of Somalis accused of failing to ‘integrate into American society’ face removal under Rubio order",
+      "summary": "Thousands of Somalis accused of failing to ‘integrate into American so…",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbGpCVFlvRTlSalF0akZsbUs1SGtxemlNUFIwdE9rZUcxc29UYVI5VktpNXFNTXk0Z1VnUWxnVXRCMWdsV3JwSFZSOUlHSm92R1NESmtLVzRLeW1JZjZFZTdZeG1sNlotekx6NExuQmFiLUFtRHE4SmdpZHhwNV9LQ2VwMHBNc3piOXcyclFTRVhFaHJXZGk0VnBRYXFSTW5YQ3hXYzZxdld0cXd2ZkFlUEFhcmQ3WDlRemtJNmZ1YUl3UdIBxwFBVV95cUxONUVCaWRBV3FPV0FWY2I1eGtxYUhyMWRhMmZHNUtEYl9HZkNHRGZDOUp1aG5WUHA3cHlaMjNBb2JUeV83OEthbmJudWl3WGVaSXd0dFBuU2JUdnpzWHNlcjJiSUttb1lmZ19tRzJfYmFsN1BiM2lCZUFPRFFqcHdFSHFBTENkU1pZUEg2R2ctOG1Kc1EzcWhWNlAzOU5IeUgzamhsU3JfQ25yWHdwVTJFbXlway1KTXBZRkZiMHJyYkoxeWhtRWdz?oc=5"
     }
   ],
   "hr_trends": [
@@ -73,10 +73,10 @@
       "category": "AUTO MARKET",
       "tag": "완성차·타이어 시장",
       "tag_class": "bg-rose-100 text-rose-700",
-      "title": "Rubber Antiozonants Market Demand Advances Tow…",
-      "desc": "Rubber Antiozonants Market Demand Advances Toward 2035 as Vehicle Dura…",
-      "source": "IndexBox",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQYll5SFdvNXcyeXJ2NlFKNmhZazRRczNLV1dRZno5WUJlX0pWQ0J6SU1JSTk3Wm0xS3hxbVdVRlZYc2dNbE1GdThoNEdDMzl6aGZFMlNKNTlVajFoUjE5MmVhb0R6dFdSSXVZMl9CRFY2RFJudGRydFRFUEZMS2l4S0Z4R2luRHZMTXpqZ0UxT0toSEdQSk1LcXNhS1JsdEZwTm9IeW55bTVwRmpQeU1PZTE5TzNFdTg0TEZkdm1kQ3REZGRIeU1XMA?oc=5"
+      "title": "GST Rationalisation Drives Auto Component Indu…",
+      "desc": "GST Rationalisation Drives Auto Component Industry Growth, Says ACMA P…",
+      "source": "BW Auto World",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPQkFmN3AzdDNpemNfTEJVZHNQN1FsSjhkNTRCNHFPNFpKLXV1ZWd2cVRPaTN5QXJyYmNXUDJGM0xaV1B5WmFlQy14UUtDUzdyQ2NLeTdZMzBRa1JKU182dzFkd1d3cDlhaExPWlMteHhRdHB0ZmhyRmlBLVIzTkFjS01JUVlfeXgwQWtuWGJDdGxYaG81WVZhelk4ZERreXJvY1hpTklWQTlfVTFiN0VsLURoQk1JY2E2eVdrOFJLUm41UFc5NFBv?oc=5"
     },
     {
       "category": "HR & LABOR",
@@ -91,19 +91,19 @@
       "category": "ECONOMY",
       "tag": "경기·금리",
       "tag_class": "bg-emerald-100 text-emerald-700",
-      "title": "Breaking: US S&P Global Manufacturing PMI decl…",
-      "desc": "Breaking: US S&amp;P Global Manufacturing PMI declines to 52.2 in Dece…",
-      "source": "FXStreet",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVmZwWGU3MzY1bWdldnRBbS1iQnc2S2ZIa192RnhWWTkyWlZDN09LRTJFQk9hdXpsVnAxYTllM3FFcmJhMWZlTWFOMHVrVElMYXFzQVhybllhQXkzZDViY0M5ZWxnXzRXWGwydGtNeEhtZzlrWW93eFpVRmVCazd4TDAySWJ1RDVOVzVIRG42NDhVTEx2MEdjNkpETDFIUmFQaEJwTENmc3Zjbk9N?oc=5"
+      "title": "What’s happening this week in economics?",
+      "desc": "What’s happening this week in economics?&nbsp;&nbsp;Deloitte",
+      "source": "Deloitte",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcV9VYnV0R0RPcWN0d2g1SHJIVlNmaVA1TV9nXzRKdVlFcWtSMjQ1T1B0djE4dDNRanZvSVFGX0ZBNUd6cnZkVnAtenFuMnFzdU9zYzg5cFdkTVRxU1F5YVVXVFhVWGdhd2RsTDBkNS1Xcm9ub1FnMFp5NnB3WVBYa3JJa1FVbG5IT0ZRRHphTUhtNThkenVJS1ZrdWNDdw?oc=5"
     },
     {
       "category": "MANAGEMENT",
       "tag": "관세·공급망",
       "tag_class": "bg-amber-100 text-amber-700",
-      "title": "Commentary: The Tariff Rate Will Change Before…",
-      "desc": "Commentary: The Tariff Rate Will Change Before You Graduate. Is Your M…",
-      "source": "Poets&Quants",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOaFJER2JKQ0h2NTRSSUFka2JGUy1GMmlzYWZJVUdjZHdnU2ZIT2p3R0ZLY1docGMxMWNmaWlBTXJCSDJ1MUE3MlZ5Sk5EV3d6OTRvUFlFcF83SHg0VDRYdXNmNmVYV19OVGk2NTdkbkIyODNfTzNsaGtyaFZJMXpjRVprUmE3aVU0Q1hvTmU5dmVJcDdzd0RTVDlVTXFYUnl1UFB2bklaajVrVFVINlpYVXQtNVIwZw?oc=5"
+      "title": "4 trade and investment trends that shaped 2026",
+      "desc": "4 trade and investment trends that shaped 2026&nbsp;&nbsp;World Econom…",
+      "source": "World Economic Forum",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNRHBtRzJpMmtLQUotNEdOS3U4Y3NDX1dtMWt3TEFSNGNVYVRJMDlDdEhlZlJFRWljWUhQY0cxdHBpcC1PdnlkNWJfbE9YaDRLVDdxY3NpTlBDVUZGdlZhWWxHRmxTM1NZVjVkSUt3TXNpYVkyRmhrMEVXTWV2ME5rZw?oc=5"
     }
   ],
   "country_profile": {
