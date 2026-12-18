@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-17T10:39:32.243877+09:00",
-  "generated_at_display": "2026-12-17 10:39 KST",
+  "generated_at": "2026-12-18T09:00:20.773814+09:00",
+  "generated_at_display": "2026-12-18 09:00 KST",
   "exchange_rate": {
-    "current_rate": 1353.1700439453125,
-    "change_pct": 0.92,
+    "current_rate": 1338.6800537109375,
+    "change_pct": -0.16,
     "history_labels": [
       "1월",
       "2월",
@@ -30,7 +30,7 @@
       1350.5,
       1324.52,
       1331.47,
-      1353.17
+      1338.68
     ],
     "source": "Yahoo Finance"
   },
@@ -38,34 +38,34 @@
     {
       "category": "TOP NEWS",
       "label_class": "text-rose-600",
-      "source": "AP News",
-      "title": "Minnesota faces obstacles to prosecuting the immigration officer charged in Alex Pretti’s death",
-      "summary": "Minnesota faces obstacles to prosecuting the immigration officer charg…",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNHZXWndMc0wybm80bHoydjg2TERZbDFkWmdfVE5UZ0xaTGFYZElWMEpnb2lnVHFCbUI1bHVudkJCekNsZktISmJHd3U4bndVNjRvcGt3Y0l3bjZKNWtFYXFmZEZHdWhJLXBfdGR5QkJ1cjdPNUU1RVVWNlZZT2EwNC1aOXd6aHhkYk41M0JBTzlDcF9QZVZTWGg2N0V6TFEyS1BUa2JaSWkwNFpa?oc=5"
+      "source": "BBC",
+      "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
+      "summary": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggl…",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1nTVpKRUJybjFvbXZGQS1hbWlQRTZuYVVTajFyMDluajd2OGRQc1pRcUxnalViZ3Bkck0xMWVERWUybE5kS011b2hXY2dMMFNQZzdtN2ttN1dDaVU?oc=5"
     },
     {
       "category": "BUSINESS",
       "label_class": "text-emerald-600",
-      "source": "Reuters",
-      "title": "EXCLUSIVE: Google to pay $1 billion, let schools opt out of AI mode in FTC settlement",
-      "summary": "EXCLUSIVE: Google to pay $1 billion, let schools opt out of AI mode in…",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMTFXUjJ6Rk5iaE5mZURmWVdrNnZDMm14XzB1UDVwak11YUM2cXFpd1RiQ2tVMGNsay1VdThYSks0RU1xeWx2TVVGakxrQmhaQVFiNklfa1kyV1pXUWhVQmhmNVh0R1VoeVVUSDRSU3Nmb2I4aXg0WFA0c19KenVlMmZnOUtFN1g1VURBdFVudkV3cWdoeHFjVzZPLTdLdDVXMHBxaUxDQ1QwZjZK?oc=5"
+      "source": "WSJ",
+      "title": "Micron Revenue Growth Soars, Buyback Authorization Boosted by $36 Billion",
+      "summary": "Micron Revenue Growth Soars, Buyback Authorization Boosted by $36 Bill…",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxORlhBV1J2bUxsOE91QlNNNXZfWGU1Yi13WV9XOU4yTmV1anpQeUNFVjlLU2NCckhwY3BRTTR2a3B6WU1JcnZCNk91bWVDZGtqSDQta2o1MXMwTnBnZXdqTlQ0QUlNVnJ1X25iSDl1UG0xcG5uZ3pPeUVlNUlvSzZLVF92QUlsNUlrVmFmWF9QNFBhYVNWaFF4R3c0b3NzcjNEbEcxYTQxS1FKNzZyQU1iSlB5andaQQ?oc=5"
     },
     {
       "category": "WORLD",
       "label_class": "text-blue-700",
       "source": "Reuters",
-      "title": "Ukraine and Russia swap 1,000 more prisoners under gaze of Witkoff and Kushner",
-      "summary": "Ukraine and Russia swap 1,000 more prisoners under gaze of Witkoff and…",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNY0pLNHhNT2JfUnBucUZNalMyeWRfdU5JUW9xbnVIRjdDV1k1U1RLdFJpRE9vdG9TLXdTNjhieEdEMWZyOENqNjVoMURDb05RRXJ5MmNuYlZhN3F3MlJLY3BqVE1kcXh3dmtJWFE3aGhuazVFeGxJWHFMRjBad29Idzh0Y1lWdDZLaFp6bUY2ZUI3UjdFdzUzc0UzRDN3WjVYdHJ1cjBGdw?oc=5"
+      "title": "UK PM Burnham sets out plan to replace House of Lords with an elected Senate",
+      "summary": "UK PM Burnham sets out plan to replace House of Lords with an elected…",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUUM4RTY0R2dUc0xKYU9iM1N5LVVkOFNKalBPbHoyRno2bFE3RUlQb1hvX2VWanZqTUp5YnFpeWU1cTNGaGFzM1J4VkxaOXF3NHBIZm1wclY3VFVsc1hJTFVuTERueFBGQUltNU9uajBPeGRXMjBCVG1YMlpNQmdVdXJpRmJOZV90aXZNM3lJSmJqQTNYakVjS3RxSUlJelVEZnJUMS1ORGs?oc=5"
     },
     {
       "category": "SOCIETY",
       "label_class": "text-purple-600",
-      "source": "Fort Worth Report",
-      "title": "Greater Fort Worth Chapter of the Public Relations Society of America names officers, board directors for 2027",
-      "summary": "Greater Fort Worth Chapter of the Public Relations Society of America…",
-      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPOVNNYnB6eGluSThLSDc2N0g4S3dsS3d2ekRDQ0RZOXl4NXJIbmZGbXlwN0JmNG8xUkRFWkNucExhMXA2OVBsYmI5YnNXVEdJb3dHS19nWTZzdmlYdGsyMEhyY2RWQVQwbDZXM0Z0Y0Vibkc1aVhZMDh6Ylo5YnRkR3NQRzMtNlZjRDFRMGk5ekY3a3lUZEtWQ2ZLWEZ3QTRLemNhRGtNUm5QejRoUG5xVGtLbFRYRmtSTk9RYWJaUzROaUdKczJJTFJILWFSNVVrMzFVUDA0MU12U2JUaGxtMk5waw?oc=5"
+      "source": "The Guardian",
+      "title": "Republican lawyer group is behind push to install Trump-aligned judges",
+      "summary": "Republican lawyer group is behind push to install Trump-aligned judges…",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUFRNRmtwT1YzNXp3MGtrMzU3TmVFMm9LZWZmUVB4R0dGYXZkZjVZUHlkUXRZOURfN2ItaVBpcEJabE9JRk5YMnRzWEduT1U0Z1Z3cmxUXzhZWW1UN2JVNDJScEV6dnRiQmlyVXd2VVBuUl9SU0JwVG9NZy16UVA5UkNqRjQ3NDhOdS1VTw?oc=5"
     }
   ],
   "hr_trends": [
@@ -73,10 +73,10 @@
       "category": "AUTO MARKET",
       "tag": "완성차·타이어 시장",
       "tag_class": "bg-rose-100 text-rose-700",
-      "title": "Honda appoints new CEO as manufacturing strate…",
-      "desc": "Honda appoints new CEO as manufacturing strategy shifts&nbsp;&nbsp;Aut…",
-      "source": "Automotive Manufacturing Solutions",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWkNaZU9NUzZGUG5LZnM4RjkycWEtNm41MDV3SG9DVTdfaE9zVHRCQm5zU1NzZmdyVGZwT0RKZ0IwZl9TdE5zbVE5b0VSc283VnZlSjd6QlRaWjZfdlJHME05TjNXZFJLWmdCTWc3Ykt0bjgySEpXaHJPMTlTb3JGMXJ5cFl3d2RIU2xEckZiTHYzTmVYRy1idEExZ1o4U0RpZm9rRHQxMDcyTnRodnI0bVVOZFpXRXJa?oc=5"
+      "title": "Rubber Antiozonants Market Demand Advances Tow…",
+      "desc": "Rubber Antiozonants Market Demand Advances Toward 2035 as Vehicle Dura…",
+      "source": "IndexBox",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQYll5SFdvNXcyeXJ2NlFKNmhZazRRczNLV1dRZno5WUJlX0pWQ0J6SU1JSTk3Wm0xS3hxbVdVRlZYc2dNbE1GdThoNEdDMzl6aGZFMlNKNTlVajFoUjE5MmVhb0R6dFdSSXVZMl9CRFY2RFJudGRydFRFUEZMS2l4S0Z4R2luRHZMTXpqZ0UxT0toSEdQSk1LcXNhS1JsdEZwTm9IeW55bTVwRmpQeU1PZTE5TzNFdTg0TEZkdm1kQ3REZGRIeU1XMA?oc=5"
     },
     {
       "category": "HR & LABOR",
@@ -100,10 +100,10 @@
       "category": "MANAGEMENT",
       "tag": "관세·공급망",
       "tag_class": "bg-amber-100 text-amber-700",
-      "title": "Global Trade, Tariffs, and Cross-Border Agilit…",
-      "desc": "Global Trade, Tariffs, and Cross-Border Agility&nbsp;&nbsp;SupplyChain…",
-      "source": "SupplyChainBrain",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPQ0tud25ZOENRTkpKVkdOU3ZwcHJxYXZIY0FhX29HWUJSaHItVEloRjNRUnNrTDRmQUg0UHRaWHRGZjBnZTd4SkZCeHFLbHpfcnQxUS0tckNaaTQ2cDZ2UzBkUDJGbGNDWnV4aGUwYXM0OTBfSnM2N0k0TUFxa211SElmemp2akdtYWFrcjIwRzhZaWR1MzhIRnhvWWlMbEdtVnVkTGM0Y09wb2Fua1V1eFN2bkJzUVVhRHh0Rlo5MmI?oc=5"
+      "title": "Commentary: The Tariff Rate Will Change Before…",
+      "desc": "Commentary: The Tariff Rate Will Change Before You Graduate. Is Your M…",
+      "source": "Poets&Quants",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOaFJER2JKQ0h2NTRSSUFka2JGUy1GMmlzYWZJVUdjZHdnU2ZIT2p3R0ZLY1docGMxMWNmaWlBTXJCSDJ1MUE3MlZ5Sk5EV3d6OTRvUFlFcF83SHg0VDRYdXNmNmVYV19OVGk2NTdkbkIyODNfTzNsaGtyaFZJMXpjRVprUmE3aVU0Q1hvTmU5dmVJcDdzd0RTVDlVTXFYUnl1UFB2bklaajVrVFVINlpYVXQtNVIwZw?oc=5"
     }
   ],
   "country_profile": {
