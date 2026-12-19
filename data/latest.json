@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-19T08:59:35.601444+09:00",
-  "generated_at_display": "2026-12-19 08:59 KST",
+  "generated_at": "2026-12-20T08:38:43.241155+09:00",
+  "generated_at_display": "2026-12-20 08:38 KST",
   "exchange_rate": {
-    "current_rate": 1344.02001953125,
-    "change_pct": -0.68,
+    "current_rate": 1347.0,
+    "change_pct": 0.61,
     "history_labels": [
       "1월",
       "2월",
@@ -30,7 +30,7 @@
       1350.5,
       1324.52,
       1331.47,
-      1344.02
+      1347.0
     ],
     "source": "Yahoo Finance"
   },
@@ -38,34 +38,34 @@
     {
       "category": "TOP NEWS",
       "label_class": "text-rose-600",
-      "source": "CNN",
-      "title": "Live updates: Luigi Mangione sentenced to just over 35 years in prison",
-      "summary": "Live updates: Luigi Mangione sentenced to just over 35 years in prison…",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNRXZ1UDN6X0Q5THZ5b2ViYmtfUHYyeU1nRlFLZzBvMl9uRkxyc1dQQ3Q4c1BLWDJKUllCeHFzRnVkdlNTcWFsc3JaWTNydUtjVjdVZUxXVTRUdWRsNFRRQkVXeG1TZXBWQWZHMU9sRXNKQmwzbGZzY1JLeTE3cTdDUFhPdw?oc=5"
+      "source": "The New York Times",
+      "title": "JD Vance Is Jeered During Speech at Conservative Conference",
+      "summary": "JD Vance Is Jeered During Speech at Conservative Conference&nbsp;&nbsp…",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVlltNjd1bG53T0JSRG9EbFJkRl9yQ3RSSzJhVVJqZUdlQlBERUtfa1lPUlNGTEhhV0dSa1FkTExpOFVqSHNqaWNmVndGR3J0RHFLRktzR2JKNXFnaGRQR202SkhRSXVKUUhwX1Z4U3ZnaHZtSVFBZmVXdU0zLU5HVm5DS1FZYmZ3aWxVUERlVmxxLUMzM20wYmNFbzVIeG5ONGww?oc=5"
     },
     {
       "category": "BUSINESS",
       "label_class": "text-emerald-600",
-      "source": "AP News",
-      "title": "What to know about Elizabeth Holmes and her fight to get her fraud conviction thrown out",
-      "summary": "What to know about Elizabeth Holmes and her fight to get her fraud con…",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOM2hmT3dlNW5yUkhvd1dIY1NCUWh5S1d6dVJ3TlNDRVQwTGhTV1Qxdi1OYU5uQ1ZaOGI1WEJMOVh4V2FoSlN5ckFBeDJrQ1d3Wkkzc1plSlBCdk5LTkpjUWpBSjdoNzhuZTBwWlZ1SDRtMTdNUkdfOVVaa3dEc20tLVpxdGw3NjZkdy1FbGpzaWM3aHFtLWowZVk0ZHVOa1E1VWxTeUZqMkNUTW5i?oc=5"
+      "source": "Reuters",
+      "title": "Nvidia board consulted US national security officials before Huang's return",
+      "summary": "Nvidia board consulted US national security officials before Huang's r…",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZ2J2X3lSUzFUUGRYT1d5U1ZuTGx1YjJEMWJvV3VqNThaYzloZ0pEbUVUV2dndDdodUVqQnlRZXJhTzB1TWZuTnU0bTg3ZWlKZVBmTzRlUzE5c1l4dXFLWHJ2cmh4ZDdDSktWR0dFMVFCeHpVN3NHMmM4TVluVzA4QnMtSC1MUjJhUVFJdEo3WWM3bnZGY1NGUDNrTUUwWll3WjF5WWJab0w2bWJDX2VRYzVWQXg5VU84VDdqUFJpNA?oc=5"
     },
     {
       "category": "WORLD",
       "label_class": "text-blue-700",
-      "source": "International Business Times",
-      "title": "A NATO Country's Defense Minister Says Moscow Has 'Begun Preparations For a Possible Attack Against NATO'",
-      "summary": "A NATO Country's Defense Minister Says Moscow Has 'Begun Preparations…",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZ3ZKSHhEY1NqU3JXOHVjUVJuVHFNel92Ymk2SHl4bDY0ZFZ5OE95ak9KRF9GVjlGV2xsRlBIX3B0SjFFZXZaR091V0RzMXBaU2wzOWd3Ny1CWEdpS3NuWG50a1Rmc0tLWkZFZy0xc2NJeGc2SXdsOXFBZkpxVUFMM3cyYmRJRkFXemhaUDVn?oc=5"
+      "source": "AP News",
+      "title": "Thousands gather for Israel’s biggest protest yet since Prime Minister Eisenkot took office",
+      "summary": "Thousands gather for Israel’s biggest protest yet since Prime Minister…",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNcUdweklsN3pabGVYcWYxMkl6UzhYaDBkSjJfOFlQX0pqSDAtOEFHV3NLcTFyVF9oQ0ZPY0dsZVJid2QxdUZRRm1IMTNQc05NMHVqQmswM2JXaHRlSlB1eHFGLVBZTERSU1lESThxaElscGltTFMtWnc4UThQRDF3WFZaZGRVSUphVHRaOGVLRTlWMU1jTlBBRzNKN1hON1pvWVFROF80RzU4dHV0cUJR?oc=5"
     },
     {
       "category": "SOCIETY",
       "label_class": "text-purple-600",
-      "source": "Fox News",
-      "title": "Thousands of Somalis accused of failing to ‘integrate into American society’ face removal under Rubio order",
-      "summary": "Thousands of Somalis accused of failing to ‘integrate into American so…",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbGpCVFlvRTlSalF0akZsbUs1SGtxemlNUFIwdE9rZUcxc29UYVI5VktpNXFNTXk0Z1VnUWxnVXRCMWdsV3JwSFZSOUlHSm92R1NESmtLVzRLeW1JZjZFZTdZeG1sNlotekx6NExuQmFiLUFtRHE4SmdpZHhwNV9LQ2VwMHBNc3piOXcyclFTRVhFaHJXZGk0VnBRYXFSTW5YQ3hXYzZxdld0cXd2ZkFlUEFhcmQ3WDlRemtJNmZ1YUl3UdIBxwFBVV95cUxONUVCaWRBV3FPV0FWY2I1eGtxYUhyMWRhMmZHNUtEYl9HZkNHRGZDOUp1aG5WUHA3cHlaMjNBb2JUeV83OEthbmJudWl3WGVaSXd0dFBuU2JUdnpzWHNlcjJiSUttb1lmZ19tRzJfYmFsN1BiM2lCZUFPRFFqcHdFSHFBTENkU1pZUEg2R2ctOG1Kc1EzcWhWNlAzOU5IeUgzamhsU3JfQ25yWHdwVTJFbXlway1KTXBZRkZiMHJyYkoxeWhtRWdz?oc=5"
+      "source": "Democracy Docket",
+      "title": "Trump, again, fuels conspiracy theories that midterms were stolen from Republicans",
+      "summary": "Trump, again, fuels conspiracy theories that midterms were stolen from…",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTFczTDhsTzlIbWowODFpTVRYdGE0UTFRS0taRTRUclZ2OWxDTFNaeG1jQUdaWER5NVZxYkpCemwwUTNsTF9kRDZaZFQta2NUbTJlZXBkZXktVmp4ZTBiOGJzWFZlQWJoTTVBaFBGTGotMmVVM1hFYy1uSmo3RGtuR2hhc2lIMHVHbk1seFVweG5YbjBmUWJRc1lfYjZoVnFaOGZmYmtiM3JjQ3BDZGlnWHhn?oc=5"
     }
   ],
   "hr_trends": [
