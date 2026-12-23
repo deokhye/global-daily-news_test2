@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-22T11:28:41.330766+09:00",
-  "generated_at_display": "2026-12-22 11:28 KST",
+  "generated_at": "2026-12-23T09:52:37.710369+09:00",
+  "generated_at_display": "2026-12-23 09:52 KST",
   "exchange_rate": {
-    "current_rate": 1337.5799560546875,
-    "change_pct": -0.36,
+    "current_rate": 1337.4300537109375,
+    "change_pct": 0.44,
     "history_labels": [
       "1월",
       "2월",
@@ -30,7 +30,7 @@
       1350.5,
       1324.52,
       1331.47,
-      1337.58
+      1337.43
     ],
     "source": "Yahoo Finance"
   },
@@ -38,34 +38,34 @@
     {
       "category": "TOP NEWS",
       "label_class": "text-rose-600",
-      "source": "Reuters",
-      "title": "US House approves broad chips export-control legislation, sends bill to Trump",
-      "summary": "US House approves broad chips export-control legislation, sends bill t…",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVzhFcjJmc2tHUzBQMFlTbWhvUHlWbC1KVzJNYURTRGNBNUd6dEtKd1hSTHlzLVA4b1lsZU41d1ZMcWplX0Y0M1VNOHVROV82NG51MVo2aWlsNmgxUEFobzhUeno3M2tZUjRRZUxRQlg1OEUxZFBkZzh3YzM1NlMwcGJEby16Tk9PSmNvbnBXbnU0c29JbVB4OWI5bmlqQQ?oc=5"
+      "source": "The New York Times",
+      "title": "U.S. Ramps Up Planning for Possible Strikes on Cuba",
+      "summary": "U.S. Ramps Up Planning for Possible Strikes on Cuba&nbsp;&nbsp;The New…",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOaXVJazVuTGx1SFhuVGdOVUt2Q0V4cEs5b1J5V0JXSFRWc1dpTWhmQVNSeU5odS1LRjRUNUZtUnJUVHVBd05jeDZxOFBDMWVWblhzdk5LUDRQMks2cDlRSjcxV2kyc0xId0dOaDZsNUl4dDRESWdmSDNXTTQtcmd0TQ?oc=5"
     },
     {
       "category": "BUSINESS",
       "label_class": "text-emerald-600",
-      "source": "The New York Times",
-      "title": "House Unanimously Votes to Tighten Chip Export Restrictions",
-      "summary": "House Unanimously Votes to Tighten Chip Export Restrictions&nbsp;&nbsp…",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE42UnZCbTNOeW5WdkpxN1JpM2RiT3B3MnIxazFHZjhnVFNYc2xjYWlkd2I4eTNRSTY2eDNhM0lOdjVUZ0w2ak1zUzhIV094U1hzU2NsX2k2QzlfWXp3eTBjNVBOMVlLMXIxLVdjLU9sOHJxdldfb0Y5Y3VjdllJUQ?oc=5"
+      "source": "AP News",
+      "title": "China warns of countermeasures if US proceeds with AI export controls passed by Congress",
+      "summary": "China warns of countermeasures if US proceeds with AI export controls…",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUGtIejZBT1pZREZGTk1PVFpoNnc3eXBodm1XS1dxTVd6bzB2dU5MNVMzX0FpMHhUaWxUSi1PVEpuTXEtSnY3bG1YTW1KYWlIZDdHX1V4MEZHY1JkZ2MwVng3NHJNOTItSnl1TGZ1UlJnMHRiMWRPU3ZoTHIxRGdCUS1xdVcwTjUxUjh5Mm5QQldtUUFrTFdvd2gtbm9HQQ?oc=5"
     },
     {
       "category": "WORLD",
       "label_class": "text-blue-700",
       "source": "AP News",
-      "title": "UK man gets life sentence for drugging, raping wife and advertising her for sex with others",
-      "summary": "UK man gets life sentence for drugging, raping wife and advertising he…",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWDRCVDV2MDVMVFVYMGpzd2cwM0N6U0h1ajZPWDNYaWhJV0F2YmdOd0JNdTRiREFkMVBvel9nUXBvRXY0bnN5ZE9CQ1BmQWJZallGeTBZdndjcnNoYTNRc091M1lUdWJXM3UwV1lOM2xDTlRDQnNVV2pmYkoySFJrVnNQRDZ4RHItQ0dmNTVUdS1pRmpNZ01oNzN3RHBQYzQ?oc=5"
+      "title": "Trump and Israel's Eisenkot meet to discuss Iran, Gaza and Syria in their first face-to-face talks",
+      "summary": "Trump and Israel's Eisenkot meet to discuss Iran, Gaza and Syria in th…",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMzM0eEFlamJsZVN3d2lJZEljTjBBM2g4Z1BFRWZnbHBBdWdPeFp6NEIyZ1lWNFlzazRBMkN5S0FoVFlRR2NZdDQ5TTNQU05SSkh4eVh3SmlyS3hzMXJjNzBDcWpPQjlrVWlPWlNLMVhxbUdod25kNXduSXVSN291d3BHa0NtQjVXZFl1ZzZKZ0NzdEd0MWdIR1VlSl9QQQ?oc=5"
     },
     {
       "category": "SOCIETY",
       "label_class": "text-purple-600",
-      "source": "Middle East Eye",
-      "title": "US to remove thousands of Somalis who have 'not integrated into American society'",
-      "summary": "US to remove thousands of Somalis who have 'not integrated into Americ…",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNemFZeFlaTkltd0JsWU9RZi1ud1NjUmQ5VnQ3bmJhS3RveHg3ZVQtbWhNWWZsZVVvZVVnVHNWdWNMOVhpVk1BTDQ1V1JmZUdaX1BWUEFWWDBWNFBZWjhUa0pja1VFQm9wQllUYW1nWmVIX1c1S3hCMzdaSUlXdk5ZQzV5NG1wa1JWclA4ZmU4MV9xSUpLODY2SFZDNHQzaWZXdHFFamZB?oc=5"
+      "source": "The New York Times",
+      "title": "Stephen and Katie Miller Host the Trump Elite Behind the Gates",
+      "summary": "Stephen and Katie Miller Host the Trump Elite Behind the Gates&nbsp;&n…",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNT1FmU012a3E3Z1FMZkZ4bl9saUxscVhHaXVrSlcyN0gxRm53NXM5SHpjZEpnTmRxZ2EzZ1hKVXZWVDZxcUxlZzc0aWVnY180WVpZYXBGVEVWaDNZVFZrdWRnOVc3YlMyU29JMjFjZVAzbTVBcVlDX1ZscHdOUW53MmVweEI?oc=5"
     }
   ],
   "hr_trends": [
@@ -73,10 +73,10 @@
       "category": "AUTO MARKET",
       "tag": "완성차·타이어 시장",
       "tag_class": "bg-rose-100 text-rose-700",
-      "title": "ERJ Tire Tracker",
-      "desc": "ERJ Tire Tracker - 2026&nbsp;&nbsp;European Rubber Journal",
-      "source": "European Rubber Journal",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWjZRVUxFNVZuTmpEaUdTVzVQMm5MX214X0I1QXdnUWlYSFUzbElvanUtdVhxbHkwSVpRaUNtOUJPcFJaT0s2SzZhNmtHMWlnaUlrY0RsVXJBMmZDNWp5VnhqU1BPcHluZ3EtcWtzYld3M2ROcy1wYTFTQ2hkUml6ajNDSXpSeTNvQUwySXI4YUpFS3JE?oc=5"
+      "title": "Off the Road Tires Market Report 2026-2033 [45…",
+      "desc": "Off the Road Tires Market Report 2026-2033 [458 Pages & 345 Tables]&nb…",
+      "source": "MarketsandMarkets",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOUC1vQ3g1SG16b1YxUzlHMzB2LXJyM1RNMXpRb3ZXUnlpbDJNd3I2V0gzT3gzRW1XV3FzWG4xejBqM2NaZ01fY3lGSEpOaWJLM2NlRzBvRmFWdW9oTlZzaVhNbEE5VDg2RGlsMmV6MzBLaUZYZlJNZlViSGxNRzVFTEd5c3dOZw?oc=5"
     },
     {
       "category": "HR & LABOR",
