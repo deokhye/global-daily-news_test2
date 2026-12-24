@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-23T09:52:37.710369+09:00",
-  "generated_at_display": "2026-12-23 09:52 KST",
+  "generated_at": "2026-12-24T10:00:25.514484+09:00",
+  "generated_at_display": "2026-12-24 10:00 KST",
   "exchange_rate": {
-    "current_rate": 1337.4300537109375,
-    "change_pct": 0.44,
+    "current_rate": 1336.47998046875,
+    "change_pct": 0.01,
     "history_labels": [
       "1월",
       "2월",
@@ -30,7 +30,7 @@
       1350.5,
       1324.52,
       1331.47,
-      1337.43
+      1336.48
     ],
     "source": "Yahoo Finance"
   },
@@ -38,34 +38,34 @@
     {
       "category": "TOP NEWS",
       "label_class": "text-rose-600",
-      "source": "The New York Times",
-      "title": "U.S. Ramps Up Planning for Possible Strikes on Cuba",
-      "summary": "U.S. Ramps Up Planning for Possible Strikes on Cuba&nbsp;&nbsp;The New…",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOaXVJazVuTGx1SFhuVGdOVUt2Q0V4cEs5b1J5V0JXSFRWc1dpTWhmQVNSeU5odS1LRjRUNUZtUnJUVHVBd05jeDZxOFBDMWVWblhzdk5LUDRQMks2cDlRSjcxV2kyc0xId0dOaDZsNUl4dDRESWdmSDNXTTQtcmd0TQ?oc=5"
+      "source": "Reuters",
+      "title": "US judge temporarily blocks Trump effort to deport Somali refugees",
+      "summary": "US judge temporarily blocks Trump effort to deport Somali refugees&nbs…",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQS0t1S3dFQm4xQ01WMkhqRWhrbTdqY3JxMHViN3R6Mk1sUkdsbFpOV0lQdDlDSlF4UjNTdGdwSW1odDBPcnRiT2dOTFF5bW50UlVjZktVYmZYYkxTdm1wSmJOV0dweWk0ZWFVWjhHMkRBSUZ5RmtTRVBOSzhxb3R5MlpBa092aXdKaTNRSkRXcFFHLUdLc0xxSHpZR3ZLVjlDVXFCU2h6eGM?oc=5"
     },
     {
       "category": "BUSINESS",
       "label_class": "text-emerald-600",
-      "source": "AP News",
-      "title": "China warns of countermeasures if US proceeds with AI export controls passed by Congress",
-      "summary": "China warns of countermeasures if US proceeds with AI export controls…",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUGtIejZBT1pZREZGTk1PVFpoNnc3eXBodm1XS1dxTVd6bzB2dU5MNVMzX0FpMHhUaWxUSi1PVEpuTXEtSnY3bG1YTW1KYWlIZDdHX1V4MEZHY1JkZ2MwVng3NHJNOTItSnl1TGZ1UlJnMHRiMWRPU3ZoTHIxRGdCUS1xdVcwTjUxUjh5Mm5QQldtUUFrTFdvd2gtbm9HQQ?oc=5"
+      "source": "Reuters",
+      "title": "EXCLUSIVE: China weighs broader rare earth export curbs in showdown over US chip bill, sources say",
+      "summary": "EXCLUSIVE: China weighs broader rare earth export curbs in showdown ov…",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOQ3BseWtsOFN5NzhOcW1UMzVnMXE4RmlUWHluSlhweWtDMGNpOUQxaGRnYkJNUHpid2JmSldSeUV1SDBkWFVDZ1JfNnBWOGFCMzJwS1k4UHJjY2YwR3BaN3EweU9FbnVhSXl5SW9YMGNoamdhV3BvNE9JWjF0WVdXaDhLR1cwbEJrcjNEVVFZWDFIeGMzYlFJTDhEUzhwak9odEtBYno4akY0TGtmQTA1NWZRUl9MUWlCbjZCalFraTJGd19hMnc?oc=5"
     },
     {
       "category": "WORLD",
       "label_class": "text-blue-700",
-      "source": "AP News",
-      "title": "Trump and Israel's Eisenkot meet to discuss Iran, Gaza and Syria in their first face-to-face talks",
-      "summary": "Trump and Israel's Eisenkot meet to discuss Iran, Gaza and Syria in th…",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMzM0eEFlamJsZVN3d2lJZEljTjBBM2g4Z1BFRWZnbHBBdWdPeFp6NEIyZ1lWNFlzazRBMkN5S0FoVFlRR2NZdDQ5TTNQU05SSkh4eVh3SmlyS3hzMXJjNzBDcWpPQjlrVWlPWlNLMVhxbUdod25kNXduSXVSN291d3BHa0NtQjVXZFl1ZzZKZ0NzdEd0MWdIR1VlSl9QQQ?oc=5"
+      "source": "Reuters",
+      "title": "Russian missile attacks on Ukraine kill at least 20 people, hours before Christmas ceasefire",
+      "summary": "Russian missile attacks on Ukraine kill at least 20 people, hours befo…",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPelVOcUJIZU1CdndDc0kweGRNUkxSUWdFUjZrUWUzUFpYekhMSEdxa3Mta0NLLTdvQmpGdWUwNks5d3p4MHZJME1KZHl1Z1dadzJ4Y1VmVW5JLXo0V0h5STJ1Mk5LbVVYTGJWNjhQbElRSjF6QW1FS2RTQW5sdHl6LXlweVdCa1lPSW5NREI3Nmd4NHRUZFllT3VMeXdMYXFmZE1udXpCMmlNdDBkY1AwSVBoQ201N2lDaWZZeUZ3N09VSjB6?oc=5"
     },
     {
       "category": "SOCIETY",
       "label_class": "text-purple-600",
-      "source": "The New York Times",
-      "title": "Stephen and Katie Miller Host the Trump Elite Behind the Gates",
-      "summary": "Stephen and Katie Miller Host the Trump Elite Behind the Gates&nbsp;&n…",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNT1FmU012a3E3Z1FMZkZ4bl9saUxscVhHaXVrSlcyN0gxRm53NXM5SHpjZEpnTmRxZ2EzZ1hKVXZWVDZxcUxlZzc0aWVnY180WVpZYXBGVEVWaDNZVFZrdWRnOVc3YlMyU29JMjFjZVAzbTVBcVlDX1ZscHdOUW53MmVweEI?oc=5"
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "title": "Here's a list of the individuals, including James Comey, targeted by the Trump administration",
+      "summary": "Here's a list of the individuals, including James Comey, targeted by t…",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQeDV4U3lXWlRPTHY5M1ljNzBTUEdlZEx2R2c5N1VSQ0NSLXAxbUp5bW1PREhFV2YtX3VaX0JnTWQteGJHazFYWE9vdXp2ZDVrTkdmREhLVWpkVXUtN0tQQUZfdVNFYUFKWmxWdEZ4a3NfelpMS2lNWjc2V3hpcWdoeldIOHFTRkNRU2hmdV9yNmFVd0NBNmt6U0JiZVU0NUJEeHpkLXo4QThUaWlk0gGyAUFVX3lxTE9nUFNSZ0VyeGtKYkluY181dEdkR3lvdlZNck83dWlhbXAyMzA4aTI3Um8tY01RdkVGWkVDLVhuTUg2b2dDXy1jbFpHMjBnLWZBYm0yV3lLeG9ZSWRUOG56U24xd05NTlBEM2JhMktaaFR4a0VacURFckVIOTFqT2dlNGdKa2Z5ZC1MN2FNUFdIdWNvTWxabG9lMVlmY1owNjF6NlM5VGU3NDRMT29zdUJCcXc?oc=5"
     }
   ],
   "hr_trends": [
@@ -100,10 +100,10 @@
       "category": "MANAGEMENT",
       "tag": "관세·공급망",
       "tag_class": "bg-amber-100 text-amber-700",
-      "title": "4 trade and investment trends that shaped 2026",
-      "desc": "4 trade and investment trends that shaped 2026&nbsp;&nbsp;World Econom…",
-      "source": "World Economic Forum",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNRHBtRzJpMmtLQUotNEdOS3U4Y3NDX1dtMWt3TEFSNGNVYVRJMDlDdEhlZlJFRWljWUhQY0cxdHBpcC1PdnlkNWJfbE9YaDRLVDdxY3NpTlBDVUZGdlZhWWxHRmxTM1NZVjVkSUt3TXNpYVkyRmhrMEVXTWV2ME5rZw?oc=5"
+      "title": "Tariffs, war and automation: A visual look at…",
+      "desc": "Tariffs, war and automation: A visual look at 2026 supply chains&nbsp;…",
+      "source": "Supply Chain Dive",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOW1WdF9IemJyQkpSMnVGNW82UzNaLXlubGNmTnEzTXBQZGRwMjBHUnNnbWUwRnVBV2ROS2FaVjVtV0dBZlhJc2NfUUlrTHF3S1lJWk1aV29ONm5RaHhZVkdsZlBoS0lsLUhPRV9jLVJRQVEzWTB4TXRCWnlFYWVqVkpwN3l5SmFfMzR6OG1aek84MXZOMXZHYnE1V3lqRFl1dU5XZWxlcWc0NHc?oc=5"
     }
   ],
   "country_profile": {
