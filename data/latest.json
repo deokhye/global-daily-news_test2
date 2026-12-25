@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-24T10:00:25.514484+09:00",
-  "generated_at_display": "2026-12-24 10:00 KST",
+  "generated_at": "2026-12-25T09:57:49.219782+09:00",
+  "generated_at_display": "2026-12-25 09:57 KST",
   "exchange_rate": {
-    "current_rate": 1336.47998046875,
-    "change_pct": 0.01,
+    "current_rate": 1333.02001953125,
+    "change_pct": -0.24,
     "history_labels": [
       "1월",
       "2월",
@@ -30,7 +30,7 @@
       1350.5,
       1324.52,
       1331.47,
-      1336.48
+      1333.02
     ],
     "source": "Yahoo Finance"
   },
@@ -38,34 +38,34 @@
     {
       "category": "TOP NEWS",
       "label_class": "text-rose-600",
-      "source": "Reuters",
-      "title": "US judge temporarily blocks Trump effort to deport Somali refugees",
-      "summary": "US judge temporarily blocks Trump effort to deport Somali refugees&nbs…",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQS0t1S3dFQm4xQ01WMkhqRWhrbTdqY3JxMHViN3R6Mk1sUkdsbFpOV0lQdDlDSlF4UjNTdGdwSW1odDBPcnRiT2dOTFF5bW50UlVjZktVYmZYYkxTdm1wSmJOV0dweWk0ZWFVWjhHMkRBSUZ5RmtTRVBOSzhxb3R5MlpBa092aXdKaTNRSkRXcFFHLUdLc0xxSHpZR3ZLVjlDVXFCU2h6eGM?oc=5"
+      "source": "The Hill",
+      "title": "Trump says he will sign export control bill despite reservations",
+      "summary": "Trump says he will sign export control bill despite reservations&nbsp;…",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQOUtsWHViNEptQmJObDZuMmJHRmFuWXZ3Y0JoUF9lS1IxeXpMaGxiaEdHUmpka3FNb3J6akxnUkNmanNEa05TTUxEUTE4ZjZEWFdpWWUwcHlEZFN3MS1PU0RwTzZRa0FBX0dLMDB4OVZCZlZoblcza1ZYclpuT3FWb1JKU1pOczJnLUxKNzktc0U0Sk900gGaAUFVX3lxTE5LLU04UW9YM0dmODFTWERlbFpyZjdTeHVWdzdjZnhRT2xLZGUtZDViNWNtTDNwcHBPZnFYZXpTSF9lWmVwZGJzUWZxN3pjZXV5bUVGM1BVTV9ucllidUYzYURlZFZndmNMWU9zem14N3dJS2x5V1FyeHI2U2xIYzkwSUJ6ODNSbEJXVTdrQUE0Y1RUWGJpR2pSd1E?oc=5"
     },
     {
       "category": "BUSINESS",
       "label_class": "text-emerald-600",
       "source": "Reuters",
-      "title": "EXCLUSIVE: China weighs broader rare earth export curbs in showdown over US chip bill, sources say",
-      "summary": "EXCLUSIVE: China weighs broader rare earth export curbs in showdown ov…",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOQ3BseWtsOFN5NzhOcW1UMzVnMXE4RmlUWHluSlhweWtDMGNpOUQxaGRnYkJNUHpid2JmSldSeUV1SDBkWFVDZ1JfNnBWOGFCMzJwS1k4UHJjY2YwR3BaN3EweU9FbnVhSXl5SW9YMGNoamdhV3BvNE9JWjF0WVdXaDhLR1cwbEJrcjNEVVFZWDFIeGMzYlFJTDhEUzhwak9odEtBYno4akY0TGtmQTA1NWZRUl9MUWlCbjZCalFraTJGd19hMnc?oc=5"
+      "title": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation",
+      "summary": "Trump to sign bill restricting China's access to AI chips; Beijing thr…",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQzZQU1VYUUZWdUpPTDdpR0U4ZmpvLUlxb3lxY2VYV2F5WmdmZDNDcGMtaURZUFpqVkFLOXgtRTBHaF9JQkh4ZWN0aHQ4eThKZ3VOZjA5NlM0cjhqb0NFNXAxbkVyT1IyWmZNTzZpU3FYMDFaSnM3OTktYU1pOEpoUWhJcWtlTExleGxhaWxSekZ3enlwZVBDcGNoWQ?oc=5"
     },
     {
       "category": "WORLD",
       "label_class": "text-blue-700",
       "source": "Reuters",
-      "title": "Russian missile attacks on Ukraine kill at least 20 people, hours before Christmas ceasefire",
-      "summary": "Russian missile attacks on Ukraine kill at least 20 people, hours befo…",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPelVOcUJIZU1CdndDc0kweGRNUkxSUWdFUjZrUWUzUFpYekhMSEdxa3Mta0NLLTdvQmpGdWUwNks5d3p4MHZJME1KZHl1Z1dadzJ4Y1VmVW5JLXo0V0h5STJ1Mk5LbVVYTGJWNjhQbElRSjF6QW1FS2RTQW5sdHl6LXlweVdCa1lPSW5NREI3Nmd4NHRUZFllT3VMeXdMYXFmZE1udXpCMmlNdDBkY1AwSVBoQ201N2lDaWZZeUZ3N09VSjB6?oc=5"
+      "title": "Ukraine and Russia trade blame over violations as Christmas truce begins",
+      "summary": "Ukraine and Russia trade blame over violations as Christmas truce begi…",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZjJqdDRvMENMTUtWTThNOGJCT1ZlMDd3dGpkUnV3SDJ6aVJvaW9nQ0NFaEJvVTcyYkJ2OFlBem1ITXMtSkdkdElIZllvTGR4cmJfX3FReERjZGo0V0tTeExyT2x2YjZQVFcwYXhRS3NrS2F3TVVqZzNiakJsYWIxeU54Tm10d21BTEtxT3k0Nkt0MzNVcXRSTEw5MTlRZw?oc=5"
     },
     {
       "category": "SOCIETY",
       "label_class": "text-purple-600",
-      "source": "ABC News - Breaking News, Latest News and Videos",
-      "title": "Here's a list of the individuals, including James Comey, targeted by the Trump administration",
-      "summary": "Here's a list of the individuals, including James Comey, targeted by t…",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQeDV4U3lXWlRPTHY5M1ljNzBTUEdlZEx2R2c5N1VSQ0NSLXAxbUp5bW1PREhFV2YtX3VaX0JnTWQteGJHazFYWE9vdXp2ZDVrTkdmREhLVWpkVXUtN0tQQUZfdVNFYUFKWmxWdEZ4a3NfelpMS2lNWjc2V3hpcWdoeldIOHFTRkNRU2hmdV9yNmFVd0NBNmt6U0JiZVU0NUJEeHpkLXo4QThUaWlk0gGyAUFVX3lxTE9nUFNSZ0VyeGtKYkluY181dEdkR3lvdlZNck83dWlhbXAyMzA4aTI3Um8tY01RdkVGWkVDLVhuTUg2b2dDXy1jbFpHMjBnLWZBYm0yV3lLeG9ZSWRUOG56U24xd05NTlBEM2JhMktaaFR4a0VacURFckVIOTFqT2dlNGdKa2Z5ZC1MN2FNUFdIdWNvTWxabG9lMVlmY1owNjF6NlM5VGU3NDRMT29zdUJCcXc?oc=5"
+      "source": "KCRA",
+      "title": "American Muslim Voice Foundation cooks 1,000 meals for Sacramento homeless community",
+      "summary": "American Muslim Voice Foundation cooks 1,000 meals for Sacramento home…",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPMEtYRHNaUS12R3loN3R6YlgwTFhwQ2FLQjZwb19Va2FtTnBWY01iS1VsTlRIa3NpMmdmUXNCbmxadlNoTmVxMmRZR09jQnlSWXVXT3p1QkZ4ZlJfeUpKT1lnWWQxb1BJOFpJWkFwd1VjZXpuMk9UUHdMVnd2ajlEQkNjVGFhd0YtT1U5bE9PdzBjeW1a?oc=5"
     }
   ],
   "hr_trends": [
