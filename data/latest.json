@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-26T09:44:34.848148+09:00",
-  "generated_at_display": "2026-12-26 09:44 KST",
+  "generated_at": "2026-12-27T09:14:02.413117+09:00",
+  "generated_at_display": "2026-12-27 09:14 KST",
   "exchange_rate": {
-    "current_rate": 1332.78,
-    "change_pct": -0.27,
+    "current_rate": 1332.780029296875,
+    "change_pct": -0.26,
     "history_labels": [
       "1월",
       "2월",
@@ -39,33 +39,33 @@
       "category": "TOP NEWS",
       "label_class": "text-rose-600",
       "source": "CBS News",
-      "title": "Winter storm leaves damage, flooding and a \"bumpy ride\" for holiday travelers",
-      "summary": "Winter storm leaves damage, flooding and a \"bumpy ride\" for holiday tr…",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBSQ2t5N040cG80cTFwYUcyT3VpZ01iWllsaDlRZWJxSGxRNm9YYnI4UHBKWlpzS3A1Z1ZVcGZWTnBiQXB0TXhLTWZuZ1NBOWVPeHYyYmdSWFJQcnZfcTJHUmlGQWNXZzNpV2JFMkpab3NPWW02TW03LUpLM0FIZw?oc=5"
+      "title": "Potential nor'easter could cause another holiday travel headache",
+      "summary": "Potential nor'easter could cause another holiday travel headache&nbsp;…",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPVnVlMGdobXluTlUzdDFMLURCdjc5ODgxOU5QOEN5TnRITUR3bl9wUTg3TUY1cnFXTW0zbmVPWTIwbU5TUVJhanZzWVZkOXVuc0lzRjRUaVYzUzhmTUM5bk90WGdLa2RJeFhTemp5emVhWXdHeDltdll5c3RYam1SX2RuWGdLUTJYTFU4b0JTTmxzWFE?oc=5"
     },
     {
       "category": "BUSINESS",
       "label_class": "text-emerald-600",
-      "source": "Axios",
-      "title": "China warns of \"chaos\" if Trump signs chip exports bill",
-      "summary": "China warns of \"chaos\" if Trump signs chip exports bill&nbsp;&nbsp;Axi…",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1CM2VfZmJUbWxETl9LY0Z5TlI1UDlxX3RjYlltR0pPb09RMmNETV9EcFliZTJWZ016ZFNJLS1UM0cwbWtQMFZzVFc5YzBUREMybjhLdVVIdGp3M1BqRExPVVdOelVxYmVYRWtN?oc=5"
+      "source": "BleepingComputer",
+      "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
+      "summary": "Coinbase confirms Christmas Day exploit after $80 million in crypto wi…",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTXpTZDhZT3VRWldScWlMYlVMMG1ic0VPbk1lb00ta0J1OHcxWVdMb0N4Z190TXlVN3VoU1NLbGNycEhYQk4zVVB5OTQ3YkZoUG8wQUI1NHQ0eThWWFk2QXlTMFZfeE95T1NTX2Vyc1BBand1QXZHRm45ZUJja3VKdlJteGlrMzAyZnV5Nk93cHRPYmVkSi1pS1VqUW9MZUN5SF9iMVRpcU8zRVRaV1c3VnJlWnpJbEdCZk9yVDkwbDVCd0k0?oc=5"
     },
     {
       "category": "WORLD",
       "label_class": "text-blue-700",
       "source": "Reuters",
-      "title": "Finland says object it shot down was 'highly likely' Russian cruise missile, reports new airspace violation",
-      "summary": "Finland says object it shot down was 'highly likely' Russian cruise mi…",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ?oc=5"
+      "title": "Israeli military says it struck Hezbollah's chief of staff",
+      "summary": "Israeli military says it struck Hezbollah's chief of staff&nbsp;&nbsp;…",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTVZPdlpqOEhIWTVOcWEtaGw1SmxFSlBjeEtHZFctNUdETGdiVkJMaF9HTWlnMnBPeGNyNWhkWXhBeTVjNFJkdmZXY1hOQ0kxZEdidEJlaGZmWTV2NHlyRjBqWEY5RTAxT3ViNkdyWXA3TEw1M1kyZWprM0pGRnBhTlU3S09RbWpDalVBZW8zR0FKY0sxUC1waU5pOUlPNHg2OV95RUoxNHpUSEFWbHc?oc=5"
     },
     {
       "category": "SOCIETY",
       "label_class": "text-purple-600",
-      "source": "ABC News - Breaking News, Latest News and Videos",
-      "title": "Here's a list of the individuals, including James Comey, targeted by the Trump administration",
-      "summary": "Here's a list of the individuals, including James Comey, targeted by t…",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQeDV4U3lXWlRPTHY5M1ljNzBTUEdlZEx2R2c5N1VSQ0NSLXAxbUp5bW1PREhFV2YtX3VaX0JnTWQteGJHazFYWE9vdXp2ZDVrTkdmREhLVWpkVXUtN0tQQUZfdVNFYUFKWmxWdEZ4a3NfelpMS2lNWjc2V3hpcWdoeldIOHFTRkNRU2hmdV9yNmFVd0NBNmt6U0JiZVU0NUJEeHpkLXo4QThUaWlk0gGyAUFVX3lxTE9nUFNSZ0VyeGtKYkluY181dEdkR3lvdlZNck83dWlhbXAyMzA4aTI3Um8tY01RdkVGWkVDLVhuTUg2b2dDXy1jbFpHMjBnLWZBYm0yV3lLeG9ZSWRUOG56U24xd05NTlBEM2JhMktaaFR4a0VacURFckVIOTFqT2dlNGdKa2Z5ZC1MN2FNUFdIdWNvTWxabG9lMVlmY1owNjF6NlM5VGU3NDRMT29zdUJCcXc?oc=5"
+      "source": "AsAmNews",
+      "title": "U.S. Citizenship Applicants Must Disclose Social Media Accounts",
+      "summary": "U.S. Citizenship Applicants Must Disclose Social Media Accounts&nbsp;&…",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSTVpd2x0QVBEeWJzRFpsTE5Ld3pPZGo3NDh2b2haampmZjdfbHE2QjhMWEFnQmhJRXVZcEdzY1lhLTdfLUY1dDFTVmJINm9WV05jR0k4ajhvZEd2azIxR3pvbHBUUEFfSmp4TTZNel9QdGpQSUZVUk40dHRndEZBQUxWSE41cGxRcmZweGFvRkY?oc=5"
     }
   ],
   "hr_trends": [
@@ -73,10 +73,10 @@
       "category": "AUTO MARKET",
       "tag": "완성차·타이어 시장",
       "tag_class": "bg-rose-100 text-rose-700",
-      "title": "Off the Road Tires Market Report 2026-2033 [45…",
-      "desc": "Off the Road Tires Market Report 2026-2033 [458 Pages & 345 Tables]&nb…",
-      "source": "MarketsandMarkets",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOUC1vQ3g1SG16b1YxUzlHMzB2LXJyM1RNMXpRb3ZXUnlpbDJNd3I2V0gzT3gzRW1XV3FzWG4xejBqM2NaZ01fY3lGSEpOaWJLM2NlRzBvRmFWdW9oTlZzaVhNbEE5VDg2RGlsMmV6MzBLaUZYZlJNZlViSGxNRzVFTEd5c3dOZw?oc=5"
+      "title": "Styrene-Butadiene Rubber (SBR) Compounds Marke…",
+      "desc": "Styrene-Butadiene Rubber (SBR) Compounds Market Demand Rises Toward 20…",
+      "source": "IndexBox",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQbTJMZnc0TTJjRjZoZm5kdEpNWkNBa3pLUDlsWTQtUDMwcUgwTGZxbVpnTjZ3ay1XX1diX0YwSmdUSkxLd1dFTXlHdGpCajVHZWEtNG91Mk5oanphekRSSVJFa1ZaaUh0a0J6bUUyUjlDay0yZk1xME9SQzE5b0VNVjVPVjlRa0gtUmoteDVZZFh2cnpqRV91VXZqNmV6cFFRcTk3Q0JoUkp1dzBwdzBWRFpLTnJUejA5TENhX04xak0tVWdPcjJQbThxSEwxUXJHWXc?oc=5"
     },
     {
       "category": "HR & LABOR",
@@ -100,10 +100,10 @@
       "category": "MANAGEMENT",
       "tag": "관세·공급망",
       "tag_class": "bg-amber-100 text-amber-700",
-      "title": "Tariffs, war and automation: A visual look at…",
-      "desc": "Tariffs, war and automation: A visual look at 2026 supply chains&nbsp;…",
-      "source": "Supply Chain Dive",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOW1WdF9IemJyQkpSMnVGNW82UzNaLXlubGNmTnEzTXBQZGRwMjBHUnNnbWUwRnVBV2ROS2FaVjVtV0dBZlhJc2NfUUlrTHF3S1lJWk1aV29ONm5RaHhZVkdsZlBoS0lsLUhPRV9jLVJRQVEzWTB4TXRCWnlFYWVqVkpwN3l5SmFfMzR6OG1aek84MXZOMXZHYnE1V3lqRFl1dU5XZWxlcWc0NHc?oc=5"
+      "title": "When a tariff is not a tariff: How refund expe…",
+      "desc": "When a tariff is not a tariff: How refund expectations muted the 2025…",
+      "source": "CEPR",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOUW1JdWcyNkVidHFrUy1NQjdQazd5dlpmUUJEazJVaWhzcUdhSzhNd25Na1EzZU4wVkxOdkhRODd5WW0wNERHbi1icE9OdkJ0d3l5WTluOEpHUV9iLWh4MWdEVTBDaHR2dWlORHVJMzJUdkhxd2puTU9iSVBXdGJreEV4R2pxVjVIY29Xc2dnXzVuTWxjMVZIT0pHcVhFMl93bHdzSGF1MA?oc=5"
     }
   ],
   "country_profile": {
