@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-29T12:18:58.429762+09:00",
-  "generated_at_display": "2026-12-29 12:18 KST",
+  "generated_at": "2026-12-30T10:43:51.057056+09:00",
+  "generated_at_display": "2026-12-30 10:43 KST",
   "exchange_rate": {
-    "current_rate": 1335.0799560546875,
-    "change_pct": 0.14,
+    "current_rate": 1335.9200439453125,
+    "change_pct": -0.09,
     "history_labels": [
       "1월",
       "2월",
@@ -30,7 +30,7 @@
       1350.5,
       1324.52,
       1331.47,
-      1335.08
+      1335.92
     ],
     "source": "Yahoo Finance"
   },
@@ -38,34 +38,34 @@
     {
       "category": "TOP NEWS",
       "label_class": "text-rose-600",
-      "source": "Axios",
-      "title": "Inside Democrats' game plan to fight Trump on Cuba",
-      "summary": "Inside Democrats' game plan to fight Trump on Cuba&nbsp;&nbsp;AxiosCom…",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOc2xZV2ZBUlFWeWhVMGFNRUZ0SEJuR0wtYkd2cW1KYVR2TWJLTmZnc1U3dTNadUFMQThQX2RhdDhDNUI4Z3hYQmU1eFJqYUNoR3kzb3lPWmQwdC1MaktZQjFtY3d2eU1ta1hFNXVfN1NCTEFzRjNON2V0NklaeDBJemRZMl8yR0dLUlE?oc=5"
+      "source": "The Washington Post",
+      "title": "U.N. chief, U.S. allies and rivals criticize Cuba strikes at emergency meeting",
+      "summary": "U.N. chief, U.S. allies and rivals criticize Cuba strikes at emergency…",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQWWpmZXl3bDBGai1xTHktWXVjNUVMX3BOMlNPU0M4OFhQd0lwX2hZbEJQYTZObnZfYnJlc2tzSjIyeW9Eb3BZQllsLXo5R3A2MmF2OVY3cU9iOXZlSXhidmdsZTRPSzhvdHZ0Y2Z3cEtDRjJlQi0xTWRaZFBxOTVPTFBHdWpfaHNjbUkwbmpUZDRxaFNGZGF4OUladHJwcGlJN1RoVmhuNWUtVlBqaV9fQVdlNUdtLUktSlZHaVdVQ0RybWJ4XzZV?oc=5"
     },
     {
       "category": "BUSINESS",
       "label_class": "text-emerald-600",
-      "source": "Reuters",
-      "title": "Wall Street ends lower as Cuba attack dampens risk appetite",
-      "summary": "Wall Street ends lower as Cuba attack dampens risk appetite&nbsp;&nbsp…",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSnB6SzNjajdYZS1iR2hxaEt6bktJenVidkRrQ3BKVU5xeTJROWJNTlVkMnhPdnFlYjNrSlBFaFpORE1sMEU4ZTdtMzRIY2pxZ3RuU2FVSTktQ0pYa1FrREZ6XzNGclFUS01nd3RXbkhEbS1QZ2c0SFlTN1VxQnhUYXdNRF82WV9ZMndwR01rYnN4RzJSQ2pzVXZMMnQzdUZIcDhxazluTUhkUzJKcEQ2Qzg1clp6Y00?oc=5"
+      "source": "CNN",
+      "title": "Elizabeth Holmes’ new court fight rests on ‘repackaged’ failed arguments, prosecutor says",
+      "summary": "Elizabeth Holmes’ new court fight rests on ‘repackaged’ failed argumen…",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA2NGV3S0I2ckktcXpTWWdGME5vMkJpc2YzcVJsaUR1QkZYUkpUc3AwTmtIZERJWEZHMk0teFVDeV9yVU5aMndPYWJIcmMwX0RNdUtpRzN5NTlCMU5JcmE4OVlJYXBTRnlxMm5CTkdmQ0o3ZS0xOUE?oc=5"
     },
     {
       "category": "WORLD",
       "label_class": "text-blue-700",
       "source": "The Washington Post",
-      "title": "Putin tells Finland’s president a malfunction sent missile into Finnish territory",
-      "summary": "Putin tells Finland’s president a malfunction sent missile into Finnis…",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNT2VqZ242c2tiNDc1V1hKbjI5RkRKS0RWTFNkWjFXRVFiVUxEWnM4UlY4Zm4tTzNwVC1EVG4wbE1XMzN0Y3k2QVBsY1RMN0NhNUt2b2Z2TmdGYTI1WnBJLU1kNzVORFdOWGNFT2dRQ1I4N3NHYUlabjgzNVRJMlZTX3g5V2N4LTZGZ1R1a01pOWJqNTFQOWtOV1pISnIydmF6VTVHQTNvOGs5UnJuZ2FuWGxnM3p5Sm51cDI2Qk1BRldfdzY0aFE?oc=5"
+      "title": "Netanyahu won’t vacate state-owned apartment after losing Israeli election",
+      "summary": "Netanyahu won’t vacate state-owned apartment after losing Israeli elec…",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQaGtqMWxWb011amU4STVGRlRZMHVidnVmb0V5ZXhxRE11eVVIRHNodTZHejM1RHRZajFUMkNCSFIyODFPZjh2UjF0ajRaTE0tV0NHMFAyb2RvSmxRTzlrMURRZVFSdjMyRHJ3UjRHdEtQTkpDcjhSY3FSelVjWEsxeVoySTI1YUpVdFlDOG81bXV2Tzg2a2NGSVF3dXFBb21xUjdKRExBZU1qNXRoRnNKUTl0Zk9UVUZUNlBMYi1jSQ?oc=5"
     },
     {
       "category": "SOCIETY",
       "label_class": "text-purple-600",
-      "source": "WGBH",
-      "title": "New England Cuban community cautiously optimistic about Cuba’s future after US military strikes",
-      "summary": "New England Cuban community cautiously optimistic about Cuba’s future…",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQOUR3eDUwdTZ5QzNQc3BUMUVxWGlzV2pVYVItZ3drRnU4V0stWFV4WW16YTVQNVoxa2JNczVuTGNtRlUtWVhOZ0RhdXhveWxabUViVFU3V25CNlRYUUs2aHVjcGNIMndxNlJaeWJtM0ZmdG0ydkdveUNGLVdiSUh6cVFNaXNCVzRYQTdpYUxHQUx6U1VwenJCcEFycUhwQWtab0pva3lIUVR1MnFUUWlmcS1uNldkMmpwVnRxNVRpUmp6b092WXMw?oc=5"
+      "source": "The Guardian",
+      "title": "Trump likely violating constitution with Truth Social posts fed to Wall Street, judge finds",
+      "summary": "Trump likely violating constitution with Truth Social posts fed to Wal…",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZWk4cWZiTnR1YjhuUzBmMTFOaUFxS3puRFJtY1VYUjM2OU5ZQ091ZmtzUEtsTWhkTm5YcXRwV05OUUswakZEb3JDYTlPWmhlOHE5STVuUGtQN1NFUDVjR0RJU192SWl6WnVtVGFlcFkyWUNOclRLRWdIbG83d1BjVmdkZXc2MTI1aUk1eg?oc=5"
     }
   ],
   "hr_trends": [
@@ -73,10 +73,10 @@
       "category": "AUTO MARKET",
       "tag": "완성차·타이어 시장",
       "tag_class": "bg-rose-100 text-rose-700",
-      "title": "Styrene-Butadiene Rubber (SBR) Compounds Marke…",
-      "desc": "Styrene-Butadiene Rubber (SBR) Compounds Market Demand Rises Toward 20…",
-      "source": "IndexBox",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQbTJMZnc0TTJjRjZoZm5kdEpNWkNBa3pLUDlsWTQtUDMwcUgwTGZxbVpnTjZ3ay1XX1diX0YwSmdUSkxLd1dFTXlHdGpCajVHZWEtNG91Mk5oanphekRSSVJFa1ZaaUh0a0J6bUUyUjlDay0yZk1xME9SQzE5b0VNVjVPVjlRa0gtUmoteDVZZFh2cnpqRV91VXZqNmV6cFFRcTk3Q0JoUkp1dzBwdzBWRFpLTnJUejA5TENhX04xak0tVWdPcjJQbThxSEwxUXJHWXc?oc=5"
+      "title": "Software Defined Transmissions Market Size, Sh…",
+      "desc": "Software Defined Transmissions Market Size, Share 2034&nbsp;&nbsp;Fort…",
+      "source": "Fortune Business Insights",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPU1l1SXdGODFUYzRBUi0yTE04N29FTk1HUW5oZ0x1RENrU1NHS0d5bmJWQi0xTUpLbGxpREdYMmpfWUZvemp1Tl82TmtGOUFoSDNnZlNJUmpfRTYwbldIcVRXYjZFcHI4U0hadjJIRlBnSXYzT21Tal9sUEItSDlQTEJNT1dZRkZMcDg2TQ?oc=5"
     },
     {
       "category": "HR & LABOR",
@@ -91,10 +91,10 @@
       "category": "ECONOMY",
       "tag": "경기·금리",
       "tag_class": "bg-emerald-100 text-emerald-700",
-      "title": "What’s happening this week in economics?",
-      "desc": "What’s happening this week in economics?&nbsp;&nbsp;Deloitte",
-      "source": "Deloitte",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcV9VYnV0R0RPcWN0d2g1SHJIVlNmaVA1TV9nXzRKdVlFcWtSMjQ1T1B0djE4dDNRanZvSVFGX0ZBNUd6cnZkVnAtenFuMnFzdU9zYzg5cFdkTVRxU1F5YVVXVFhVWGdhd2RsTDBkNS1Xcm9ub1FnMFp5NnB3WVBYa3JJa1FVbG5IT0ZRRHphTUhtNThkenVJS1ZrdWNDdw?oc=5"
+      "title": "Texas manufacturing activity accelerates despi…",
+      "desc": "Texas manufacturing activity accelerates despite weakening perceptions…",
+      "source": "Federal Reserve Bank of Dallas",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBOTDlCMmhjNjRSWUZpWXdOdVo5MzY0dFowdkhaaHB3MURqRERKcUN2RThIcXFHcTdyVlNXcXJQR0pDUzJ5enpRLTVvbzZOWG96MWp3R2dFSlM5UUNiZ1A2MXpEME1mOTVz?oc=5"
     },
     {
       "category": "MANAGEMENT",
