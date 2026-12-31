@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-30T10:43:51.057056+09:00",
-  "generated_at_display": "2026-12-30 10:43 KST",
+  "generated_at": "2026-12-31T10:25:55.840255+09:00",
+  "generated_at_display": "2026-12-31 10:25 KST",
   "exchange_rate": {
-    "current_rate": 1335.9200439453125,
-    "change_pct": -0.09,
+    "current_rate": 1332.1800537109375,
+    "change_pct": 0.12,
     "history_labels": [
       "1월",
       "2월",
@@ -30,7 +30,7 @@
       1350.5,
       1324.52,
       1331.47,
-      1335.92
+      1332.18
     ],
     "source": "Yahoo Finance"
   },
@@ -38,34 +38,34 @@
     {
       "category": "TOP NEWS",
       "label_class": "text-rose-600",
-      "source": "The Washington Post",
-      "title": "U.N. chief, U.S. allies and rivals criticize Cuba strikes at emergency meeting",
-      "summary": "U.N. chief, U.S. allies and rivals criticize Cuba strikes at emergency…",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQWWpmZXl3bDBGai1xTHktWXVjNUVMX3BOMlNPU0M4OFhQd0lwX2hZbEJQYTZObnZfYnJlc2tzSjIyeW9Eb3BZQllsLXo5R3A2MmF2OVY3cU9iOXZlSXhidmdsZTRPSzhvdHZ0Y2Z3cEtDRjJlQi0xTWRaZFBxOTVPTFBHdWpfaHNjbUkwbmpUZDRxaFNGZGF4OUladHJwcGlJN1RoVmhuNWUtVlBqaV9fQVdlNUdtLUktSlZHaVdVQ0RybWJ4XzZV?oc=5"
+      "source": "The Guardian",
+      "title": "Cuban president vows never to surrender as world leaders condemn Trump’s airstrikes",
+      "summary": "Cuban president vows never to surrender as world leaders condemn Trump…",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPWUh6TnFsTEFwUmxBcFpLSnhxTXFvUXI1a2g1cUx1cGIwRngxbEVsUXptYldpU1B2WWJ2X3ZpcTFOUk9uSTNXd1VWQkRoTHlrSDVEZ0phdDVYYmYxNk85T09xQWQ5MDNOV2lweHQ3MVpsMlBCYV8yTGJ2S05iZGlYS1NxQ01acEdZdTVEY3lxSGpXdmsydWpvbGk4VmNBOW5OazZRR2ViQjFtT2k4cDFGd0FVbVJlR0FBNWZzODJZeXR5TnRMRXc?oc=5"
     },
     {
       "category": "BUSINESS",
       "label_class": "text-emerald-600",
-      "source": "CNN",
-      "title": "Elizabeth Holmes’ new court fight rests on ‘repackaged’ failed arguments, prosecutor says",
-      "summary": "Elizabeth Holmes’ new court fight rests on ‘repackaged’ failed argumen…",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA2NGV3S0I2ckktcXpTWWdGME5vMkJpc2YzcVJsaUR1QkZYUkpUc3AwTmtIZERJWEZHMk0teFVDeV9yVU5aMndPYWJIcmMwX0RNdUtpRzN5NTlCMU5JcmE4OVlJYXBTRnlxMm5CTkdmQ0o3ZS0xOUE?oc=5"
+      "source": "Barron's",
+      "title": "Stock Market News From Dec. 30, 2026: The Market’s Worst Day in 2 Weeks Has Stocks Reeling Into New Year’s Eve",
+      "summary": "Stock Market News From Dec. 30, 2026: The Market’s Worst Day in 2 Week…",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB4UXVkeUdXVjNYbW1Tb3oxV1dBN2l0dXVobl90RTlrNk9pblE4RjZqRG8wTllYSHdXVHpoMlJHMXpjSXpRVXZmQXg0bFpjbER6T3FpRi1lVDRjWUtjMWd3WXh2N3lZSGlnM004TWUwVG5La1JULWc?oc=5"
     },
     {
       "category": "WORLD",
       "label_class": "text-blue-700",
-      "source": "The Washington Post",
-      "title": "Netanyahu won’t vacate state-owned apartment after losing Israeli election",
-      "summary": "Netanyahu won’t vacate state-owned apartment after losing Israeli elec…",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQaGtqMWxWb011amU4STVGRlRZMHVidnVmb0V5ZXhxRE11eVVIRHNodTZHejM1RHRZajFUMkNCSFIyODFPZjh2UjF0ajRaTE0tV0NHMFAyb2RvSmxRTzlrMURRZVFSdjMyRHJ3UjRHdEtQTkpDcjhSY3FSelVjWEsxeVoySTI1YUpVdFlDOG81bXV2Tzg2a2NGSVF3dXFBb21xUjdKRExBZU1qNXRoRnNKUTl0Zk9UVUZUNlBMYi1jSQ?oc=5"
+      "source": "The Guardian",
+      "title": "Ukraine hit by huge missile and drone attack shortly before start of ceasefire",
+      "summary": "Ukraine hit by huge missile and drone attack shortly before start of c…",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQd3pBR2tGYmVvQURvMDlzak5qVTJjU3NRdmhUY2NYeFpHQUZxMGJIYlFhSE9KaGFXbmdjUGNnLTR4REJya3Z6UGcyQW5qR1ljUjlJalhoTzhwNWIyNDlQV0xPWEJpZHpOT3B1cTBES1BpbnAzNXVmUmVmbkwwY2ktZEZRTFd5Vm1naC1Nc05RZ0Ricml0Ul9ZVGZjN1JiUlg5aWJJdWd3am94SWdkYnliSXNRZzZHTnIyQ3Fv?oc=5"
     },
     {
       "category": "SOCIETY",
       "label_class": "text-purple-600",
-      "source": "The Guardian",
-      "title": "Trump likely violating constitution with Truth Social posts fed to Wall Street, judge finds",
-      "summary": "Trump likely violating constitution with Truth Social posts fed to Wal…",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZWk4cWZiTnR1YjhuUzBmMTFOaUFxS3puRFJtY1VYUjM2OU5ZQ091ZmtzUEtsTWhkTm5YcXRwV05OUUswakZEb3JDYTlPWmhlOHE5STVuUGtQN1NFUDVjR0RJU192SWl6WnVtVGFlcFkyWUNOclRLRWdIbG83d1BjVmdkZXc2MTI1aUk1eg?oc=5"
+      "source": "Politico",
+      "title": "Snapchat to pay $350M in second major social media settlement with U.S. states",
+      "summary": "Snapchat to pay $350M in second major social media settlement with U.S…",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ZS3U4WEdBY1EwUjBCRTNJOWZsUVplMFBobWg3bDF0WFB4RnJyWEFnRk54cnNUNWZDOHlqSWdNX2pSRGlYNS1zX3pvOE1mbS16aTBjcWE5VTd1bXh1ZlZiN0VmTzNSNWhzaUxMdkVueGtNNGxIa2V6RjhzWkNuLTA?oc=5"
     }
   ],
   "hr_trends": [
@@ -100,10 +100,10 @@
       "category": "MANAGEMENT",
       "tag": "관세·공급망",
       "tag_class": "bg-amber-100 text-amber-700",
-      "title": "Tariffs, war and automation: A visual look at…",
-      "desc": "Tariffs, war and automation: A visual look at 2026 supply chains&nbsp;…",
-      "source": "Supply Chain Dive",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOW1WdF9IemJyQkpSMnVGNW82UzNaLXlubGNmTnEzTXBQZGRwMjBHUnNnbWUwRnVBV2ROS2FaVjVtV0dBZlhJc2NfUUlrTHF3S1lJWk1aV29ONm5RaHhZVkdsZlBoS0lsLUhPRV9jLVJRQVEzWTB4TXRCWnlFYWVqVkpwN3l5SmFfMzR6OG1aek84MXZOMXZHYnE1V3lqRFl1dU5XZWxlcWc0NHc?oc=5"
+      "title": "Trade Policy Reaches a Crossroads – With the A…",
+      "desc": "Trade Policy Reaches a Crossroads – With the Automotive Industry at th…",
+      "source": "Foley & Lardner LLP",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQaXZQLTlSd1owb0drRkhnTEpJUFNJb3c3ODh1UGQzWE1fZnYtVUFwU3VhQk9IUkJaZkMwdkZsQ3h4UlNmM2E5S0tKdVk0YWRZRnZHVzRMbDY2TC1TRWJ6MUM3Q2FvQklIcGVrZmItU19NcWhUNW5aU1dITnZ0ZDhBNV9OTjM1aFVBU1NyMXgtR21CakZsVDcxTElkb1pMSzMya1lZbHZKcHdEWnpKdUYzRUszaWRGRDM2Uk9VYzhQaElvVkRvdnZraw?oc=5"
     }
   ],
   "country_profile": {
