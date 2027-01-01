@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-31T10:25:55.840255+09:00",
-  "generated_at_display": "2026-12-31 10:25 KST",
+  "generated_at": "2027-01-01T10:44:46.896400+09:00",
+  "generated_at_display": "2027-01-01 10:44 KST",
   "exchange_rate": {
-    "current_rate": 1332.1800537109375,
-    "change_pct": 0.12,
+    "current_rate": 1330.31,
+    "change_pct": -0.02,
     "history_labels": [
       "1월",
       "2월",
@@ -30,7 +30,7 @@
       1350.5,
       1324.52,
       1331.47,
-      1332.18
+      1330.55
     ],
     "source": "Yahoo Finance"
   },
@@ -38,34 +38,34 @@
     {
       "category": "TOP NEWS",
       "label_class": "text-rose-600",
-      "source": "The Guardian",
-      "title": "Cuban president vows never to surrender as world leaders condemn Trump’s airstrikes",
-      "summary": "Cuban president vows never to surrender as world leaders condemn Trump…",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPWUh6TnFsTEFwUmxBcFpLSnhxTXFvUXI1a2g1cUx1cGIwRngxbEVsUXptYldpU1B2WWJ2X3ZpcTFOUk9uSTNXd1VWQkRoTHlrSDVEZ0phdDVYYmYxNk85T09xQWQ5MDNOV2lweHQ3MVpsMlBCYV8yTGJ2S05iZGlYS1NxQ01acEdZdTVEY3lxSGpXdmsydWpvbGk4VmNBOW5OazZRR2ViQjFtT2k4cDFGd0FVbVJlR0FBNWZzODJZeXR5TnRMRXc?oc=5"
+      "source": "CBS News",
+      "title": "Planning commission approves Trump's D.C. golf course overhaul in New Year's Eve hearing",
+      "summary": "Planning commission approves Trump's D.C. golf course overhaul in New…",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOeXNlaXdXRGJqd3J5T3BneVBtcWxtWk1sZ3BtN3k5WTMtLTI3aFFXVGVJTzN1M0wtMWJwV2IzUkpzeVdab01LQ3d3WWhYcjlhenZNOElDSnBhOEJrSjFCWFZCaGxub1hBN3BvU1A0RnItT3JXZ3JpalRGQUJnM3lxUGpTcTc2Wl94c2p6TGdnZFpVZXNRLW5NSmZ3?oc=5"
     },
     {
       "category": "BUSINESS",
       "label_class": "text-emerald-600",
-      "source": "Barron's",
-      "title": "Stock Market News From Dec. 30, 2026: The Market’s Worst Day in 2 Weeks Has Stocks Reeling Into New Year’s Eve",
-      "summary": "Stock Market News From Dec. 30, 2026: The Market’s Worst Day in 2 Week…",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB4UXVkeUdXVjNYbW1Tb3oxV1dBN2l0dXVobl90RTlrNk9pblE4RjZqRG8wTllYSHdXVHpoMlJHMXpjSXpRVXZmQXg0bFpjbER6T3FpRi1lVDRjWUtjMWd3WXh2N3lZSGlnM004TWUwVG5La1JULWc?oc=5"
+      "source": "CBS News",
+      "title": "Trump raises U.S. tariffs on Canadian cars and auto parts to 35%",
+      "summary": "Trump raises U.S. tariffs on Canadian cars and auto parts to 35%&nbsp;…",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBoQ3BtdWxvOGoxbkhpRXdWVElpeTlvZ2ptcVNFVFhWcUlxTXpIRm54MWstNV9LenpOT3V4eXBDYjUyWXh2T0NqT1RNQVJlc3FKdlp4bWM1aEptWkdVMXcxcV92M0hIejdkWVZCaE96X1pXa0c1YXc?oc=5"
     },
     {
       "category": "WORLD",
       "label_class": "text-blue-700",
-      "source": "The Guardian",
-      "title": "Ukraine hit by huge missile and drone attack shortly before start of ceasefire",
-      "summary": "Ukraine hit by huge missile and drone attack shortly before start of c…",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQd3pBR2tGYmVvQURvMDlzak5qVTJjU3NRdmhUY2NYeFpHQUZxMGJIYlFhSE9KaGFXbmdjUGNnLTR4REJya3Z6UGcyQW5qR1ljUjlJalhoTzhwNWIyNDlQV0xPWEJpZHpOT3B1cTBES1BpbnAzNXVmUmVmbkwwY2ktZEZRTFd5Vm1naC1Nc05RZ0Ricml0Ul9ZVGZjN1JiUlg5aWJJdWd3am94SWdkYnliSXNRZzZHTnIyQ3Fv?oc=5"
+      "source": "CBS News",
+      "title": "New Year's Eve celebrations ring in 2027 around the world with fireworks, concerts and bells. See the photos.",
+      "summary": "New Year's Eve celebrations ring in 2027 around the world with firewor…",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE95aXV5TFlwR2NjbTJTbUhGenRJQWl0QTJvX0hMS0JYcVJobU0zQktWcTVSRDlheUN2cllKbU9mSEppM0ViWnRtVnpKVzI1MlhQOHpwNUZydTYtWXF5ZkZEMmdJdTI4ZWZrSi14YmlOeENBM2JzRjNUWDZKREowQm8?oc=5"
     },
     {
       "category": "SOCIETY",
       "label_class": "text-purple-600",
-      "source": "Politico",
-      "title": "Snapchat to pay $350M in second major social media settlement with U.S. states",
-      "summary": "Snapchat to pay $350M in second major social media settlement with U.S…",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ZS3U4WEdBY1EwUjBCRTNJOWZsUVplMFBobWg3bDF0WFB4RnJyWEFnRk54cnNUNWZDOHlqSWdNX2pSRGlYNS1zX3pvOE1mbS16aTBjcWE5VTd1bXh1ZlZiN0VmTzNSNWhzaUxMdkVueGtNNGxIa2V6RjhzWkNuLTA?oc=5"
+      "source": "Positive News",
+      "title": "The 21 stories that made us rethink the world in 2026",
+      "summary": "The 21 stories that made us rethink the world in 2026&nbsp;&nbsp;Posit…",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPRmxhU3VDMk43RXF1cU1TYjZYX0ZhZy1YdDlJdkVKQzZ6blhmQkU3NGphT3NsUklzU3pwcHdNTV9pQjlSWUcxbkI0eUFwYWViYjZUNmxyMm5wVmt1Ykp6QlU0YVRzcGduX251TEhNZmljczZGV2RXVmtWR2xFbm44eWhzMms0b3gtcXp1LXV6WkdjQQ?oc=5"
     }
   ],
   "hr_trends": [
@@ -110,10 +110,10 @@
     "capital": "Washington, D.C.",
     "population": "약 3.42억 명",
     "gdp": "약 30.8조 USD",
-    "inflation": "3.7%",
-    "unemployment": "4.0%",
-    "stats_source": "BLS",
-    "stats_asof": "2026-11",
+    "inflation": "2.9%",
+    "unemployment": "4.2%",
+    "stats_source": "World Bank",
+    "stats_asof": "2024",
     "min_wage_federal": "$7.25 / h (연방, 2009-07-24 발효)",
     "min_wage_tn": "주 별도 기준 없음 → 연방 기준 $7.25/h 적용"
   }
