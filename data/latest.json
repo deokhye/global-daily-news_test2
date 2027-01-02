@@ -1,9 +1,9 @@
 {
-  "generated_at": "2027-01-01T10:44:46.896400+09:00",
-  "generated_at_display": "2027-01-01 10:44 KST",
+  "generated_at": "2027-01-02T10:45:58.229609+09:00",
+  "generated_at_display": "2027-01-02 10:45 KST",
   "exchange_rate": {
-    "current_rate": 1330.31,
-    "change_pct": -0.02,
+    "current_rate": 1326.8,
+    "change_pct": -0.28,
     "history_labels": [
       "1월",
       "2월",
@@ -30,7 +30,7 @@
       1350.5,
       1324.52,
       1331.47,
-      1330.55
+      1333.61
     ],
     "source": "Yahoo Finance"
   },
@@ -46,18 +46,18 @@
     {
       "category": "BUSINESS",
       "label_class": "text-emerald-600",
-      "source": "CBS News",
-      "title": "Trump raises U.S. tariffs on Canadian cars and auto parts to 35%",
-      "summary": "Trump raises U.S. tariffs on Canadian cars and auto parts to 35%&nbsp;…",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBoQ3BtdWxvOGoxbkhpRXdWVElpeTlvZ2ptcVNFVFhWcUlxTXpIRm54MWstNV9LenpOT3V4eXBDYjUyWXh2T0NqT1RNQVJlc3FKdlp4bWM1aEptWkdVMXcxcV92M0hIejdkWVZCaE96X1pXa0c1YXc?oc=5"
+      "source": "The New York Times",
+      "title": "JetBlue Plane Evacuated in Florida After Landing With Its Nose Gear Up",
+      "summary": "JetBlue Plane Evacuated in Florida After Landing With Its Nose Gear Up…",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQcWR0VnJNWG1kUmpNaWhKT0l5QUFCSTR5UFl4OWtzRFBsUWRxQVlSd0tpVHVwWGs4MWs0VGhvYno5NTlUOTN3UHprMThwakZMc1Itd3FMeUY5bm9lSFVUQXRDdnQ1bVV2Y00wQk5vNWNVbmRDVTBNNlhqUTJuWVVadllEajQ?oc=5"
     },
     {
       "category": "WORLD",
       "label_class": "text-blue-700",
-      "source": "CBS News",
-      "title": "New Year's Eve celebrations ring in 2027 around the world with fireworks, concerts and bells. See the photos.",
-      "summary": "New Year's Eve celebrations ring in 2027 around the world with firewor…",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE95aXV5TFlwR2NjbTJTbUhGenRJQWl0QTJvX0hMS0JYcVJobU0zQktWcTVSRDlheUN2cllKbU9mSEppM0ViWnRtVnpKVzI1MlhQOHpwNUZydTYtWXF5ZkZEMmdJdTI4ZWZrSi14YmlOeENBM2JzRjNUWDZKREowQm8?oc=5"
+      "source": "France 24",
+      "title": "At least 72 dead in Indian Kashmir after Himalayan avalanche goes undetected for days",
+      "summary": "At least 72 dead in Indian Kashmir after Himalayan avalanche goes unde…",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQYkxnUV9HWnFNNkxTUHpncndUcWFiSjQtaTNKNzRscTd5QmE0TzZXVG1nREdkUW9GQWpiZkdMVXBqUHJjay1lWUVDbUZ1dGFuRDRyUUtPcFZKT0ZmSHJLN1ZzQzQzUkl5ZmhodEtKSF80M2ZrLWpIVXMxQ3owMHpTWEFlcGR3UlZzLVhWTlhGbDIyemNlN2NRd0kzRzV2QWhRQmxnYzVoUE4zTmhwV3RIczRCMzUzYUhzWk81MkRpSndyNnBwVkM5UnAybmw1YU1B?oc=5"
     },
     {
       "category": "SOCIETY",
